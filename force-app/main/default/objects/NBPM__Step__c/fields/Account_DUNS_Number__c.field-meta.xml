@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account_DUNS_Number__c</fullName>
+    <description>HIBL-2345</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Represents the &apos;DUNS Number&apos; field on the Account.</inlineHelpText>
+    <label>Account DUNS Number</label>
+    <length>80</length>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

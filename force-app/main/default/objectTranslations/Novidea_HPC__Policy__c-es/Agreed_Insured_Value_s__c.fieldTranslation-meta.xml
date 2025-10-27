@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Agreed Insured Value(s) --></label>
+    <name>Agreed_Insured_Value_s__c</name>
+</CustomFieldTranslation>

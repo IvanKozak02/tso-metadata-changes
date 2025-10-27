@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Status_Reason__c</fullName>
+    <description>HIBL-2769.</description>
+    <label>Status Reason</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Novidea_HPC__Status__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Sanctions/Financial Crime Identified</fullName>
+                <default>false</default>
+                <label>Sanctions/Financial Crime Identified</label>
+            </value>
+            <value>
+                <fullName>High Risk Territory Identified</fullName>
+                <default>false</default>
+                <label>High Risk Territory Identified</label>
+            </value>
+            <value>
+                <fullName>No market available</fullName>
+                <default>false</default>
+                <label>No market available</label>
+            </value>
+            <value>
+                <fullName>Quote too high</fullName>
+                <default>false</default>
+                <label>Quote too high</label>
+            </value>
+            <value>
+                <fullName>Terms not acceptable</fullName>
+                <default>false</default>
+                <label>Terms not acceptable</label>
+            </value>
+            <value>
+                <fullName>Cover Insufficient</fullName>
+                <default>false</default>
+                <label>Cover Insufficient</label>
+            </value>
+            <value>
+                <fullName>Excess / Deductible Too Large</fullName>
+                <default>false</default>
+                <label>Excess / Deductible Too Large</label>
+            </value>
+            <value>
+                <fullName>Self insurance</fullName>
+                <default>false</default>
+                <label>Self insurance</label>
+            </value>
+            <value>
+                <fullName>Risk improvements too onerous</fullName>
+                <default>false</default>
+                <label>Risk improvements too onerous</label>
+            </value>
+            <value>
+                <fullName>Cover Not Necessary</fullName>
+                <default>false</default>
+                <label>Cover Not Necessary</label>
+            </value>
+            <value>
+                <fullName>Market Unacceptable to Client</fullName>
+                <default>false</default>
+                <label>Market Unacceptable to Client</label>
+            </value>
+            <value>
+                <fullName>Security Requirements</fullName>
+                <default>false</default>
+                <label>Security Requirements</label>
+            </value>
+            <value>
+                <fullName>Subjectivities not met</fullName>
+                <default>false</default>
+                <label>Subjectivities not met</label>
+            </value>
+            <value>
+                <fullName>Misrepresentation</fullName>
+                <default>false</default>
+                <label>Misrepresentation</label>
+            </value>
+            <value>
+                <fullName>Producer Matched Our Terms</fullName>
+                <default>false</default>
+                <label>Producer Matched Our Terms</label>
+            </value>
+            <value>
+                <fullName>Poor Service</fullName>
+                <default>false</default>
+                <label>Poor Service</label>
+            </value>
+            <value>
+                <fullName>Client relationship influenced decision</fullName>
+                <default>false</default>
+                <label>Client relationship influenced decision</label>
+            </value>
+            <value>
+                <fullName>Business lost by Producer</fullName>
+                <default>false</default>
+                <label>Business lost by Producer</label>
+            </value>
+            <value>
+                <fullName>Business Placed Elsewhere By Producer</fullName>
+                <default>false</default>
+                <label>Business Placed Elsewhere By Producer</label>
+            </value>
+            <value>
+                <fullName>Agency with Producer cancelled</fullName>
+                <default>false</default>
+                <label>Agency with Producer cancelled</label>
+            </value>
+            <value>
+                <fullName>Wholesale Producer acquired</fullName>
+                <default>false</default>
+                <label>Wholesale Producer acquired</label>
+            </value>
+            <value>
+                <fullName>Producer relationship influenced decision</fullName>
+                <default>false</default>
+                <label>Producer relationship influenced decision</label>
+            </value>
+            <value>
+                <fullName>Client ceased trading/taken over</fullName>
+                <default>false</default>
+                <label>Client ceased trading/taken over</label>
+            </value>
+            <value>
+                <fullName>Set up in error</fullName>
+                <default>false</default>
+                <label>Set up in error</label>
+            </value>
+            <value>
+                <fullName>No response received</fullName>
+                <default>false</default>
+                <label>No response received</label>
+            </value>
+            <value>
+                <fullName>No reason given</fullName>
+                <default>false</default>
+                <label>No reason given</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Renewal</controllingFieldValue>
+            <controllingFieldValue>Partial Coverage - followup</controllingFieldValue>
+            <valueName>Sanctions/Financial Crime Identified</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Renewal</controllingFieldValue>
+            <controllingFieldValue>Partial Coverage - followup</controllingFieldValue>
+            <valueName>High Risk Territory Identified</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rejected</controllingFieldValue>
+            <valueName>Quote too high</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rejected</controllingFieldValue>
+            <valueName>Terms not acceptable</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rejected</controllingFieldValue>
+            <valueName>Cover Insufficient</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rejected</controllingFieldValue>
+            <valueName>Excess / Deductible Too Large</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rejected</controllingFieldValue>
+            <valueName>Self insurance</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rejected</controllingFieldValue>
+            <valueName>Risk improvements too onerous</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rejected</controllingFieldValue>
+            <valueName>Cover Not Necessary</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rejected</controllingFieldValue>
+            <valueName>Market Unacceptable to Client</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rejected</controllingFieldValue>
+            <valueName>Security Requirements</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rejected</controllingFieldValue>
+            <valueName>Subjectivities not met</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rejected</controllingFieldValue>
+            <valueName>Misrepresentation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rejected</controllingFieldValue>
+            <valueName>Producer Matched Our Terms</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rejected</controllingFieldValue>
+            <valueName>Poor Service</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rejected</controllingFieldValue>
+            <valueName>Client relationship influenced decision</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rejected</controllingFieldValue>
+            <valueName>Business lost by Producer</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rejected</controllingFieldValue>
+            <valueName>Business Placed Elsewhere By Producer</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rejected</controllingFieldValue>
+            <valueName>Agency with Producer cancelled</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rejected</controllingFieldValue>
+            <valueName>Wholesale Producer acquired</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rejected</controllingFieldValue>
+            <valueName>Producer relationship influenced decision</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rejected</controllingFieldValue>
+            <valueName>Client ceased trading/taken over</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rejected</controllingFieldValue>
+            <valueName>Set up in error</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rejected</controllingFieldValue>
+            <valueName>No response received</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rejected</controllingFieldValue>
+            <valueName>No reason given</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Partial Coverage - followup</controllingFieldValue>
+            <valueName>No market available</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Client_and_Insured_Accounts_cant_match</fullName>
+    <active>true</active>
+    <errorConditionFormula>Novidea_HPC__Account__c = Novidea_HPC__Agency__c</errorConditionFormula>
+    <errorMessage>The Client and Insured fields must not be populated with the same Account. If the Client is the Insured, use the Direct Insured checkbox instead.</errorMessage>
+</ValidationRule>

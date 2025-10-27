@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LimitStatusUpdateTemporaryLapsed</fullName>
+    <active>false</active>
+    <description>HIBL-2575. Limit Status updates by current Status.</description>
+    <errorConditionFormula>AND (
+	$Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+	ISCHANGED(Novidea_HPC__Status__c),
+	ISPICKVAL(PRIORVALUE(Novidea_HPC__Status__c),&apos;Temporary Lapsed&apos;),
+	NOT(
+		OR(
+			ISPICKVAL(Novidea_HPC__Status__c,&apos;Active&apos;),
+			ISPICKVAL(Novidea_HPC__Status__c,&apos;Qualified&apos;),
+			ISPICKVAL(Novidea_HPC__Status__c,&apos;Temporary approval&apos;),
+			ISPICKVAL(Novidea_HPC__Status__c,&apos;Temporary Qualified&apos;),
+			ISPICKVAL(Novidea_HPC__Status__c,&apos;Prohibited&apos;),
+			ISPICKVAL(Novidea_HPC__Status__c,&apos;Run off&apos;),
+			ISPICKVAL(Novidea_HPC__Status__c,&apos;Lapsed&apos;)
+		)
+	)
+)</errorConditionFormula>
+    <errorMessage>A ‘Temporary Lapsed’ status only allows you to updated to the following statuses: ‘Approved’, ‘Qualified’, ‘Temporary approval’, ‘Temporary Qualified’, ‘Prohibited’, ‘Run off’, ‘Lapsed’</errorMessage>
+</ValidationRule>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Third_Party</label>
+    <protected>false</protected>
+    <values>
+        <field>Categories_for_Company_Screening__c</field>
+        <value xsi:type="xsd:string">sanction;warning;pep;pep-class-1;pep-class-2;pep-class-3;pep-class-4;adverse-media-v2-property;adverse-media-v2-financial-aml-cft;adverse-media-v2-fraud-linked;adverse-media-v2-narcotics-aml-cft;adverse-media-v2-violence-aml-cft;adverse-media-v2-terrorism;adverse-media-v2-cybercrime;adverse-media-v2-general-aml-cft;adverse-media-v2-regulatory;adverse-media-v2-financial-difficulty;adverse-media-v2-violence-non-aml-cft;adverse-media-v2-other-financial;adverse-media-v2-other-serious;adverse-media-v2-other-minor</value>
+    </values>
+    <values>
+        <field>Categories_for_Individual_Screening__c</field>
+        <value xsi:type="xsd:string">sanction;warning;pep;pep-class-1;pep-class-2;pep-class-3;pep-class-4;adverse-media-v2-property;adverse-media-v2-financial-aml-cft;adverse-media-v2-fraud-linked;adverse-media-v2-narcotics-aml-cft;adverse-media-v2-violence-aml-cft;adverse-media-v2-terrorism;adverse-media-v2-cybercrime;adverse-media-v2-general-aml-cft;adverse-media-v2-regulatory;adverse-media-v2-financial-difficulty;adverse-media-v2-violence-non-aml-cft;adverse-media-v2-other-financial;adverse-media-v2-other-serious;adverse-media-v2-other-minor</value>
+    </values>
+    <values>
+        <field>Country_Field__c</field>
+        <value xsi:type="xsd:string">Novidea_HPC__Country_of_Registration__c</value>
+    </values>
+</CustomMetadata>

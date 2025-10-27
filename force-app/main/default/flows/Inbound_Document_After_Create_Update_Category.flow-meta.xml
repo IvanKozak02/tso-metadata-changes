@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>65.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <decisions>
+        <name>Policy_or_Quotation</name>
+        <label>Policy or Quotation</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Policy</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.NFILING__EntExtId1__c</leftValueReference>
+                <operator>StartsWith</operator>
+                <rightValue>
+                    <stringValue>a2i</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_Policy_Category</targetReference>
+            </connector>
+            <label>Policy</label>
+        </rules>
+        <rules>
+            <name>Quotation</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.NFILING__EntExtId1__c</leftValueReference>
+                <operator>StartsWith</operator>
+                <rightValue>
+                    <stringValue>a1Y</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_Quotation_Category</targetReference>
+            </connector>
+            <label>Quotation</label>
+        </rules>
+    </decisions>
+    <description>10/09/25 - Tania Lagziel - TSO-2998</description>
+    <environments>Default</environments>
+    <interviewLabel>Inbound Document - After Create - Update Category {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Inbound Document - After Create - Update Category</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>Update_Policy_Category</name>
+        <label>Update Policy Category</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <inputAssignments>
+            <field>NFILING__Category__c</field>
+            <value>
+                <stringValue>LM Policy MRC</stringValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_Quotation_Category</name>
+        <label>Update Quotation Category</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <inputAssignments>
+            <field>NFILING__Category__c</field>
+            <value>
+                <stringValue>LM Quote MRC</stringValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Policy_or_Quotation</targetReference>
+        </connector>
+        <filterLogic>or</filterLogic>
+        <filters>
+            <field>NFILING__EntExtId1__c</field>
+            <operator>StartsWith</operator>
+            <value>
+                <stringValue>a2i</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>NFILING__EntExtId1__c</field>
+            <operator>StartsWith</operator>
+            <value>
+                <stringValue>a1Y</stringValue>
+            </value>
+        </filters>
+        <object>NFILING__InboundDocument__c</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

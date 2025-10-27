@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Type --></label>
+    <name>Type__c</name>
+    <picklistValues>
+        <masterLabel>Bass</masterLabel>
+        <translation><!-- Bass --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cabin Cruiser</masterLabel>
+        <translation><!-- Cabin Cruiser --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Open Cockpit</masterLabel>
+        <translation><!-- Open Cockpit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Personal Watercraft</masterLabel>
+        <translation><!-- Personal Watercraft --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pontoon</masterLabel>
+        <translation><!-- Pontoon --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sailboat</masterLabel>
+        <translation><!-- Sailboat --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ski</masterLabel>
+        <translation><!-- Ski --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

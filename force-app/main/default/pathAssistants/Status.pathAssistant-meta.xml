@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathAssistant xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <entityName>Novidea_HPC__Policy__c</entityName>
+    <fieldName>Novidea_HPC__Status__c</fieldName>
+    <masterLabel>Declaration Multi Section</masterLabel>
+    <pathAssistantSteps>
+        <info>&lt;ol&gt;&lt;li&gt;Enter any missing Policy information and complete all mandatory fields.&lt;/li&gt;&lt;li&gt;If the Policy is part of a Policy Group then populate the Policy Group field section.&lt;/li&gt;&lt;li&gt;Ensure that any relevant parties involved in the Policy have been captured as Associated Party records (e.g. Invoiced Entity, Insured etc.).&lt;/li&gt;&lt;li&gt;If a pay-away (e.g. internal brokerage share) is required, then create a Commission Sharing record.&lt;/li&gt;&lt;li&gt;If the Policy has been created through converting a Quotation record, go to Policy Sections and update all mandatory fields and, if required, capture any information on follow markets by creating additional Policy Market records and fleshing them out.&lt;/li&gt;&lt;li&gt;Ensure all documents have been attached in the ‘Documents’ tab.&lt;/li&gt;&lt;li&gt;Invoke the Bind button. The system automatically updates the status of the Policy to ‘Placement Complete’.&lt;/li&gt;&lt;/ol&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;</info>
+        <picklistValueName>Approved Coverage</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;No further action required&lt;/span&gt;&lt;/p&gt;</info>
+        <picklistValueName>Cancelled</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;No further action required&lt;/span&gt;&lt;/p&gt;</info>
+        <picklistValueName>Lapsed</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;No further action required&lt;/p&gt;</info>
+        <picklistValueName>NTU</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;No further action required&lt;/span&gt;&lt;/p&gt;</info>
+        <picklistValueName>Not Progressed</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;Policy has been created directly rather than through converting a Quotation.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Enter Policy information and complete all mandatory fields&lt;/li&gt;&lt;li&gt;If the Policy is part of a Policy Group then populate the Policy Group field section.&lt;/li&gt;&lt;li&gt;Ensure that any relevant parties involved in the Policy have been captured as Associated Party records (e.g. Invoiced Entity, Insured etc.).&lt;/li&gt;&lt;li&gt;If a pay-away (e.g. internal brokerage share) is required, then create a Commission Sharing record.&lt;/li&gt;&lt;li&gt;Manually create Policy Section(s) and populate mandatory information. Capture premium information through Premiums for Risk record(s). Finally, capture any information on lead and follow markets by creating Policy Markets and fleshing them out.&lt;/li&gt;&lt;li&gt;Ensure all documents have been attached in the ‘Documents’ tab.&lt;/li&gt;&lt;li&gt;Invoke the Bind button.&lt;/li&gt;&lt;/ol&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;</info>
+        <picklistValueName>Quote</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;Policy has been created through the renewal process.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Apply any required changes, if any.&lt;/li&gt;&lt;li&gt;Invoke the Bind button. The system automatically updates the status of the Policy to ‘Placement Complete’.&lt;/li&gt;&lt;/ol&gt;</info>
+        <picklistValueName>Renewed</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;Policy is now bound.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Click on the &amp;#39;Create Premium Transaction(s)&amp;#39; button to create Transaction(s) which aggregate premiums for each currency combination across all Policy Sections.&lt;/li&gt;&lt;li&gt;Once complete, click on the &amp;#39;Calculate Carrier Shares&amp;#39; button to generate Carrier Shares per each Policy Section and per each Carrier present on that Section.&lt;/li&gt;&lt;li&gt;Click on &amp;#39;&lt;span style=&quot;font-size: 13px;&quot;&gt;Approve Transaction And Create Final Documents data&amp;#39; &lt;/span&gt; to approve the Transaction and generate Postings.&lt;/li&gt;&lt;/ol&gt;</info>
+        <picklistValueName>Signed-down</picklistValueName>
+    </pathAssistantSteps>
+    <recordTypeName>Declaration_Multi_Section</recordTypeName>
+</PathAssistant>

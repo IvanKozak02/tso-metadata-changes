@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Occupancy --></label>
+    <name>Occupancy__c</name>
+    <picklistValues>
+        <masterLabel>Owner Occupied</masterLabel>
+        <translation><!-- Owner Occupied --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Secondary Home</masterLabel>
+        <translation><!-- Secondary Home --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tenant Occupied</masterLabel>
+        <translation><!-- Tenant Occupied --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vacant</masterLabel>
+        <translation><!-- Vacant --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

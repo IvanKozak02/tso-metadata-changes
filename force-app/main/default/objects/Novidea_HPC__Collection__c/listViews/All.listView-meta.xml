@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All</fullName>
+    <columns>Novidea_HPC__Policy__c</columns>
+    <columns>Novidea_HPC__Payment__c</columns>
+    <columns>Novidea_HPC__Collection_Date__c</columns>
+    <columns>Paid_to_the_insurer__c</columns>
+    <filterScope>Everything</filterScope>
+    <label>All</label>
+    <language>en_US</language>
+</ListView>

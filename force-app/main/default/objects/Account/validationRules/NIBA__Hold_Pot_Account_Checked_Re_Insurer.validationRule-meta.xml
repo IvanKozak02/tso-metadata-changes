@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NIBA__Hold_Pot_Account_Checked_Re_Insurer</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(NBU__Hold_Pot_Account__c, NOT(ISPICKVAL(NIBA__Account_Type__c, &quot;(Re)Insurer&quot;)))</errorConditionFormula>
+    <errorDisplayField>NBU__Hold_Pot_Account__c</errorDisplayField>
+    <errorMessage>Select Account Type (Re)Insurer</errorMessage>
+</ValidationRule>

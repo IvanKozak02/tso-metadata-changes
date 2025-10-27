@@ -1,0 +1,15 @@
+<apex:page standardController="nclaim__Claim__c" sidebar="false" showHeader="false" standardStylesheets="true" extensions="NFILING.DocumentViewStdControllerExt"> 
+    <script>
+        var entstype = "nclaim__Claim__c";
+        var entid = "{!nclaim__Claim__c.id}";
+        var entname="{!JSENCODE(nclaim__Claim__c.name)}";
+        var accountId="{!nclaim__Claim__c.nclaim__Client__c}";
+        var contactId="{!contactId}";
+        var defaultFaxNumber = "{!JSENCODE(defaultFaxNumber)}";
+        var defaultEmail = "{!JSENCODE(defaultEmail)}";
+        var defaultMobileSMS= "{!JSENCODE(defaultMobileSMS)}";
+    </script>
+     <div style="width:100%;">
+    <NFILING:DocumentSearch psearchparams="{!searchparams}" pdisplayFilter="false"/>
+    </div>
+</apex:page>

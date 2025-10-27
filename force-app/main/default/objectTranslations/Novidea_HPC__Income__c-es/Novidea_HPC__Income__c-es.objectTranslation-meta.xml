@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Ingreso</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Ingresos</value>
+    </caseValues>
+    <gender>Masculine</gender>
+    <layouts>
+        <layout>Commission Layout</layout>
+        <sections>
+            <label><!-- Commission --></label>
+            <section>Commission</section>
+        </sections>
+        <sections>
+            <label><!-- Dates --></label>
+            <section>Dates</section>
+        </sections>
+        <sections>
+            <label><!-- Instalments --></label>
+            <section>Instalments</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>FO Layout</layout>
+        <sections>
+            <label><!-- Commission --></label>
+            <section>Commission</section>
+        </sections>
+        <sections>
+            <label><!-- Dates --></label>
+            <section>Dates</section>
+        </sections>
+        <sections>
+            <label><!-- Instalments --></label>
+            <section>Instalments</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>PC and BF Layout</layout>
+        <sections>
+            <label><!-- Commission --></label>
+            <section>Commission</section>
+        </sections>
+        <sections>
+            <label><!-- Dates --></label>
+            <section>Dates</section>
+        </sections>
+        <sections>
+            <label><!-- Instalments --></label>
+            <section>Instalments</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>PC and BO Layout</layout>
+        <sections>
+            <label><!-- Commission --></label>
+            <section>Commission</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Dates --></label>
+            <section>Dates</section>
+        </sections>
+        <sections>
+            <label><!-- Information --></label>
+            <section>Information</section>
+        </sections>
+        <sections>
+            <label><!-- Instalments --></label>
+            <section>Instalments</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Premium Breakdown_Non_Package</layout>
+        <sections>
+            <label><!-- Commission --></label>
+            <section>Commission</section>
+        </sections>
+        <sections>
+            <label><!-- Dates --></label>
+            <section>Dates</section>
+        </sections>
+        <sections>
+            <label><!-- Deductions --></label>
+            <section>Deductions</section>
+        </sections>
+        <sections>
+            <label><!-- Instalments --></label>
+            <section>Instalments</section>
+        </sections>
+        <sections>
+            <label><!-- Premium --></label>
+            <section>Premium</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Profit Commission_Non_Package</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Fields --></label>
+            <section>Fields</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <nameFieldLabel>Clave Genérico</nameFieldLabel>
+    <quickActions>
+        <label><!-- Calculate Transaction Amounts --></label>
+        <name>Calculate_Transaction_Amounts</name>
+    </quickActions>
+    <validationRules>
+        <errorMessage><!-- The value of those fields should be between 0 and 100: Brokerage, Market Brokerage, Facility Brokerage and Commission Sharing --></errorMessage>
+        <name>Brokerage_Percetages_Ranges</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- The specified Slip Brokerage breakdown percentages do not add up to the overall Slip Brokerage value --></errorMessage>
+        <name>Brokerage_Sum_Should_Be_100</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- This action cannot be performed. Check the related Account’s Status. --></errorMessage>
+        <name>RelatedAccountStatusRules</name>
+    </validationRules>
+    <webLinks>
+        <label><!-- Generate_Client_Debit_Note --></label>
+        <name>Generate_Client_Debit_Note</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Generate_Debit_Credit_Note --></label>
+        <name>Generate_Debit_Credit_Note</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Generate_Document --></label>
+        <name>Generate_Document</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Query_Selected --></label>
+        <name>Query_Selected</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Query_Transaction --></label>
+        <name>Query_Transaction</name>
+    </webLinks>
+</CustomObjectTranslation>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Business_Query</fullName>
+    <columns>NAME</columns>
+    <columns>NOVU__External_Id__c</columns>
+    <columns>NOVU__Is_Active__c</columns>
+    <columns>NOVU__JSON1__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>NAME</field>
+        <operation>contains</operation>
+        <value>Business Query</value>
+    </filters>
+    <label>Business Query</label>
+</ListView>

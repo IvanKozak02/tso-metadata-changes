@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Account Type --></label>
+    <name>Account_Type__c</name>
+    <picklistValues>
+        <masterLabel>Consortium</masterLabel>
+        <translation><!-- Consortium --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Direct Commercial</masterLabel>
+        <translation><!-- Direct Commercial --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Direct Consumer</masterLabel>
+        <translation><!-- Direct Consumer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Direct Reinsured</masterLabel>
+        <translation><!-- Direct Reinsured --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>First Party Coverholder</masterLabel>
+        <translation><!-- First Party Coverholder --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Indirect Policyholder</masterLabel>
+        <translation><!-- Indirect Policyholder --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Insurer Bureau</masterLabel>
+        <translation><!-- Insurer Bureau --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Insurer Non Bureau</masterLabel>
+        <translation><!-- Insurer Non Bureau --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Introducer</masterLabel>
+        <translation><!-- Introducer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Original Insured</masterLabel>
+        <translation><!-- Original Insured --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Placing Broker</masterLabel>
+        <translation><!-- Placing Broker --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Policy holder via Producing Intermediary</masterLabel>
+        <translation><!-- Policy holder via Producing Intermediary --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Premium Invoice Party</masterLabel>
+        <translation><!-- Premium Invoice Party --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Producing Intermediary</masterLabel>
+        <translation><!-- Producing Intermediary --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Reinsurer Bureau</masterLabel>
+        <translation><!-- Reinsurer Bureau --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Reinsurer Non Bureau</masterLabel>
+        <translation><!-- Reinsurer Non Bureau --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TP Coverholder</masterLabel>
+        <translation><!-- TP Coverholder --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TP Service Provider</masterLabel>
+        <translation><!-- TP Service Provider --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Third Party Administrator</masterLabel>
+        <translation><!-- Third Party Administrator --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Underwriting Agency Bureau</masterLabel>
+        <translation><!-- Underwriting Agency Bureau --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Underwriting Agency Non Bureau</masterLabel>
+        <translation><!-- Underwriting Agency Non Bureau --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

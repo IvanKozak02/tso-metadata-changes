@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NIHC__Bureau_Requires_Re_Insurer_Account_Type</fullName>
+    <active>true</active>
+    <errorConditionFormula>$Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True &amp;&amp; 
+    NOT(ISBLANK(Novidea_HPC__Bureau__c)) &amp;&amp; 
+    NOT(ISPICKVAL(NIBA__Account_Type__c, &apos;(Re)Insurer&apos;))</errorConditionFormula>
+    <errorMessage>Account Type must be &apos;(Re)Insurer&apos; when the Bureau field is populated</errorMessage>
+</ValidationRule>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Empty_Is_claim_contentious_or_sensitive</fullName>
+    <active>true</active>
+    <description>f-PBI85258-HIBLADO-851-HIBL-2228-S_T_Feedback_Add_validation_for_Sensitive_Contentious_Reason_field_on_the_claim</description>
+    <errorConditionFormula>AND(
+$Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+TEXT(Is_claim_contentious_or_sensitive__c) = &apos;&apos;,
+NOT(ISBLANK(Contentious_Sensitive_Reason__c))
+)</errorConditionFormula>
+    <errorMessage>(DEPRECATED) Please update Contentious or Sensitive</errorMessage>
+</ValidationRule>

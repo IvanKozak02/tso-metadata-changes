@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Bureau_Cash_Postings</fullName>
+    <columns>CREATED_DATE</columns>
+    <columns>NAME</columns>
+    <columns>NIBA__Account_Type__c</columns>
+    <columns>NIBA__Account__c</columns>
+    <columns>Account_Reference__c</columns>
+    <columns>NIBA__Posting_Type__c</columns>
+    <columns>NIBA__Original_Currency__c</columns>
+    <columns>NIBA__Original_Currency_Amount__c</columns>
+    <columns>NIBA__Ledger_Entry__c</columns>
+    <columns>Credit_Control_Drop__c</columns>
+    <columns>NIBA__Legal_Entity__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>NIBA__Posting_Type__c</field>
+        <operation>equals</operation>
+        <value>Cash Receipt,Cash Payment</value>
+    </filters>
+    <filters>
+        <field>NIBA__Account_Type__c</field>
+        <operation>equals</operation>
+        <value>Bureau</value>
+    </filters>
+    <label>Bureau Cash Postings</label>
+</ListView>

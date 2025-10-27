@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Prevent_Edit_Contact_Address</fullName>
+    <active>true</active>
+    <description>f-PBI46379-HIBLADO-139-HIBL-689-Update_Same_as_Account_checkbox_behaviour</description>
+    <errorConditionFormula>AND(
+ISCHANGED( MailingAddress ), 
+Same_as_Account__c = true,
+$Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c =False,
+NOT(BLANKVALUE(ValidationBypassDateTime__c, $System.OriginDateTime) &gt; NOW() - 0.00005787037)
+)</errorConditionFormula>
+    <errorDisplayField>Same_as_Account__c</errorDisplayField>
+    <errorMessage>Mailing Address should not be modified</errorMessage>
+</ValidationRule>

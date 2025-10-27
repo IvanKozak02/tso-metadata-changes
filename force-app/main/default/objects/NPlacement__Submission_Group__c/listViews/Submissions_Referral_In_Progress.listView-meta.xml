@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Submissions_Referral_In_Progress</fullName>
+    <columns>NAME</columns>
+    <columns>NPlacement__Placement__c</columns>
+    <columns>NPlacement__Policy__c</columns>
+    <columns>NPlacement__Facility__c</columns>
+    <columns>NPlacement__Referral_Type_Flag__c</columns>
+    <columns>NPlacement__Referral_Description__c</columns>
+    <columns>NPlacement__Referral_Reasons__c</columns>
+    <columns>OWNER.ALIAS</columns>
+    <columns>LAST_UPDATE</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>NPlacement__Facility__c</field>
+        <operation>notEqual</operation>
+    </filters>
+    <filters>
+        <field>NPlacement__Referral_Status__c</field>
+        <operation>equals</operation>
+        <value>Referred</value>
+    </filters>
+    <label>Submissions Referral In Progress</label>
+</ListView>

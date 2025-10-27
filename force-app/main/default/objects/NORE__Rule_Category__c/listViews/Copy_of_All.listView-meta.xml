@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Copy_of_All</fullName>
+    <columns>NAME</columns>
+    <columns>Novidea_HPC__Action_Type__c</columns>
+    <columns>Novidea_HPC__Is_Active__c</columns>
+    <columns>Novidea_HPC__Deduction_Type__c</columns>
+    <columns>NORE__External_Id__c</columns>
+    <columns>CREATED_DATE</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Novidea_HPC__Deduction_Type__c</field>
+        <operation>contains</operation>
+        <value>Tax,Loaded Tax,Fee,Other Deduction,Other Loading,Loaded Fee</value>
+    </filters>
+    <filters>
+        <field>Novidea_HPC__Is_Active__c</field>
+        <operation>equals</operation>
+        <value>1</value>
+    </filters>
+    <label>Active Deductions &amp; Taxes</label>
+</ListView>

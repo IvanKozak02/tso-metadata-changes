@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ThirdPartyTypeModifiedAfterCreation</fullName>
+    <active>false</active>
+    <description>f-PBI46436-HIBLADO-47-HIBL-124-HIBL-1286-Validations_for_Account_Fields</description>
+    <errorConditionFormula>AND(
+NOT(ISNEW()),
+ISCHANGED(Third_Party_Type__c),
+$Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True
+)</errorConditionFormula>
+    <errorDisplayField>Third_Party_Type__c</errorDisplayField>
+    <errorMessage>The Third Party Type value can&apos;t be changed after record is created</errorMessage>
+</ValidationRule>

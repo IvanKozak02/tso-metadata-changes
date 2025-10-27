@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- This decides the type of report to be produced --></help>
+    <label><!-- Earning Pattern Type --></label>
+    <name>Earning_Pattern_Type__c</name>
+    <picklistValues>
+        <masterLabel>Capacity</masterLabel>
+        <translation><!-- Capacity --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sales</masterLabel>
+        <translation><!-- Sales --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

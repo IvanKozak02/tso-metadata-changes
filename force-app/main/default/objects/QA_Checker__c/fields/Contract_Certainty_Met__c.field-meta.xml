@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Contract_Certainty_Met__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>Has the user met the timelines needed from certainty dates?</inlineHelpText>
+    <label>Contract Certainty Met?</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

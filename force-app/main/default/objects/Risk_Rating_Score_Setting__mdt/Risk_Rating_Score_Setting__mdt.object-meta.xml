@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>HIBL-2586. DEPRECATED - Use the Risk_Rating_Score_Settings__c custom object instead. 
+
+A reference table that can be referenced to get the risk rating score associated with a field and a value on Account.</description>
+    <label>Risk Rating Score Setting</label>
+    <pluralLabel>Risk Rating Score Settings</pluralLabel>
+    <visibility>Public</visibility>
+</CustomObject>

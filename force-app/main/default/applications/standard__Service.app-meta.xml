@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <defaultLandingTab>standard-home</defaultLandingTab>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
+    <tabs>standard-Chatter</tabs>
+    <tabs>standard-UserProfile</tabs>
+    <tabs>standard-CollaborationGroup</tabs>
+    <tabs>standard-File</tabs>
+    <tabs>standard-Account</tabs>
+    <tabs>standard-Contact</tabs>
+    <tabs>standard-Case</tabs>
+    <tabs>standard-Solution</tabs>
+    <tabs>standard-report</tabs>
+    <tabs>standard-Dashboard</tabs>
+    <tabs>standard-WaveHome</tabs>
+    <tabs>NBU__Location_Ref__c</tabs>
+    <tabs>Earning_Pattern__c</tabs>
+    <tabs>NWNC__Document_Gen_Transaction__c</tabs>
+    <tabs>Novidea_HPC__Income_Quota_Rate__c</tabs>
+    <tabs>Novidea_HPC__Bordereau_Monitor__c</tabs>
+    <tabs>Novidea_HPC__Endorsement__c</tabs>
+    <tabs>NBU__Records_Group__c</tabs>
+    <tabs>Sanction_Check_History__c</tabs>
+    <tabs>NPlacement__Submission__c</tabs>
+    <tabs>NPlacement__Submission_Group__c</tabs>
+</CustomApplication>

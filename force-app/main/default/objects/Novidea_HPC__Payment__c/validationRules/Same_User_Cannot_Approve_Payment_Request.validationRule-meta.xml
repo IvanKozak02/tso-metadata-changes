@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Same_User_Cannot_Approve_Payment_Request</fullName>
+    <active>false</active>
+    <description>b-PBI110418-HIBLADO-1440-HIBL-4101-Approval_options_button_is_not_enabled_for_IBA_Manager_Role</description>
+    <errorConditionFormula>OR(
+AND( CreatedBy.Id =  LastModifiedBy.Id,$UserRole.DeveloperName &lt;&gt; &quot;Administrator&quot;,ISPICKVAL(Novidea_HPC__Status__c, &quot;Approved&quot;),ISCHANGED(Novidea_HPC__Status__c) ),
+AND( CreatedBy.Id =  LastModifiedBy.Id,$UserRole.DeveloperName &lt;&gt; &quot;Administrator&quot;,ISPICKVAL(Novidea_HPC__Status__c, &quot;Rejected&quot;),ISCHANGED(Novidea_HPC__Status__c) )
+)</errorConditionFormula>
+    <errorMessage>The submitter cannot approve/reject his own Payment Request</errorMessage>
+</ValidationRule>

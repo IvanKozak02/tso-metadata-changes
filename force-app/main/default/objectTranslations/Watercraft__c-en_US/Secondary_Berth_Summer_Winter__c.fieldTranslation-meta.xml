@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Secondary Berth Summer/Winter --></label>
+    <name>Secondary_Berth_Summer_Winter__c</name>
+    <picklistValues>
+        <masterLabel>Secondary Berth/Storage Location</masterLabel>
+        <translation><!-- Secondary Berth/Storage Location --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

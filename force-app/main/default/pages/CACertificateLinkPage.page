@@ -1,0 +1,7 @@
+<apex:page controller="CACertificateController" action="{!getPDF}">
+   <apex:pageMessages ></apex:pageMessages>
+  <div style="height:95vh; width:100%;">      
+<iframe src="data:application/pdf;base64,{!pdf}" style="height:95vh; width:98%;" title="Iframe Example"></iframe>
+          </div> 
+
+    </apex:page>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <layouts>
+        <layout>Endorsement Layout_Non_Package</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <quickActions>
+        <label><!-- Bind --></label>
+        <name>Bind</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Not Progressed --></label>
+        <name>Not_Progressed</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Quote Sent to Client --></label>
+        <name>Quote_Sent_to_Client</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Response Received --></label>
+        <name>Response_Received</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Resume --></label>
+        <name>Resume</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Undo Bind --></label>
+        <name>Undo_Bind</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- With Carrier --></label>
+        <name>With_Carrier</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- With Client --></label>
+        <name>With_Client</name>
+    </quickActions>
+    <validationRules>
+        <errorMessage><!-- Endorsement Reason value can&apos;t be changed after record has been created. --></errorMessage>
+        <name>Cant_modify_endorsement_reason</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- This action cannot be performed. Check the related Account’s Status. --></errorMessage>
+        <name>MTACreationRules</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- This Endorsement was distributed to the market and therefore the Status cannot be changed. --></errorMessage>
+        <name>PreventStatusUpdateAfterSentToMarket</name>
+    </validationRules>
+    <webLinks>
+        <label><!-- Generate_Document --></label>
+        <name>Generate_Document</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Generate_MRCe --></label>
+        <name>Generate_MRCe</name>
+    </webLinks>
+</CustomObjectTranslation>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <quickActions>
+        <label><!-- Update Bank Statement from Posting --></label>
+        <name>Update_Bank_Statement_from_Posting</name>
+    </quickActions>
+    <webLinks>
+        <label><!-- Remove_Failed_Validation_Records --></label>
+        <name>Remove_Failed_Validation_Records</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Validate_Uploaded_Records --></label>
+        <name>Validate_Uploaded_Records</name>
+    </webLinks>
+</CustomObjectTranslation>

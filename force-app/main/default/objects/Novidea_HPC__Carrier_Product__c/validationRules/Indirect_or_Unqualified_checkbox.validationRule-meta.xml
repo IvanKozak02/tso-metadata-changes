@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Indirect_or_Unqualified_checkbox</fullName>
+    <active>true</active>
+    <description>f-PBI59456-HIBLADO-355-HIBL-1129-Sub_Placing_Broker_Indirect/Unqualified_status_for_markets_accessed_by_sub-placing broker</description>
+    <errorConditionFormula>AND($ObjectType.Account.Fields.Indirect_Market__c = TRUE, $ObjectType.Account.Fields.NIBA__Account_Type__c = &quot;Insurer&quot;)</errorConditionFormula>
+    <errorMessage>You cannot add new products as long as the Indirect/Unqualified checkbox is true</errorMessage>
+</ValidationRule>

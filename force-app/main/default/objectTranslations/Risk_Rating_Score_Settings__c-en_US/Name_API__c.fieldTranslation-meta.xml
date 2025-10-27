@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Name (API) --></label>
+    <name>Name_API__c</name>
+    <picklistValues>
+        <masterLabel>Approval_related_class__c</masterLabel>
+        <translation><!-- Approval_related_class__c --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CPI__c</masterLabel>
+        <translation><!-- CPI__c --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Industry</masterLabel>
+        <translation><!-- Industry --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Screening_Matches__c</masterLabel>
+        <translation><!-- Screening_Matches__c --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

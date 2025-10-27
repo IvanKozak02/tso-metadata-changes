@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Divisions__c</fullName>
+    <description>f-PBI81800-HIBLADO-1217-HIBL-3050-Maintenance of Debtor Credit Control Contact Details</description>
+    <label>Divisions</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>Novidea_HPC__Division_Code</valueSetName>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

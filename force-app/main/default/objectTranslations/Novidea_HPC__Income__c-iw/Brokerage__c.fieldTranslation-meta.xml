@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- This is an information only field which indicates how the Slip Brokerage percentage is broken down. It does not drive any calculations / postings. --></help>
+    <label><!-- Brokerage --></label>
+    <name>Brokerage__c</name>
+</CustomFieldTranslation>

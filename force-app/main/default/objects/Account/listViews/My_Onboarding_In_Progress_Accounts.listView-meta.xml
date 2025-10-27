@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>My_Onboarding_In_Progress_Accounts</fullName>
+    <booleanFilter>1 AND (2 OR 3 OR 4)</booleanFilter>
+    <columns>ACCOUNT.NAME</columns>
+    <columns>ACCOUNT.RECORDTYPE</columns>
+    <columns>Client_Type__c</columns>
+    <columns>Novidea_HPC__Status__c</columns>
+    <columns>ACCOUNT.CREATED_DATE</columns>
+    <columns>ACCOUNT.LAST_UPDATE</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Novidea_HPC__Status__c</field>
+        <operation>equals</operation>
+        <value>Pending,Temporary approval,Due Diligence Rejected,Prohibited</value>
+    </filters>
+    <filters>
+        <field>Account_Record_Type__c</field>
+        <operation>equals</operation>
+        <value>Service_Company</value>
+    </filters>
+    <filters>
+        <field>Account_Record_Type__c</field>
+        <operation>equals</operation>
+        <value>Business</value>
+    </filters>
+    <filters>
+        <field>Account_Record_Type__c</field>
+        <operation>equals</operation>
+        <value>Broker</value>
+    </filters>
+    <label>My Onboarding In Progress Accounts</label>
+</ListView>

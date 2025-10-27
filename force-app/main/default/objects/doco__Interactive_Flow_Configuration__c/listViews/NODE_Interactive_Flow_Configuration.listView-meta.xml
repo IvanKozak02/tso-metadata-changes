@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NODE_Interactive_Flow_Configuration</fullName>
+    <filterScope>Queue</filterScope>
+    <label>NODE</label>
+    <queue>NODE</queue>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

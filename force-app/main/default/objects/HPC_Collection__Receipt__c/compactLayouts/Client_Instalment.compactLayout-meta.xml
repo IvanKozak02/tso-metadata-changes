@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Client_Instalment</fullName>
+    <fields>Name</fields>
+    <fields>HPC_Collection__Income__c</fields>
+    <fields>HPC_Collection__Instalment_No__c</fields>
+    <fields>HPC_Collection__Issued_To__c</fields>
+    <fields>HPC_Collection__Issued_From__c</fields>
+    <fields>OwnerId</fields>
+    <label>Client Instalment</label>
+</CompactLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Paid_This_Time_Fees_Original_Ccy__c</fullName>
+    <description>f-PBI97980-HIBLADO-1197-HIBL-3001-Create_Claim_Update</description>
+    <externalId>false</externalId>
+    <label>Paid This Time Fees (Original Ccy)</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

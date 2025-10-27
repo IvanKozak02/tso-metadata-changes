@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Earning Pattern</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Earning Patterns</value>
+    </caseValues>
+    <layouts>
+        <layout>Earning Pattern Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <startsWith>Vowel</startsWith>
+    <validationRules>
+        <errorMessage><!-- Earning Period in Months must be a value between 1 and 24 --></errorMessage>
+        <name>Earning_Period_in_Months_Between_1_to_24</name>
+    </validationRules>
+</CustomObjectTranslation>

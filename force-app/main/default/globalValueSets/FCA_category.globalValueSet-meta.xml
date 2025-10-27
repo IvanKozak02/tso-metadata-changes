@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Consumer</fullName>
+        <default>false</default>
+        <label>Consumer</label>
+    </customValue>
+    <customValue>
+        <fullName>Large Commercial (not Large Risk)</fullName>
+        <default>false</default>
+        <label>Large Commercial (not Large Risk)</label>
+    </customValue>
+    <customValue>
+        <fullName>Medium Enterprise</fullName>
+        <default>false</default>
+        <label>Medium Enterprise</label>
+    </customValue>
+    <customValue>
+        <fullName>Micro Enterprise -Sole Trader</fullName>
+        <default>false</default>
+        <label>Micro Enterprise -Sole Trader</label>
+    </customValue>
+    <customValue>
+        <fullName>Micro Enterprise - Standard</fullName>
+        <default>false</default>
+        <label>Micro Enterprise - Standard</label>
+    </customValue>
+    <customValue>
+        <fullName>Pending Determination</fullName>
+        <default>false</default>
+        <label>Pending Determination</label>
+    </customValue>
+    <customValue>
+        <fullName>Policyholder</fullName>
+        <default>false</default>
+        <label>Policyholder</label>
+    </customValue>
+    <customValue>
+        <fullName>Small Business - Sole Trader</fullName>
+        <default>false</default>
+        <label>Small Business - Sole Trader</label>
+    </customValue>
+    <customValue>
+        <fullName>Small Business - Standard</fullName>
+        <default>false</default>
+        <label>Small Business - Standard</label>
+    </customValue>
+    <customValue>
+        <fullName>Small Business - Unincorporated Partnership</fullName>
+        <default>false</default>
+        <label>Small Business - Unincorporated Partnership</label>
+    </customValue>
+    <customValue>
+        <fullName>Unicorporated Partnership</fullName>
+        <default>false</default>
+        <label>Unicorporated Partnership</label>
+    </customValue>
+    <description>f-PBI46085-HIBLADO-140-HIBL-161-HIBL-520-Create_new_fields_on_Account_object</description>
+    <masterLabel>FCA category</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

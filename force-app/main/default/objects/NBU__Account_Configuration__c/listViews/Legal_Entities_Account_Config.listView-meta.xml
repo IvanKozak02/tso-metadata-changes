@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Legal_Entities_Account_Config</fullName>
+    <columns>NAME</columns>
+    <columns>NBU__Account__c</columns>
+    <columns>NIBA__Main_PNL_Account__c</columns>
+    <columns>NIBA__Write_Off_Account__c</columns>
+    <columns>NIBA__Rate_Of_Exchange_Account__c</columns>
+    <columns>NBU__Brokerage_Calculation_Method__c</columns>
+    <columns>NBU__Default_Brokerage_Account__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>RECORDTYPE</field>
+        <operation>equals</operation>
+        <value>NBU__Account_Configuration__c.NIBA__Legal_Entity_Configuration</value>
+    </filters>
+    <filters>
+        <field>CREATEDBY_USER</field>
+        <operation>equals</operation>
+        <value>Adrian Ene</value>
+    </filters>
+    <label>Legal Entities Account Config</label>
+</ListView>

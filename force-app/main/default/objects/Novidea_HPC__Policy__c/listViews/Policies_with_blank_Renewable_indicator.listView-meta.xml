@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Policies_with_blank_Renewable_indicator</fullName>
+    <columns>NAME</columns>
+    <columns>Novidea_HPC__Policy_Header__c</columns>
+    <columns>Novidea_HPC__Risk_Reference__c</columns>
+    <columns>Novidea_HPC__Class__c</columns>
+    <columns>Novidea_HPC__Expiration_Date__c</columns>
+    <columns>OWNER.ALIAS</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>RECORDTYPE</field>
+        <operation>equals</operation>
+        <value>Novidea_HPC__Policy__c.Novidea_HPC__Declaration_Multi_Section,Novidea_HPC__Policy__c.Novidea_HPC__Multi_Section</value>
+    </filters>
+    <filters>
+        <field>Novidea_HPC__Status__c</field>
+        <operation>equals</operation>
+        <value>Signed-down</value>
+    </filters>
+    <filters>
+        <field>Novidea_HPC__Is_Latest__c</field>
+        <operation>equals</operation>
+        <value>1</value>
+    </filters>
+    <filters>
+        <field>Novidea_HPC__Renewal_Type__c</field>
+        <operation>equals</operation>
+    </filters>
+    <filters>
+        <field>Novidea_HPC__Renewed__c</field>
+        <operation>equals</operation>
+        <value>0</value>
+    </filters>
+    <filters>
+        <field>Novidea_HPC__Expiration_Date__c</field>
+        <operation>lessOrEqual</operation>
+        <value>NEXT_90_DAYS</value>
+    </filters>
+    <label>Policies with blank Renewable indicator</label>
+</ListView>

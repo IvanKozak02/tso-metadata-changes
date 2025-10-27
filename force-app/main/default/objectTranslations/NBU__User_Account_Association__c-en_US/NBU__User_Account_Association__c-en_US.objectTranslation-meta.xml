@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>User Legal Entity Association</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>User Legal Entity Associations</value>
+    </caseValues>
+    <nameFieldLabel>User Legal Entity Association Name</nameFieldLabel>
+    <quickActions>
+        <label><!-- Activate User Association --></label>
+        <name>Activate_User_Association</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Deactivate User Association --></label>
+        <name>Deactivate_User_Association</name>
+    </quickActions>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- Only Legal entity Accounts can be associated to a User. --></errorMessage>
+        <name>AccountMustBeLegalEntity</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- There&apos;s already an active association to a higher level legal entity. --></errorMessage>
+        <name>HigherLevelAssociationIsActive</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Please associate a user to level 1 (Legal Entity), 4 (Division) or 8 (Branch). --></errorMessage>
+        <name>LegalEntityLevelNotAllowed</name>
+    </validationRules>
+</CustomObjectTranslation>

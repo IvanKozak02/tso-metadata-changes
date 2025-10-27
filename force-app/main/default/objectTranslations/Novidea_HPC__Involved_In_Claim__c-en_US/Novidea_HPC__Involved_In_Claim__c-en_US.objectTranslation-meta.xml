@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Involved Party</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Involved Parties</value>
+    </caseValues>
+    <layouts>
+        <layout>Car_Non_package</layout>
+        <sections>
+            <label><!-- (DEPRECATED) Information --></label>
+            <section>(DEPRECATED) Information</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) System Information --></label>
+            <section>(DEPRECATED) System Information</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) קישורים מותאמים אישית --></label>
+            <section>(DEPRECATED) קישורים מותאמים אישית</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Involved In Claim Layout_Non_Package</layout>
+        <sections>
+            <label><!-- (DEPRECATED) Information --></label>
+            <section>(DEPRECATED) Information</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) System Information --></label>
+            <section>(DEPRECATED) System Information</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) קישורים מותאמים אישית --></label>
+            <section>(DEPRECATED) קישורים מותאמים אישית</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Involved Party_Non_Package</layout>
+        <sections>
+            <label><!-- (DEPRECATED) Custom Links --></label>
+            <section>(DEPRECATED) Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) Fields --></label>
+            <section>(DEPRECATED) Fields</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) System Information --></label>
+            <section>(DEPRECATED) System Information</section>
+        </sections>
+    </layouts>
+    <nameFieldLabel>Involved Parties Name</nameFieldLabel>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>

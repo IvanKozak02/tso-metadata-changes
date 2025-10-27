@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>DeactivationDateBasedOnAccountStatus</fullName>
+    <active>false</active>
+    <description>HIBL-108|HIBL-735 Requirement 6 - Prevents populating Deactivation Date based on Account Status</description>
+    <errorConditionFormula>AND(
+$Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+OR(
+$RecordType.DeveloperName  = &quot;Business&quot;,
+$RecordType.DeveloperName = &quot;Third_Party&quot;,
+$RecordType.DeveloperName = &quot;Carrier&quot;
+),
+AND(
+NOT(TEXT(Novidea_HPC__Status__c)= &quot;Temporary approval&quot;),
+NOT(TEXT(Novidea_HPC__Status__c)= &quot;Temporary Qualified&quot;),
+NOT(TEXT(Novidea_HPC__Status__c)= &quot;Temporary Lapsed&quot;),
+NOT(TEXT(Novidea_HPC__Status__c)= &quot;Run off&quot;)
+),
+ISCHANGED(Novidea_HPC__Deactivation_Date__c)
+)</errorConditionFormula>
+    <errorDisplayField>Novidea_HPC__Deactivation_Date__c</errorDisplayField>
+    <errorMessage>Deactivation Date should be populated only for Temporary Approval / Temporary Qualified / Temporary Lapsed / Runoff  Account Status</errorMessage>
+</ValidationRule>

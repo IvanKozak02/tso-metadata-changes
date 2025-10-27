@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Binder_Limit_Alert_Range</fullName>
+    <active>true</active>
+    <description>f-PBI84237-HIBLADO-877-HIBL-2267-GPI_Limits_Alerts_Names_&amp;_Logic_Changes</description>
+    <errorConditionFormula>AND(
+$Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+OR(
+ Binder_Limit_Notification__c &lt; 0.50,
+ Binder_Limit_Notification__c &gt;= 1,
+ Binder_Limit_Notification__c &lt; Early_Notification__c 
+)
+)</errorConditionFormula>
+    <errorDisplayField>Binder_Limit_Notification__c</errorDisplayField>
+    <errorMessage>The field&apos;s value should be between 50% and 100%, and higher than Early Notification&apos;s value.</errorMessage>
+</ValidationRule>

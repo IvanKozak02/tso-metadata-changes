@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Closed Reason --></label>
+    <name>Closed_Reason__c</name>
+    <picklistValues>
+        <masterLabel>Client doesn&apos;t want to proceed</masterLabel>
+        <translation><!-- Client doesn&apos;t want to proceed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Client expectations cannot be met</masterLabel>
+        <translation><!-- Client expectations cannot be met --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Created in error</masterLabel>
+        <translation><!-- Created in error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Due diligence checks failed</masterLabel>
+        <translation><!-- Due diligence checks failed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Duplicate</masterLabel>
+        <translation><!-- Duplicate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No market appetite</masterLabel>
+        <translation><!-- No market appetite --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No response from client</masterLabel>
+        <translation><!-- No response from client --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not commercially viable</masterLabel>
+        <translation><!-- Not commercially viable --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Outside of our appetite</masterLabel>
+        <translation><!-- Outside of our appetite --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Overseas licence requirements not met</masterLabel>
+        <translation><!-- Overseas licence requirements not met --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wholesaler lost the direct</masterLabel>
+        <translation><!-- Wholesaler lost the direct --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

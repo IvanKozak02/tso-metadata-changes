@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Risk</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Risks</value>
+    </caseValues>
+    <layouts>
+        <layout>Home Owner_Non_Package</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- property --></label>
+            <section>property</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Personal Auto_Non_Package</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Drivers Information --></label>
+            <section>Drivers Information</section>
+        </sections>
+        <sections>
+            <label><!-- Vehicle Information --></label>
+            <section>Vehicle Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Policy Auto Detailed_Non_Package</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Drivers Information --></label>
+            <section>Drivers Information</section>
+        </sections>
+        <sections>
+            <label><!-- Vehicle Information --></label>
+            <section>Vehicle Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Policy Homeowner Detailed_Non_Package</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Property --></label>
+            <section>Property</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Product Layout_Non_Package</layout>
+        <sections>
+            <label><!-- Commission --></label>
+            <section>Commission</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Fees --></label>
+            <section>Fees</section>
+        </sections>
+        <sections>
+            <label><!-- Liability --></label>
+            <section>Liability</section>
+        </sections>
+        <sections>
+            <label><!-- New Section --></label>
+            <section>New Section</section>
+        </sections>
+        <sections>
+            <label><!-- Premium --></label>
+            <section>Premium</section>
+        </sections>
+        <sections>
+            <label><!-- Relations --></label>
+            <section>Relations</section>
+        </sections>
+        <sections>
+            <label><!-- Vehicle Details --></label>
+            <section>Vehicle Details</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Risk Section - Generic</layout>
+        <sections>
+            <label><!-- Commission --></label>
+            <section>Commission</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Liability --></label>
+            <section>Liability</section>
+        </sections>
+        <sections>
+            <label><!-- Related Object --></label>
+            <section>Related Object</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Risk Section - Generic_Non_Package</layout>
+        <sections>
+            <label><!-- Commission --></label>
+            <section>Commission</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Liability --></label>
+            <section>Liability</section>
+        </sections>
+        <sections>
+            <label><!-- Related Object --></label>
+            <section>Related Object</section>
+        </sections>
+    </layouts>
+    <nameFieldLabel>Risk Name</nameFieldLabel>
+    <quickActions>
+        <label><!-- Header Risk Details --></label>
+        <name>Header_Risk_Details</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Header Risk Details For Binders --></label>
+        <name>Header_Risk_Details_For_Binders</name>
+    </quickActions>
+    <startsWith>Consonant</startsWith>
+    <webLinks>
+        <label><!-- New_MLE_Quotation --></label>
+        <name>New_MLE_Quotation</name>
+    </webLinks>
+</CustomObjectTranslation>

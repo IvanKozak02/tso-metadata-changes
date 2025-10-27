@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Primary Endorsement Reason --></label>
+    <name>Primary_Endorsement_Reason__c</name>
+    <picklistValues>
+        <masterLabel>Adding an Insured</masterLabel>
+        <translation><!-- Adding an Insured --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Administrative Correction (internally raised)</masterLabel>
+        <translation><!-- Administrative Correction (internally raised) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Amendment of Cover</masterLabel>
+        <translation><!-- Amendment of Cover --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BIPAR</masterLabel>
+        <translation><!-- BIPAR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Better Terms Elsewhere</masterLabel>
+        <translation><!-- Better Terms Elsewhere --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Carrier Reinstated</masterLabel>
+        <translation><!-- Carrier Reinstated --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Carrier Unsuitable</masterLabel>
+        <translation><!-- Carrier Unsuitable --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ceased Trading</masterLabel>
+        <translation><!-- Ceased Trading --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Change of Appetite</masterLabel>
+        <translation><!-- Change of Appetite --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Claims Service</masterLabel>
+        <translation><!-- Claims Service --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Clause Change</masterLabel>
+        <translation><!-- Clause Change --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Client Acquired / Merged</masterLabel>
+        <translation><!-- Client Acquired / Merged --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Client Name / Address Change</masterLabel>
+        <translation><!-- Client Name / Address Change --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Client Reinstated</masterLabel>
+        <translation><!-- Client Reinstated --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cover No Longer Required</masterLabel>
+        <translation><!-- Cover No Longer Required --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Declarations on Adjustable Policy</masterLabel>
+        <translation><!-- Declarations on Adjustable Policy --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Extensions to Period</masterLabel>
+        <translation><!-- Extensions to Period --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fee</masterLabel>
+        <translation><!-- Fee --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Insurer Specific Endorsement</masterLabel>
+        <translation><!-- Insurer Specific Endorsement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lack of Reinsurance Capacity</masterLabel>
+        <translation><!-- Lack of Reinsurance Capacity --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Long Term Agreement Re-Signing</masterLabel>
+        <translation><!-- Long Term Agreement Re-Signing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mid-Term Market Change</masterLabel>
+        <translation><!-- Mid-Term Market Change --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Non-Payment</masterLabel>
+        <translation><!-- Non-Payment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Outside of LTA Provisions</masterLabel>
+        <translation><!-- Outside of LTA Provisions --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Outside of Our Appetite</masterLabel>
+        <translation><!-- Outside of Our Appetite --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Policy Cancelled in Error</masterLabel>
+        <translation><!-- Policy Cancelled in Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Policy Correction (externally raised)</masterLabel>
+        <translation><!-- Policy Correction (externally raised) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Poor Service / Complaint</masterLabel>
+        <translation><!-- Poor Service / Complaint --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Premium Correction</masterLabel>
+        <translation><!-- Premium Correction --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Product Cancelled Within Cooling Off Period</masterLabel>
+        <translation><!-- Product Cancelled Within Cooling Off Period --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Product Unsuitable / Misunderstood</masterLabel>
+        <translation><!-- Product Unsuitable / Misunderstood --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Profit Commission</masterLabel>
+        <translation><!-- Profit Commission --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Run Out of Capacity</masterLabel>
+        <translation><!-- Run Out of Capacity --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Schedule Update</masterLabel>
+        <translation><!-- Schedule Update --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Subjectivities / Warranties</masterLabel>
+        <translation><!-- Subjectivities / Warranties --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tax Schedules</masterLabel>
+        <translation><!-- Tax Schedules --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Third Party Binder BDX Declaration</masterLabel>
+        <translation><!-- Third Party Binder BDX Declaration --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tidy Up (multiple immediate additions at inception)</masterLabel>
+        <translation><!-- Tidy Up (multiple immediate additions at inception) --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

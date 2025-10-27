@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Usage__c</fullName>
+    <description>Where the insurable interest under the Market Reform Contract is a vehicle (from a defined list), whether it is used for private or commercial purposes. Where it is used for commercial purposes, the nature of those purposes must be specified from a defined list.</description>
+    <inlineHelpText>Where the insurable interest under the Market Reform Contract is a vehicle (from a defined list), whether it is used for private or commercial purposes. Where it is used for commercial purposes, the nature of those purposes must be specified from a defined list.</inlineHelpText>
+    <label>Usage</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Pleasure or Recreation or Sport</fullName>
+                <default>false</default>
+                <label>Pleasure or Recreation or Sport</label>
+            </value>
+            <value>
+                <fullName>Commercial - Domestic Transportation of People or Goods</fullName>
+                <default>false</default>
+                <label>Commercial - Domestic Transportation of People or Goods</label>
+            </value>
+            <value>
+                <fullName>Commercial - International Transportation of People or Goods</fullName>
+                <default>false</default>
+                <label>Commercial - International Transportation of People or Goods</label>
+            </value>
+            <value>
+                <fullName>Commercial - International Fishing</fullName>
+                <default>false</default>
+                <label>Commercial - International Fishing</label>
+            </value>
+            <value>
+                <fullName>Commercial - Other Domestic Use</fullName>
+                <default>false</default>
+                <label>Commercial - Other Domestic Use</label>
+            </value>
+            <value>
+                <fullName>Commercial - Domestic Fishing</fullName>
+                <default>false</default>
+                <label>Commercial - Domestic Fishing</label>
+            </value>
+            <value>
+                <fullName>Commercial - Other International Use</fullName>
+                <default>false</default>
+                <label>Commercial - Other International Use</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

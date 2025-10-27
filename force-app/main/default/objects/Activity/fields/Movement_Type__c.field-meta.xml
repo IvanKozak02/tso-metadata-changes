@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Movement_Type__c</fullName>
+    <description>f-PBI97980-HIBLADO-1197-HIBL-3001-Create_Claim_Update</description>
+    <label>Movement Type</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Processing_Type__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Reserve</fullName>
+                <default>false</default>
+                <label>Reserve</label>
+            </value>
+            <value>
+                <fullName>Payment</fullName>
+                <default>false</default>
+                <label>Payment</label>
+            </value>
+            <value>
+                <fullName>Refund</fullName>
+                <default>false</default>
+                <label>Refund</label>
+            </value>
+            <value>
+                <fullName>Recovery</fullName>
+                <default>false</default>
+                <label>Recovery</label>
+            </value>
+            <value>
+                <fullName>Non-Financial Payment</fullName>
+                <default>false</default>
+                <label>Non-Financial Payment</label>
+            </value>
+            <value>
+                <fullName>Non-Financial Refund</fullName>
+                <default>false</default>
+                <label>Non-Financial Refund</label>
+            </value>
+            <value>
+                <fullName>Direct Payment</fullName>
+                <default>false</default>
+                <label>Direct Payment</label>
+            </value>
+            <value>
+                <fullName>Direct Refund</fullName>
+                <default>false</default>
+                <label>Direct Refund</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Advice only</controllingFieldValue>
+            <controllingFieldValue>Fees only</controllingFieldValue>
+            <valueName>Reserve</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Settlement Advice</controllingFieldValue>
+            <controllingFieldValue>Fees only</controllingFieldValue>
+            <valueName>Payment</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Settlement Advice</controllingFieldValue>
+            <controllingFieldValue>Fees only</controllingFieldValue>
+            <valueName>Refund</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Settlement Advice</controllingFieldValue>
+            <controllingFieldValue>Fees only</controllingFieldValue>
+            <valueName>Recovery</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Direct settlements</controllingFieldValue>
+            <valueName>Direct Payment</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Direct settlements</controllingFieldValue>
+            <valueName>Direct Refund</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Non-Financial</controllingFieldValue>
+            <valueName>Non-Financial Payment</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Non-Financial</controllingFieldValue>
+            <valueName>Non-Financial Refund</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

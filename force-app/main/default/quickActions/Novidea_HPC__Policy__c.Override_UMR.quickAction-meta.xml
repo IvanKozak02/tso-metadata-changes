@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QuickAction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>f-PBI17528-HIBLADO-916-HIBL-2339-Overriding_the_automated_UMR_reference_generated_for_the_renewal_binder_Lineslip_record</description>
+    <flowDefinition>FL_Override_UMR</flowDefinition>
+    <label>Override UMR</label>
+    <optionsCreateFeedItem>false</optionsCreateFeedItem>
+    <type>Flow</type>
+</QuickAction>

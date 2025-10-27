@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Payment Request</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Payment Requests</value>
+    </caseValues>
+    <nameFieldLabel>Payment Request</nameFieldLabel>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- Only IBA users can create Payment Requests --></errorMessage>
+        <name>Cashiers_cannot_create_Payment_Requests</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Only IBA Managers can approve a payment request --></errorMessage>
+        <name>Only_IVA_Managers_can_approve</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- The submitter cannot approve/reject his own Payment Request --></errorMessage>
+        <name>Same_User_Cannot_Approve_Payment_Request</name>
+    </validationRules>
+    <webLinks>
+        <label><!-- Export_to_BACS --></label>
+        <name>Export_to_BACS</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- New --></label>
+        <name>New</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- New_Export_to_BACS --></label>
+        <name>New_Export_to_BACS</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- New_Remittance --></label>
+        <name>New_Remittance</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- New_Set_As_Paid --></label>
+        <name>New_Set_As_Paid</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Remittance --></label>
+        <name>Remittance</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Set_As_Paid --></label>
+        <name>Set_As_Paid</name>
+    </webLinks>
+</CustomObjectTranslation>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Risk_Bordereau_Report</fullName>
+    <availability>online</availability>
+    <description>UKP-2528</description>
+    <displayType>button</displayType>
+    <encodingKey>UTF-8</encodingKey>
+    <linkType>url</linkType>
+    <masterLabel>Risk Bordereau Report (Deprecated)</masterLabel>
+    <openType>replace</openType>
+    <protected>false</protected>
+    <url>/apex/NBU__GenericForm?id={!Novidea_HPC__Bordereau__c.Id}&amp;formType=Risk_Bordereau</url>
+</WebLink>

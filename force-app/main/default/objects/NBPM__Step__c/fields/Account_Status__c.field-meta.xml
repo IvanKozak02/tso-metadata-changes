@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account_Status__c</fullName>
+    <description>HIBL-3032.</description>
+    <inlineHelpText>Represents the &apos;Account Status&apos; field on the Account.</inlineHelpText>
+    <label>Account Status</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Account_Status_Controller__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetName>Account_Status</valueSetName>
+        <valueSettings>
+            <controllingFieldValue>Pending</controllingFieldValue>
+            <controllingFieldValue>Temporary Lapsed</controllingFieldValue>
+            <controllingFieldValue>Prohibited</controllingFieldValue>
+            <controllingFieldValue>Lapsed</controllingFieldValue>
+            <controllingFieldValue>Archived</controllingFieldValue>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Temporary approval</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Pending</controllingFieldValue>
+            <controllingFieldValue>Temporary approval</controllingFieldValue>
+            <controllingFieldValue>Temporary Lapsed</controllingFieldValue>
+            <controllingFieldValue>Prohibited</controllingFieldValue>
+            <controllingFieldValue>Lapsed</controllingFieldValue>
+            <controllingFieldValue>Archived</controllingFieldValue>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Prohibited</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Pending</controllingFieldValue>
+            <controllingFieldValue>Prohibited</controllingFieldValue>
+            <controllingFieldValue>Archived</controllingFieldValue>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Archived</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Temporary approval</controllingFieldValue>
+            <controllingFieldValue>Prohibited</controllingFieldValue>
+            <controllingFieldValue>Archived</controllingFieldValue>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Temporary Lapsed</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Temporary approval</controllingFieldValue>
+            <controllingFieldValue>Temporary Lapsed</controllingFieldValue>
+            <controllingFieldValue>Prohibited</controllingFieldValue>
+            <controllingFieldValue>Lapsed</controllingFieldValue>
+            <controllingFieldValue>Archived</controllingFieldValue>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Run off</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Temporary Lapsed</controllingFieldValue>
+            <controllingFieldValue>Prohibited</controllingFieldValue>
+            <controllingFieldValue>Archived</controllingFieldValue>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Lapsed</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Run off</controllingFieldValue>
+            <controllingFieldValue>Prohibited</controllingFieldValue>
+            <controllingFieldValue>Lapsed</controllingFieldValue>
+            <controllingFieldValue>Archived</controllingFieldValue>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Closed</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Prohibited</controllingFieldValue>
+            <controllingFieldValue>Archived</controllingFieldValue>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Pending</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

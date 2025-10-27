@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account_of_Producing_Intermediary_Contac</fullName>
+    <active>true</active>
+    <errorConditionFormula>Producing_Intermediary_Contact__r.AccountId !=   Producing_Intermediary__c &amp;&amp; Producing_Intermediary_Contact__c != null</errorConditionFormula>
+    <errorDisplayField>Producing_Intermediary_Contact__c</errorDisplayField>
+    <errorMessage>Value does not exist or does not match filter criteria.</errorMessage>
+</ValidationRule>

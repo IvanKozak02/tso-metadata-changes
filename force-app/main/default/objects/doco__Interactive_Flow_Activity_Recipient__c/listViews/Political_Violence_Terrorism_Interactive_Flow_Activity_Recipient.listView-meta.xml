@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Political_Violence_Terrorism_Interactive_Flow_Activity_Recipient</fullName>
+    <filterScope>Queue</filterScope>
+    <label>Political Violence / Terrorism</label>
+    <queue>Political_Violence_Terrorism</queue>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

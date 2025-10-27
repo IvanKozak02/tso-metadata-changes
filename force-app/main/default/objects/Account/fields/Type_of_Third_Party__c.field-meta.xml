@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Type_of_Third_Party__c</fullName>
+    <label>Type of Third Party</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Claims Expert</fullName>
+                <default>false</default>
+                <label>Claims Expert</label>
+            </value>
+            <value>
+                <fullName>Risk Expert</fullName>
+                <default>false</default>
+                <label>Risk Expert</label>
+            </value>
+            <value>
+                <fullName>Placing Expert</fullName>
+                <default>false</default>
+                <label>Placing Expert</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

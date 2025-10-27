@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LimitStatusUpdateToScpApprover</fullName>
+    <active>true</active>
+    <description>HIBL-3820. Mimics same validation on Account Status.</description>
+    <errorConditionFormula>AND (
+$Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+ISCHANGED(Account_Status__c),
+OR(
+ISPICKVAL(PRIORVALUE(Account_Status__c),&apos;Prohibited&apos;),
+ISPICKVAL(PRIORVALUE(Account_Status__c),&apos;Archived&apos;),
+ISPICKVAL(PRIORVALUE(Account_Status__c),&apos;Closed&apos;)
+),
+NOT(
+OR(
+$UserRole.DeveloperName = &apos;SCP_Approver&apos;,
+$UserRole.DeveloperName = &apos;Administrator&apos;
+)
+)
+)</errorConditionFormula>
+    <errorDisplayField>Account_Status__c</errorDisplayField>
+    <errorMessage>Only a SCP Approver user can update the Status of ‘Prohibited’, ‘Archived’ or ‘Closed’</errorMessage>
+</ValidationRule>

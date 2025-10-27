@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Binder_Section</fullName>
+    <fields>Name</fields>
+    <fields>Novidea_HPC__Main_Policy__c</fields>
+    <fields>RecordTypeId</fields>
+    <fields>Novidea_HPC__Section_Reference__c</fields>
+    <fields>Novidea_HPC__Order_Hereon__c</fields>
+    <fields>Novidea_HPC__Unique_Market_Reference__c</fields>
+    <label>Binder Section</label>
+</CompactLayout>

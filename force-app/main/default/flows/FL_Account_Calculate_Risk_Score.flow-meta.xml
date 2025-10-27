@@ -1,0 +1,503 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <description>HIBL-2586. Aura component that refreshes the record page to show field updates.</description>
+        <name>a_Refresh_Record_Page</name>
+        <label>Refresh Record Page</label>
+        <locationX>182</locationX>
+        <locationY>1658</locationY>
+        <actionName>c:OpenURLFlowAction</actionName>
+        <actionType>component</actionType>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>URL</name>
+            <value>
+                <elementReference>f_Text_URL</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>BrowserMode</name>
+            <value>
+                <stringValue>sametab</stringValue>
+            </value>
+        </inputParameters>
+        <nameSegment>c:OpenURLFlowAction</nameSegment>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </actionCalls>
+    <apiVersion>59.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <description>HIBL-2586. Add the score to the threshold.</description>
+        <name>as_Concatenate_Score</name>
+        <label>Concatenate Score</label>
+        <locationX>206</locationX>
+        <locationY>674</locationY>
+        <assignmentItems>
+            <assignToReference>var_number_rating_threshold</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <elementReference>loop_Over_Risk_Rating_Score_Setting.Score__c</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>loop_Over_Risk_Rating_Score_Setting</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <description>HIBL-2586. If we don&apos;t have any values from CMDT table than just zero the score.</description>
+        <name>as_Zero_threshold</name>
+        <label>Zero threshold</label>
+        <locationX>246</locationX>
+        <locationY>458</locationY>
+        <assignmentItems>
+            <assignToReference>var_number_rating_threshold</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <numberValue>0.0</numberValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>ch_risk_is_low</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <description>HIBL-2586. Assign the low risk values to the triggering Account records field.</description>
+        <name>assign_low_risk_values_to_triggering_record</name>
+        <label>Low risk</label>
+        <locationX>50</locationX>
+        <locationY>1142</locationY>
+        <assignmentItems>
+            <assignToReference>recordId.Risk_Rating_Score__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Low</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>assign_threshold_values</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <description>HIBL-2586. Assign the total score to the triggering Account field.</description>
+        <name>assign_threshold_values</name>
+        <label>Threshold values</label>
+        <locationX>182</locationX>
+        <locationY>1334</locationY>
+        <assignmentItems>
+            <assignToReference>recordId.Rating_Threshold__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>var_number_rating_threshold</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>update_triggering_account</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <description>HIBL-2586. Assign the very low risk values to the triggering Account records field.</description>
+        <name>assign_very_low_risk_values_to_triggering_record</name>
+        <label>Very Low risk</label>
+        <locationX>314</locationX>
+        <locationY>1142</locationY>
+        <assignmentItems>
+            <assignToReference>recordId.Risk_Rating_Score__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Very Low</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>assign_threshold_values</targetReference>
+        </connector>
+    </assignments>
+    <decisions>
+        <description>HIBL-2586.</description>
+        <name>ch_Add_Score</name>
+        <label>Add Score</label>
+        <locationX>338</locationX>
+        <locationY>566</locationY>
+        <defaultConnector>
+            <targetReference>loop_Over_Risk_Rating_Score_Setting</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>No</defaultConnectorLabel>
+        <rules>
+            <name>yes_add_score</name>
+            <conditionLogic>(1 AND 2) OR (3 AND 4) OR (5 AND 6) OR (7 AND 8)</conditionLogic>
+            <conditions>
+                <leftValueReference>loop_Over_Risk_Rating_Score_Setting.Name_API__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>CPI__c</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>recordId.CPI__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <elementReference>loop_Over_Risk_Rating_Score_Setting.Value_API__c</elementReference>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>loop_Over_Risk_Rating_Score_Setting.Name_API__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Approval_related_class__c</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>recordId.Approval_related_class__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <elementReference>loop_Over_Risk_Rating_Score_Setting.Value_API__c</elementReference>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>loop_Over_Risk_Rating_Score_Setting.Name_API__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Industry</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>recordId.Industry</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <elementReference>loop_Over_Risk_Rating_Score_Setting.Value_API__c</elementReference>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>loop_Over_Risk_Rating_Score_Setting.Name_API__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Screening_Matches__c</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>recordId.Screening_Matches__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <elementReference>loop_Over_Risk_Rating_Score_Setting.Value_API__c</elementReference>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>as_Concatenate_Score</targetReference>
+            </connector>
+            <label>Yes</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <description>HIBL-2586. Check if we found relevant records to check against the triggering Account data.</description>
+        <name>ch_Found_Risk_Rating_Score_Settings_records</name>
+        <label>Found Risk Rating Score Settings records</label>
+        <locationX>182</locationX>
+        <locationY>350</locationY>
+        <defaultConnector>
+            <targetReference>as_Zero_threshold</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>No</defaultConnectorLabel>
+        <rules>
+            <name>yes_found_risk_rating_score_settings_records</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>var_col_record_risk_rating_score_setting</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>loop_Over_Risk_Rating_Score_Setting</targetReference>
+            </connector>
+            <label>Yes</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <description>HIBL-2586. Make sure we have a record id to updated.</description>
+        <name>ch_Got_triggering_record_Id</name>
+        <label>Got triggering record Id</label>
+        <locationX>512</locationX>
+        <locationY>134</locationY>
+        <defaultConnector>
+            <isGoTo>true</isGoTo>
+            <targetReference>ERROR_Fail_Screen</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>No</defaultConnectorLabel>
+        <rules>
+            <name>yes_got_record_id</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>recordId.Id</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>get_Risk_Rating_Score_Setting</targetReference>
+            </connector>
+            <label>Yes</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <description>HIBL-2586. Check if the score is greater than the threshold.</description>
+        <name>ch_risk_is_low</name>
+        <label>Risk is low</label>
+        <locationX>182</locationX>
+        <locationY>1034</locationY>
+        <defaultConnector>
+            <targetReference>assign_very_low_risk_values_to_triggering_record</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>No</defaultConnectorLabel>
+        <rules>
+            <name>yes_risk_is_low</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>var_number_rating_threshold</leftValueReference>
+                <operator>GreaterThan</operator>
+                <rightValue>
+                    <numberValue>9.0</numberValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>assign_low_risk_values_to_triggering_record</targetReference>
+            </connector>
+            <label>Yes</label>
+        </rules>
+    </decisions>
+    <description>UAT_Great_Button_Loads_PROD_URL</description>
+    <environments>Default</environments>
+    <formulas>
+        <description>HIBL-2586. Calculate the Approval-related Class score.</description>
+        <name>f_number_Approval_related_class_score</name>
+        <dataType>Number</dataType>
+        <expression>CASE({!recordId.Approval_related_class__c},
+&apos;Prof Indemnity, D&amp;O&apos;,1,
+&apos;Trade Credit / Surety Bond&apos;,2,
+&apos;Property / TP Liability / Motor / PA / Contingency / PR&amp;SC&apos;,3,
+&apos;Marine / Specie / Cargo / Fine Art / Energy / Construction&apos;,4,
+0)</expression>
+        <scale>0</scale>
+    </formulas>
+    <formulas>
+        <description>HIBL-2586. Calculate the CPI score.</description>
+        <name>f_number_cpi_score</name>
+        <dataType>Number</dataType>
+        <expression>CASE({!recordId.CPI__c},
+&apos;3&apos;,3,
+&apos;5&apos;,5,
+&apos;9&apos;,9,
+0)</expression>
+        <scale>0</scale>
+    </formulas>
+    <formulas>
+        <description>HIBL-2586. Calculates the Industry field score.</description>
+        <name>f_number_Industry_score</name>
+        <dataType>Number</dataType>
+        <expression>CASE({!recordId.Industry},
+&apos;Oil &amp; Gas / Power Generation&apos;,5,
+&apos;Infrastructure (roads, railways, ports)&apos;,5,
+&apos;Cargo / Transportation: Oil &amp; Gas&apos;,5,
+&apos;Defence / Weapons &amp; Munitions&apos;,9,
+0)</expression>
+        <scale>0</scale>
+    </formulas>
+    <formulas>
+        <description>HIBL-2586. Calculates the Screening Matches field score.</description>
+        <name>f_number_Screening_Matches_score</name>
+        <dataType>Number</dataType>
+        <expression>CASE({!recordId.Screening_Matches__c},
+&apos;Positive match(es), but not material&apos;,2,
+&apos;PEP / Positive material match(es)&apos;,5,
+0)</expression>
+        <scale>0</scale>
+    </formulas>
+    <formulas>
+        <name>f_Text_URL</name>
+        <dataType>String</dataType>
+        <expression>LEFT({!$Api.Partner_Server_URL_260}, FIND( &quot;/services&quot;, {!$Api.Partner_Server_URL_260})) + &quot;lightning/r/Account/&quot; + CASESAFEID({!recordId.Id})+&quot;/view&quot;</expression>
+    </formulas>
+    <interviewLabel>FL {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>FL Account Calculate Risk Score</label>
+    <loops>
+        <description>HIBL-2586.</description>
+        <name>loop_Over_Risk_Rating_Score_Setting</name>
+        <label>Over Risk Rating Score Setting</label>
+        <locationX>118</locationX>
+        <locationY>458</locationY>
+        <collectionReference>var_col_record_risk_rating_score_setting</collectionReference>
+        <iterationOrder>Asc</iterationOrder>
+        <nextValueConnector>
+            <targetReference>ch_Add_Score</targetReference>
+        </nextValueConnector>
+        <noMoreValuesConnector>
+            <targetReference>ch_risk_is_low</targetReference>
+        </noMoreValuesConnector>
+    </loops>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>Flow</processType>
+    <recordLookups>
+        <description>HIBL-2586. Get Risk Rating Score Setting records that have a positive value.</description>
+        <name>get_Risk_Rating_Score_Setting</name>
+        <label>Risk Rating Score Setting</label>
+        <locationX>182</locationX>
+        <locationY>242</locationY>
+        <assignNullValuesIfNoRecordsFound>true</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>ch_Found_Risk_Rating_Score_Settings_records</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Score__c</field>
+            <operator>GreaterThan</operator>
+            <value>
+                <numberValue>0.0</numberValue>
+            </value>
+        </filters>
+        <object>Risk_Rating_Score_Settings__c</object>
+        <outputReference>var_col_record_risk_rating_score_setting</outputReference>
+        <queriedFields>Id</queriedFields>
+        <queriedFields>Name_API__c</queriedFields>
+        <queriedFields>Value_API__c</queriedFields>
+        <queriedFields>Score__c</queriedFields>
+    </recordLookups>
+    <recordUpdates>
+        <description>HIBL-2586. Update the triggering account &apos;Risk Rating Score&apos; &amp; &apos;Rating Threshold&apos; values.</description>
+        <name>update_triggering_account</name>
+        <label>Triggering Account</label>
+        <locationX>182</locationX>
+        <locationY>1442</locationY>
+        <connector>
+            <targetReference>Success_Screen</targetReference>
+        </connector>
+        <faultConnector>
+            <targetReference>ERROR_Fail_Screen</targetReference>
+        </faultConnector>
+        <inputReference>recordId</inputReference>
+    </recordUpdates>
+    <screens>
+        <description>HIBL-2586. And error presented to user.</description>
+        <name>ERROR_Fail_Screen</name>
+        <label>Fail Screen</label>
+        <locationX>578</locationX>
+        <locationY>1550</locationY>
+        <allowBack>false</allowBack>
+        <allowFinish>true</allowFinish>
+        <allowPause>false</allowPause>
+        <fields>
+            <name>error_message</name>
+            <fieldText>&lt;p style=&quot;text-align: center;&quot;&gt;&lt;strong style=&quot;font-size: 16px; color: rgb(228, 17, 49);&quot;&gt;Risk score could not be updated.&lt;/strong&gt;&lt;/p&gt;&lt;p style=&quot;text-align: center;&quot;&gt;&lt;strong style=&quot;font-size: 16px; color: rgb(228, 17, 49);&quot;&gt;Check Account and fields input and consult support or admin if needed.&lt;/strong&gt;&lt;/p&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <nextOrFinishButtonLabel>OK</nextOrFinishButtonLabel>
+        <showFooter>true</showFooter>
+        <showHeader>false</showHeader>
+    </screens>
+    <screens>
+        <description>HIBL-2586. Succesful flow indication to usre.</description>
+        <name>Success_Screen</name>
+        <label>Success Screen</label>
+        <locationX>182</locationX>
+        <locationY>1550</locationY>
+        <allowBack>false</allowBack>
+        <allowFinish>true</allowFinish>
+        <allowPause>false</allowPause>
+        <connector>
+            <targetReference>a_Refresh_Record_Page</targetReference>
+        </connector>
+        <fields>
+            <name>success_message</name>
+            <fieldText>&lt;p style=&quot;text-align: center;&quot;&gt;&lt;strong style=&quot;font-size: 16px; color: rgb(35, 93, 179);&quot;&gt;Risk score was calculated.&lt;/strong&gt;&lt;/p&gt;&lt;p style=&quot;text-align: center;&quot;&gt;&lt;strong style=&quot;font-size: 16px; color: rgb(35, 93, 179);&quot;&gt;Check the &apos;Risk Rating Score&apos; field in the &apos;Screening Details&apos; Section.&lt;/strong&gt;&lt;/p&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <nextOrFinishButtonLabel>Great!</nextOrFinishButtonLabel>
+        <showFooter>true</showFooter>
+        <showHeader>false</showHeader>
+    </screens>
+    <start>
+        <locationX>386</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>ch_Got_triggering_record_Id</targetReference>
+        </connector>
+    </start>
+    <status>Active</status>
+    <textTemplates>
+        <description>HIBL-2586. Stores the triggering Account URL. You can pass it to an action and refresh the page.</description>
+        <name>temp_triggering_account_url</name>
+        <isViewedAsPlainText>true</isViewedAsPlainText>
+        <text>https://hibl.lightning.force.com/lightning/r/Account/{!recordId.Id}/view</text>
+    </textTemplates>
+    <variables>
+        <description>HIBL-2586. Stores the triggering Account record.</description>
+        <name>recordId</name>
+        <dataType>SObject</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+        <objectType>Account</objectType>
+    </variables>
+    <variables>
+        <description>HIBL-2586. Stores Risk Rating Score Setting records.</description>
+        <name>var_col_record_risk_rating_score_setting</name>
+        <dataType>SObject</dataType>
+        <isCollection>true</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <objectType>Risk_Rating_Score_Settings__c</objectType>
+    </variables>
+    <variables>
+        <description>Stores relevant data on all the CMDT &apos;Risk Rating Score Settings&apos; records we want to use.</description>
+        <name>var_col_risk_rating_score_settings</name>
+        <dataType>SObject</dataType>
+        <isCollection>true</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <objectType>Risk_Rating_Score_Setting__mdt</objectType>
+    </variables>
+    <variables>
+        <description>HIBL-2586. Stores the accumulated rating score.</description>
+        <name>var_number_rating_threshold</name>
+        <dataType>Number</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <scale>0</scale>
+        <value>
+            <numberValue>0.0</numberValue>
+        </value>
+    </variables>
+</Flow>

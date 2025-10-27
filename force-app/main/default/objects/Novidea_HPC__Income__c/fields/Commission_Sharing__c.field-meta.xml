@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Commission_Sharing__c</fullName>
+    <description>f-PBI82991-HIBLADO-1118-HIBL-2786-Screen_Layout_And_Fields_For_Commission_Section</description>
+    <inlineHelpText>This is an information only field which indicates how the Slip Brokerage percentage is broken down. It does not drive any calculations / postings.</inlineHelpText>
+    <label>Commission Sharing</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>8</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Percent</type>
+</CustomField>

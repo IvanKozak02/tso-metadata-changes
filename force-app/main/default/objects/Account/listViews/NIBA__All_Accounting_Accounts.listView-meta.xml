@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NIBA__All_Accounting_Accounts</fullName>
+    <columns>ACCOUNT.NAME</columns>
+    <columns>CORE.USERS.ALIAS</columns>
+    <columns>NIBA__Account_Type__c</columns>
+    <columns>NIBA__Accounting_Status__c</columns>
+    <columns>NBU__Sharing_Criteria__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>HPC_Collection__Record_Type_Developer_Name__c</field>
+        <operation>contains</operation>
+        <value>accounting</value>
+    </filters>
+    <label>All Accounting Accounts</label>
+</ListView>

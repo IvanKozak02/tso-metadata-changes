@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Form_Generator</label>
+    <protected>false</protected>
+    <values>
+        <field>NBU__Document_Type__c</field>
+        <value xsi:type="xsd:string">SoA</value>
+    </values>
+    <values>
+        <field>NBU__Email_Recipients_Field__c</field>
+        <value xsi:type="xsd:string">SoA_Email__c</value>
+    </values>
+    <values>
+        <field>NBU__Email_Template_Id__c</field>
+        <value xsi:type="xsd:string">00XQH000000fRNd2AM</value>
+    </values>
+    <values>
+        <field>NBU__Filing_Action__c</field>
+        <value xsi:type="xsd:string">createDocumentFromSFFile</value>
+    </values>
+    <values>
+        <field>NBU__Form_Action__c</field>
+        <value xsi:type="xsd:string">createFile</value>
+    </values>
+    <values>
+        <field>NBU__Form_Id__c</field>
+        <value xsi:type="xsd:string">a3fPv000000i8GPIAY</value>
+    </values>
+    <values>
+        <field>NBU__JSON_Parameters_For_Query__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>NBU__Number_Of_Records__c</field>
+        <value xsi:type="xsd:double">1.0</value>
+    </values>
+    <values>
+        <field>NBU__Object_API_Name__c</field>
+        <value xsi:type="xsd:string">NIBA__Posting_Group__c</value>
+    </values>
+</CustomMetadata>

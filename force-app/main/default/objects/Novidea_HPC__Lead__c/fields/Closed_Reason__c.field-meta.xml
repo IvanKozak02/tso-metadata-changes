@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Closed_Reason__c</fullName>
+    <label>Closed Reason</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Created in error</fullName>
+                <default>false</default>
+                <label>Created in error</label>
+            </value>
+            <value>
+                <fullName>Duplicate</fullName>
+                <default>false</default>
+                <label>Duplicate</label>
+            </value>
+            <value>
+                <fullName>Client doesn&apos;t want to proceed</fullName>
+                <default>false</default>
+                <label>Client doesn&apos;t want to proceed</label>
+            </value>
+            <value>
+                <fullName>No response from client</fullName>
+                <default>false</default>
+                <label>No response from client</label>
+            </value>
+            <value>
+                <fullName>Wholesaler lost the direct</fullName>
+                <default>false</default>
+                <label>Wholesaler lost the direct</label>
+            </value>
+            <value>
+                <fullName>Due diligence checks failed</fullName>
+                <default>false</default>
+                <label>Due diligence checks failed</label>
+            </value>
+            <value>
+                <fullName>Overseas licence requirements not met</fullName>
+                <default>false</default>
+                <label>Overseas licence requirements not met</label>
+            </value>
+            <value>
+                <fullName>Client expectations cannot be met</fullName>
+                <default>false</default>
+                <label>Client expectations cannot be met</label>
+            </value>
+            <value>
+                <fullName>Not commercially viable</fullName>
+                <default>false</default>
+                <label>Not commercially viable</label>
+            </value>
+            <value>
+                <fullName>Outside of our appetite</fullName>
+                <default>false</default>
+                <label>Outside of our appetite</label>
+            </value>
+            <value>
+                <fullName>No market appetite</fullName>
+                <default>false</default>
+                <label>No market appetite</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

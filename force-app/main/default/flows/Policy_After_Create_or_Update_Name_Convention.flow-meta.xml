@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>64.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <description>Tania Lagziel - 28/07/25 - TSO-2722</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>Name_Formula</name>
+        <dataType>String</dataType>
+        <expression>&quot;PL-&quot; &amp; (LEFT({!$Record.NPlacement__Placement__r.NPlacement__Legal_Entity__r.Name}, 2)) &amp; &quot;-&quot; &amp; LEFT({!$Record.NPlacement__Placement__r.Sequential_Number__c},4) &amp; &quot;-&quot; &amp; TEXT(YEAR(TODAY())) &amp; RIGHT(&quot;0&quot; &amp; TEXT(MONTH(TODAY())), 2) &amp; RIGHT(&quot;0&quot; &amp; TEXT(DAY(TODAY())), 2)</expression>
+    </formulas>
+    <interviewLabel>Policy - After Create or Update - Name Convention {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Policy - After Create or Update - Name Convention</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>Update_Placement_Name</name>
+        <label>Update Placement Name</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <inputAssignments>
+            <field>Name</field>
+            <value>
+                <elementReference>Name_Formula</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record.NPlacement__Placement__r</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_Policy_Name</name>
+        <label>Update Policy Name</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Update_Placement_Name</targetReference>
+        </connector>
+        <inputAssignments>
+            <field>Name</field>
+            <value>
+                <elementReference>Name_Formula</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Update_Policy_Name</targetReference>
+        </connector>
+        <doesRequireRecordChangedToMeetCriteria>true</doesRequireRecordChangedToMeetCriteria>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Novidea_HPC__Policy_Source__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>From Placement</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>NPlacement__Placement__c</field>
+            <operator>IsNull</operator>
+            <value>
+                <booleanValue>false</booleanValue>
+            </value>
+        </filters>
+        <object>Novidea_HPC__Policy__c</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

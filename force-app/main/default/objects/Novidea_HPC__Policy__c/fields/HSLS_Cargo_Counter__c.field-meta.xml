@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>HSLS_Cargo_Counter__c</fullName>
+    <description>f-PBI49038-HIBLADO-160-HIBL-167-Policy_and_UMR_Referencing</description>
+    <externalId>false</externalId>
+    <label>HSLS Cargo Counter</label>
+    <precision>4</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

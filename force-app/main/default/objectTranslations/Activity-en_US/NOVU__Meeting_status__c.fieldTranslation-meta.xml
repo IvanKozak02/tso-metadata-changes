@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Meeting status --></label>
+    <name>NOVU__Meeting_status__c</name>
+    <picklistValues>
+        <masterLabel>בקשה לביטול- יש לתאם מחדש</masterLabel>
+        <translation><!-- בקשה לביטול- יש לתאם מחדש --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>הלקוח לא מעוניין בפגישה</masterLabel>
+        <translation><!-- הלקוח לא מעוניין בפגישה --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>התקיימה</masterLabel>
+        <translation><!-- התקיימה --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>לקוח לא הגיע לפגישה-יש לתאם מחדש</masterLabel>
+        <translation><!-- לקוח לא הגיע לפגישה-יש לתאם מחדש --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>פגישה תואמה מחדש</masterLabel>
+        <translation><!-- פגישה תואמה מחדש --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

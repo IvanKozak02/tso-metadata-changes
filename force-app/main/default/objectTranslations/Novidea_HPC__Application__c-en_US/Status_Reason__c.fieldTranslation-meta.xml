@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Status Reason --></label>
+    <name>Status_Reason__c</name>
+    <picklistValues>
+        <masterLabel>Agency with Producer cancelled</masterLabel>
+        <translation><!-- Agency with Producer cancelled --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Business Placed Elsewhere By Producer</masterLabel>
+        <translation><!-- Business Placed Elsewhere By Producer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Business lost by Producer</masterLabel>
+        <translation><!-- Business lost by Producer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Client ceased trading/taken over</masterLabel>
+        <translation><!-- Client ceased trading/taken over --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Client relationship influenced decision</masterLabel>
+        <translation><!-- Client relationship influenced decision --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cover Insufficient</masterLabel>
+        <translation><!-- Cover Insufficient --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cover Not Necessary</masterLabel>
+        <translation><!-- Cover Not Necessary --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Excess / Deductible Too Large</masterLabel>
+        <translation><!-- Excess / Deductible Too Large --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>High Risk Territory Identified</masterLabel>
+        <translation><!-- High Risk Territory Identified --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Market Unacceptable to Client</masterLabel>
+        <translation><!-- Market Unacceptable to Client --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Misrepresentation</masterLabel>
+        <translation><!-- Misrepresentation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No market available</masterLabel>
+        <translation><!-- No market available --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No reason given</masterLabel>
+        <translation><!-- No reason given --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No response received</masterLabel>
+        <translation><!-- No response received --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Poor Service</masterLabel>
+        <translation><!-- Poor Service --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Producer Matched Our Terms</masterLabel>
+        <translation><!-- Producer Matched Our Terms --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Producer relationship influenced decision</masterLabel>
+        <translation><!-- Producer relationship influenced decision --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Quote too high</masterLabel>
+        <translation><!-- Quote too high --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Risk improvements too onerous</masterLabel>
+        <translation><!-- Risk improvements too onerous --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sanctions/Financial Crime Identified</masterLabel>
+        <translation><!-- Sanctions/Financial Crime Identified --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Security Requirements</masterLabel>
+        <translation><!-- Security Requirements --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Self insurance</masterLabel>
+        <translation><!-- Self insurance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Set up in error</masterLabel>
+        <translation><!-- Set up in error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Subjectivities not met</masterLabel>
+        <translation><!-- Subjectivities not met --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Terms not acceptable</masterLabel>
+        <translation><!-- Terms not acceptable --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wholesale Producer acquired</masterLabel>
+        <translation><!-- Wholesale Producer acquired --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

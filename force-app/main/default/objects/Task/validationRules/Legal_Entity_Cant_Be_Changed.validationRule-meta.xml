@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Legal_Entity_Cant_Be_Changed</fullName>
+    <active>true</active>
+    <description>f-PBI76145-HIBLADO-1223-HIBL-3077-Reminder_Create_Tracking_Reminders_fields_and_initial_set_up</description>
+    <errorConditionFormula>AND(
+$Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+RecordType.DeveloperName = &apos;Reminder&apos;,
+NOT(ISBLANK(PRIORVALUE(Legal_Entity__c))),
+ISCHANGED(Legal_Entity__c),
+NOT(ISCHANGED(WhatId))
+)</errorConditionFormula>
+    <errorMessage>(DEPRECATED) The Legal Entity value can&apos;t be manually updated after it was populated</errorMessage>
+</ValidationRule>

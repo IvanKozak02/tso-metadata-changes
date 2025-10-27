@@ -1,0 +1,24 @@
+<template>
+    <div class="slds-combobox">    
+      <div class="slds-form-element">
+          <div class="slds-form-element__control">
+              <div class="slds-combobox_container">
+                  <template if:true={isDisabled}>
+                    <select class="slds-select" id="select-01" name="picklist" onchange={handleChange} disabled>
+                        <template if:true={picklistOptions} for:each={picklistOptions} for:item="con" for:index="index">                        
+                            <option key={con.label} value={con.value} selected={con.selected}>{con.label}</option>                        
+                        </template>
+                    </select>
+                  </template>
+                  <template if:false={isDisabled}>
+                    <select class="slds-select" id="select-02" name="picklist" onchange={handleChange}>
+                        <template if:true={picklistOptions} for:each={picklistOptions} for:item="con" for:index="index">                        
+                            <option key={con.label} value={con.value} selected={con.selected}>{con.label}</option>                        
+                        </template>
+                    </select>
+                  </template>
+              </div>
+          </div>
+      </div>
+  </div>
+  </template>

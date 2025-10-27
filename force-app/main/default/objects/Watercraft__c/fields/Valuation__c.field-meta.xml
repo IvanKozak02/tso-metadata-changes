@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Valuation__c</fullName>
+    <label>Valuation</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Actual Cash Value</fullName>
+                <default>false</default>
+                <label>Actual Cash Value</label>
+            </value>
+            <value>
+                <fullName>Agreed Amount</fullName>
+                <default>false</default>
+                <label>Agreed Amount</label>
+            </value>
+            <value>
+                <fullName>Replacement Cost</fullName>
+                <default>false</default>
+                <label>Replacement Cost</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

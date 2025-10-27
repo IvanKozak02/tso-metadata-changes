@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>52.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <description>{!$Record.Coverholder_Name__c}
+Equals
+{!$Record.Novidea_HPC__Binder_Section__r.Novidea_HPC__Main_Policy__r.Novidea_HPC__Coverholder__r.Name}</description>
+        <name>Set_Coverholder</name>
+        <label>Set Coverholder</label>
+        <locationX>104</locationX>
+        <locationY>600</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.Novidea_Vanilla_Coverholder_Name__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Record.Novidea_HPC__Binder_Section__r.Novidea_HPC__Main_Policy__r.Novidea_HPC__Coverholder__r.Name</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Update</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Set_UMR_and_Risk</name>
+        <label>Set UMR and Risk</label>
+        <locationX>236</locationX>
+        <locationY>384</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.Novidea_HPC__Unique_Market_Reference__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Record.Novidea_HPC__Main_Policy__r.Novidea_HPC__Unique_Market_Reference__c</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>$Record.Novidea_HPC__Risk_Reference__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Record.Novidea_HPC__Main_Policy__r.Novidea_HPC__Risk_Reference__c</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Check_If_Binder_Section_exist</targetReference>
+        </connector>
+    </assignments>
+    <decisions>
+        <name>Check_If_Binder_Section_exist</name>
+        <label>Check If Binder Section exist</label>
+        <locationX>236</locationX>
+        <locationY>492</locationY>
+        <defaultConnector>
+            <targetReference>Update</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Binder_Section_not_empty</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Novidea_HPC__Binder_Section__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Set_Coverholder</targetReference>
+            </connector>
+            <label>Binder Section not empty</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Insert_Update</name>
+        <label>Insert Update</label>
+        <locationX>512</locationX>
+        <locationY>276</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Main_Policy_exists</name>
+            <conditionLogic>(1 AND 2 AND 3) OR (1 AND 4)</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Novidea_HPC__Main_Policy__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Novidea_HPC__Main_Policy__r.Novidea_HPC__Application__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Novidea_HPC__Main_Policy__r.Novidea_HPC__Application__r.Confirm_Quotation_By_Proposal_Related__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Novidea_HPC__Main_Policy__r.Novidea_HPC__Application__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Set_UMR_and_Risk</targetReference>
+            </connector>
+            <label>Main Policy Exists</label>
+        </rules>
+        <rules>
+            <name>Is_Main_Policy</name>
+            <conditionLogic>(1 AND 2 AND 3) OR (1 AND 4)</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Novidea_HPC__Main_Policy__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Novidea_HPC__Application__r.Confirm_Quotation_By_Proposal_Related__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Novidea_HPC__Application__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Novidea_HPC__Application__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <label>Is Main Policy</label>
+        </rules>
+    </decisions>
+    <description>UKP-2772;  UKP-2755; UKP-2772; UKP-3186, UKP-4524, TSOTE-629</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>f_ISNEW</name>
+        <dataType>Boolean</dataType>
+        <expression>ISNEW()</expression>
+    </formulas>
+    <formulas>
+        <name>f_RiskReference</name>
+        <dataType>String</dataType>
+        <expression>IF (ISBLANK ({!$Record.Novidea_HPC__Risk_Reference__c}), 
+{!$Record.Novidea_HPC__Main_Policy__r.Novidea_HPC__Risk_Reference__c}, 
+{!$Record.Novidea_HPC__Risk_Reference__c})</expression>
+    </formulas>
+    <formulas>
+        <name>f_RiskRefNotNull</name>
+        <dataType>String</dataType>
+        <expression>SUBSTITUTE({!$Record.Novidea_HPC__Risk_Reference__c}, &apos;null&apos;,  TEXT({!$Record.Novidea_HPC__Division_Code__c}))</expression>
+    </formulas>
+    <formulas>
+        <name>f_SectionAssignment</name>
+        <dataType>String</dataType>
+        <expression>IF(NOT(ISBLANK({!$Record.Novidea_HPC__Product__r.Novidea_HPC__Section_Assignment__c})), {!$Record.Novidea_HPC__Product__r.Novidea_HPC__Section_Assignment__c}, {!var_CombinedSectionAss})</expression>
+    </formulas>
+    <formulas>
+        <name>f_UMR</name>
+        <dataType>String</dataType>
+        <expression>SUBSTITUTE({!$Record.Novidea_HPC__Unique_Market_Reference__c}, &apos;null&apos;,  TEXT({!$Record.Novidea_HPC__Division_Code__c}))</expression>
+    </formulas>
+    <interviewLabel>FL Policy After Save {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>FL Policy After Save</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>Update</name>
+        <label>Update</label>
+        <locationX>236</locationX>
+        <locationY>792</locationY>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <object>Novidea_HPC__Policy__c</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <scheduledPaths>
+            <name>Run_After_15_Seconds</name>
+            <connector>
+                <targetReference>Insert_Update</targetReference>
+            </connector>
+            <label>Run After 15 Seconds</label>
+            <offsetNumber>0</offsetNumber>
+            <offsetUnit>Minutes</offsetUnit>
+            <recordField>CreatedDate</recordField>
+            <timeSource>RecordField</timeSource>
+        </scheduledPaths>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+    <triggerOrder>800</triggerOrder>
+    <variables>
+        <name>var_CombinedSectionAss</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+</Flow>

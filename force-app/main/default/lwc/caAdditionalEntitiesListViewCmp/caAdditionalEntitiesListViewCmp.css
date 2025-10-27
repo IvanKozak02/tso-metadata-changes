@@ -1,0 +1,21 @@
+.branded-button {
+	--slds-c-button-brand-color-background: #0176d3;
+	--slds-c-button-brand-color-background-active: #014486;
+	--slds-c-button-brand-color-background-hover: #014486;
+	--slds-c-button-brand-color-border: #0176d3;
+	--slds-c-button-brand-color-border-hover: #014486;
+}
+
+.branded-link {
+	--slds-c-button-text-color: #0176d3;
+	--slds-c-button-text-color-active: #0176d3;
+	--slds-c-button-text-color-hover: #0176d3;
+}
+.slds-file-selector__dropzone {
+	border-radius: var(--lwc-borderRadiusMedium,0.25rem);
+    padding-right: var(--lwc-spacingXxxSmall,0.125rem);
+    padding-left: var(--lwc-spacingXxxSmall,0.125rem);
+    padding-top: 0;
+    padding-bottom: 0;
+    border: none;
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LimitStatusUpdateDueDiligenceRejected</fullName>
+    <active>false</active>
+    <description>HIBL-2575. Limit Status updates by current Status.</description>
+    <errorConditionFormula>AND (
+	$Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+	ISCHANGED(Novidea_HPC__Status__c),
+	ISPICKVAL(PRIORVALUE(Novidea_HPC__Status__c),&apos;Due Diligence Rejected&apos;),
+	NOT(ISPICKVAL(Novidea_HPC__Status__c,&apos;Pending&apos;))
+)</errorConditionFormula>
+    <errorMessage>A ‘Due Diligence Rejected’ status only allows you to updated to the following statuses: ‘Pending’</errorMessage>
+</ValidationRule>

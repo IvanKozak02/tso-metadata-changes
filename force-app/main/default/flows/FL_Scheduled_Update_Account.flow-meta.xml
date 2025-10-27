@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>57.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <environments>Default</environments>
+    <formulas>
+        <description>HIBL-108</description>
+        <name>var_f_boolean_istoday</name>
+        <dataType>Boolean</dataType>
+        <expression>{!$Record.Novidea_HPC__Deactivation_Date__c} = TODAY ()</expression>
+    </formulas>
+    <interviewLabel>FL Scheduled Update Account {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>FL Scheduled Update Account</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <description>HIBL-108</description>
+        <name>Update_Account_Status</name>
+        <label>Update_Account_Status</label>
+        <locationX>176</locationX>
+        <locationY>252</locationY>
+        <filterLogic>(1 OR 2) AND 3</filterLogic>
+        <filters>
+            <field>Novidea_HPC__Status__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Temporary approval</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Novidea_HPC__Status__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Temporary Qualified</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Check_Deactivation_Date__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </filters>
+        <inputAssignments>
+            <field>Novidea_HPC__Status__c</field>
+            <value>
+                <stringValue>Temporary Lapsed</stringValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Update_Account_Status</targetReference>
+        </connector>
+        <filterLogic>(1 OR 2) AND 3</filterLogic>
+        <filters>
+            <field>Novidea_HPC__Status__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Temporary Qualified</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Novidea_HPC__Status__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Temporary approval</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Check_Deactivation_Date__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </filters>
+        <object>Account</object>
+        <schedule>
+            <frequency>Daily</frequency>
+            <startDate>2023-05-26</startDate>
+            <startTime>23:30:00.000Z</startTime>
+        </schedule>
+        <triggerType>Scheduled</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NFILING__File_Type_Uncategory_New__c</fullName>
+    <deprecated>false</deprecated>
+    <label>File type uncategory</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>TOBA / CASS</fullName>
+                <default>false</default>
+                <label>TOBA / CASS</label>
+            </value>
+            <value>
+                <fullName>Evidence of Rating</fullName>
+                <default>false</default>
+                <label>Evidence of Rating</label>
+            </value>
+            <value>
+                <fullName>Unapproved Security Letter</fullName>
+                <default>false</default>
+                <label>Unapproved Security Letter</label>
+            </value>
+            <value>
+                <fullName>Insurer Stamp</fullName>
+                <default>false</default>
+                <label>Insurer Stamp</label>
+            </value>
+            <value>
+                <fullName>E&amp;O certificate</fullName>
+                <default>false</default>
+                <label>E&amp;O certificate</label>
+            </value>
+            <value>
+                <fullName>Letter of authority</fullName>
+                <default>false</default>
+                <label>Letter of authority</label>
+            </value>
+            <value>
+                <fullName>UW Agreement to make payment</fullName>
+                <default>false</default>
+                <label>UW Agreement to make payment</label>
+            </value>
+            <value>
+                <fullName>Client Instructions</fullName>
+                <default>false</default>
+                <label>Client Instructions</label>
+            </value>
+            <value>
+                <fullName>Business Partner Questionnaire</fullName>
+                <default>false</default>
+                <label>Business Partner Questionnaire</label>
+            </value>
+            <value>
+                <fullName>Third party questionnaire</fullName>
+                <default>false</default>
+                <label>Third party questionnaire</label>
+            </value>
+            <value>
+                <fullName>Business Case</fullName>
+                <default>false</default>
+                <label>Business Case</label>
+            </value>
+            <value>
+                <fullName>Supporting Information</fullName>
+                <default>false</default>
+                <label>Supporting Information</label>
+            </value>
+            <value>
+                <fullName>Sample</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Sample</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

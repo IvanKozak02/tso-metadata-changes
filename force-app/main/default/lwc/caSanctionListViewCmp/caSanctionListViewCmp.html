@@ -1,0 +1,110 @@
+<!-- sldsValidatorIgnore -->
+<template>
+    <template if:true={recordId}>
+        <div data-name="section" class="slds-section slds-is-open detail-section container">
+            <h3 class="slds-section__title">
+                <button data-name="section-button" data-section-id="section-id"
+                    class="slds-button slds-section__title-action " onclick={handleSectionToggle}>
+                    <div class="slds-clearfix" style="width: 100%;" data-section-id="section-id">
+                        <div class="slds-float_left" data-section-id="section-id">
+                            <lightning-icon data-section-id="section-id" data-id="section-id-hide"
+                                icon-name="utility:chevrondown" alternative-text="down" size="x-small" title="close"
+                                class="slds-p-right_x-small">
+                            </lightning-icon>
+                            <lightning-icon data-section-id="section-id" data-id="section-id-show"
+                                icon-name="utility:chevronright" alternative-text="down" size="x-small" title="close"
+                                class="slds-p-right_x-small" style="display: none">
+                            </lightning-icon>
+                            {sectionLabel}
+
+                        </div>
+                        <div class="slds-float_right branded-button">
+                            <!--<template if:true={buttonCheck}>-->
+                                <lightning-button variant="brand" label={label.buttonLabel} onclick={handleRecheck}
+                                    class="slds-float_left slds-m-right_xx-small" disabled={disableButton}>
+                                </lightning-button>
+                           <!--</template>-->
+                           <!-- <template if:false={buttonCheck}>
+                                <lightning-button variant="brand" label={label.buttonLabel}
+                                    onclick={handleRecheckforAdditional} class="slds-float_left slds-m-right_xx-small"
+                                     disabled={disableButton}>
+                                </lightning-button>
+                            </template>-->
+                            <lightning-button variant="brand" label={label.reviewButton}
+                            onclick={handleReviewAction} class="slds-float_left slds-m-right_xx-small"
+                             disabled={disableButton}>
+                        </lightning-button>
+                            <lightning-button variant="brand" label={label.backLabel} onclick={handleBack}
+                                class="slds-float_right" if:false={isInRecordPage}>
+                            </lightning-button>
+                        </div>
+                    </div>
+                </button>
+
+            </h3>
+            <template if:true={isModalOpen}>
+                <!-- Modal/Popup Box LWC starts here -->
+                <section role="dialog" tabindex="-1" aria-labelledby="modal-heading-01" aria-modal="true" aria-describedby="modal-content-id-1" class="slds-modal slds-fade-in-open">
+                <div class="slds-modal__container">
+                <!-- Modal/Popup Box LWC header here -->
+                <header class="slds-modal__header">
+                <h2 id="modal-heading-01" class="slds-text-heading_medium slds-hyphenate">Reviewers User List</h2>
+                </header>
+                <!-- Modal/Popup Box LWC body starts here -->
+                <div class="slds-modal__content slds-p-around_medium" id="modal-content-id-1">
+                    <lightning-radio-group name="radioGroup"
+                    
+                    options={radioOptions}
+                    value={selectedOption}
+                    onchange={handleRadioChange}
+                    type="radio"></lightning-radio-group>
+                    <p>{userName}</p>
+                </div>
+                <!-- Modal/Popup Box LWC footer starts here -->
+                <footer class="slds-modal__footer">
+                <button class="slds-button slds-button_neutral" onclick={closeModal} title="Cancel">Cancel</button>
+                <button class="slds-button slds-button_brand" onclick={submitDetails} title="OK">OK</button>
+                </footer>
+                </div>
+                </section>
+                <div class="slds-backdrop slds-backdrop_open"></div>
+                </template>
+            <div class="slds-section__content slds-p-horizontal_x-small" data-id="section-id"
+                data-name="section-container">
+                <div class="display-area">
+                    <div class="table" data-name="table">
+                        <template if:true={isTableReady}>
+                            <c-ca-picklist-datatable-cmp class="dataClass1" key-field="Id" data={tableData}
+                                columns={tableColumns} onsave={saveHandleAction} draft-values={draftValues} 
+                                onpicklistchanged={handlePicklistChange}  onrowaction={handleRowAction}
+                                onrowselection={handleSelect}>
+                            </c-ca-picklist-datatable-cmp>
+                        </template>
+                        <template if:true={isSpinner}>
+                            <div class="slds-spinner_inline spinner-padding">
+                                <lightning-spinner variant="brand" alternative-text="Loading Cases" size="medium">
+                                </lightning-spinner>
+                            </div>
+                        </template>
+                    </div>
+                    <div class="slds-align_absolute-center slds-text-color_error" if:true={isError}>
+                        {label.error}
+                    </div>
+                    <div class="slds-align_absolute-center slds-p-around_small branded-button">
+                        <template if:true={isEdit}>
+                            <lightning-button label="Cancel" title="Cancel" onclick={handleCancel}
+                                class="slds-p-around_x-small"> </lightning-button>
+                            <lightning-button variant="brand" label="Save" title="Save" onclick={handleSaveEntity}>
+                            </lightning-button>
+                        </template>
+                        <template if:false={isEdit}>
+                            <lightning-button variant="base" label={label.viewAllLabel} onclick={handleViewAll}
+                                if:true={isInRecordPage} class="branded-link">
+                            </lightning-button>
+                        </template>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </template>
+</template>

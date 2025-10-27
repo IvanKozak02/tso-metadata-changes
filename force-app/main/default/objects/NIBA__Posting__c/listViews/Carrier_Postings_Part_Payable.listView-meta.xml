@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Carrier_Postings_Part_Payable</fullName>
+    <columns>NAME</columns>
+    <columns>NIBA__Account__c</columns>
+    <columns>NIBA__Posting_Type_Acronym__c</columns>
+    <columns>NIBA__Open_Amount_in_Original_Currency__c</columns>
+    <columns>NIBA__Original_Currency_Amount__c</columns>
+    <columns>NIBA__Open_Amount_in_Settlement_Currency__c</columns>
+    <columns>NIBA__Settlement_Currency_Amount__c</columns>
+    <columns>CREATED_DATE</columns>
+    <columns>NIBA__Paid_Amount_Proportion__c</columns>
+    <columns>NIBA__Ledger_Entry__c</columns>
+    <columns>NIHC__Receipt__c</columns>
+    <columns>NIHC__Policy_Reference__c</columns>
+    <columns>NIHC__Claim_Transaction__c</columns>
+    <columns>NIBA__Legal_Entity__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>NIBA__Account_Type__c</field>
+        <operation>equals</operation>
+        <value>(Re)Insurer</value>
+    </filters>
+    <filters>
+        <field>NIBA__Paid_Amount_Proportion__c</field>
+        <operation>lessThan</operation>
+        <value>1</value>
+    </filters>
+    <filters>
+        <field>NIBA__Paid_Amount_Proportion__c</field>
+        <operation>greaterThan</operation>
+        <value>0</value>
+    </filters>
+    <filters>
+        <field>NIBA__Allocation_Ref__c</field>
+        <operation>equals</operation>
+    </filters>
+    <filters>
+        <field>NIBA__Posting_Type__c</field>
+        <operation>notEqual</operation>
+        <value>Cash Receipt,Cash Payment,Journal,Write-off</value>
+    </filters>
+    <label>Carrier Postings - Part Payable</label>
+</ListView>

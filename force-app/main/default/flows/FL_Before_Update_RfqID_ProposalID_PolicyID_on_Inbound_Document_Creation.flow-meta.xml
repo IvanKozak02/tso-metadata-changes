@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>63.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <name>Assign_PolicyID_to_Inbound_Document_Field_EntExtId2</name>
+        <label>Assign PolicyID to Inbound Document (Field EntExtId2)</label>
+        <locationX>1002</locationX>
+        <locationY>796</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.NFILING__EntExtId2__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Get_Dynamic_form.Policy__c</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Update_Inbound_Document_Name_0_0</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_PropposalID_to_Inbound_Document_Field_EntExtId2</name>
+        <label>Assign PropposalID to Inbound Document (Field EntExtId2)</label>
+        <locationX>783</locationX>
+        <locationY>796</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.NFILING__EntExtId2__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Get_Dynamic_form.Quote_Proposal__c</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Update_Inbound_Document_Name_0</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_RfqID_to_Inbound_Document_Field_EntExtId2</name>
+        <label>Assign RfqID to Inbound Document (Field EntExtId2)</label>
+        <locationX>560</locationX>
+        <locationY>772</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.NFILING__EntExtId2__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Get_Dynamic_form.Quote_RFQ__c</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Update_Inbound_Document_Name</targetReference>
+        </connector>
+    </assignments>
+    <decisions>
+        <name>Fields_Rfq_Proposal_Policy_is_Populated_when_created_Dynamic_Form</name>
+        <label>Fields Rfq/Proposal/Policy is Populated when created Dynamic Form</label>
+        <locationX>774</locationX>
+        <locationY>609</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>RfqID</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Get_Dynamic_form.Quote_RFQ__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.NFILING__EntExtId2__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_RfqID_to_Inbound_Document_Field_EntExtId2</targetReference>
+            </connector>
+            <label>RfqID</label>
+        </rules>
+        <rules>
+            <name>ProposalID</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Get_Dynamic_form.Quote_Proposal__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.NFILING__EntExtId2__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_PropposalID_to_Inbound_Document_Field_EntExtId2</targetReference>
+            </connector>
+            <label>ProposalID</label>
+        </rules>
+        <rules>
+            <name>Policy_ID</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Get_Dynamic_form.Policy__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.NFILING__EntExtId2__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_PolicyID_to_Inbound_Document_Field_EntExtId2</targetReference>
+            </connector>
+            <label>Policy ID</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Get_Dynamic_Form_is_not_null</name>
+        <label>Get Dynamic Form is not null ?</label>
+        <locationX>778</locationX>
+        <locationY>442</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Not_null</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Get_Dynamic_form</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Fields_Rfq_Proposal_Policy_is_Populated_when_created_Dynamic_Form</targetReference>
+            </connector>
+            <label>Not null</label>
+        </rules>
+    </decisions>
+    <environments>Default</environments>
+    <formulas>
+        <name>InboundDocumnetName_Policy</name>
+        <dataType>String</dataType>
+        <expression>&quot;MRC_&quot; &amp; {!Get_Dynamic_form.Policy__r.Novidea_HPC__Unique_Market_Reference__c} &amp; &quot;_&quot; &amp;{!Get_Dynamic_form.Policy__r.Novidea_HPC__Client__r.Name}&amp;&quot;_&quot;&amp;TEXT(DAY(TODAY())) &amp; &quot;/&quot; &amp; CASE(MONTH(TODAY()), 
+    1, &quot;Jan&quot;, 
+    2, &quot;Feb&quot;, 
+    3, &quot;Mar&quot;, 
+    4, &quot;Apr&quot;, 
+    5, &quot;May&quot;, 
+    6, &quot;Jun&quot;, 
+    7, &quot;Jul&quot;, 
+    8, &quot;Aug&quot;, 
+    9, &quot;Sep&quot;, 
+    10, &quot;Oct&quot;, 
+    11, &quot;Nov&quot;, 
+    12, &quot;Dec&quot;, 
+    &quot;Error&quot;
+) &amp; &quot;/&quot; &amp; RIGHT(TEXT(YEAR(TODAY())),2)  &amp;&quot;_&quot;&amp;
+RIGHT({!Get_Dynamic_form.Name}, 5)</expression>
+    </formulas>
+    <formulas>
+        <name>InboundDocumnetName_Proposal</name>
+        <dataType>String</dataType>
+        <expression>&quot;MRC_&quot; &amp; {!Get_Dynamic_form.Quote_Proposal__r.Novidea_HPC__Application__r.Unique_Market_Reference__c} &amp; &quot;_&quot; &amp;{!Get_Dynamic_form.Quote_Proposal__r.Novidea_HPC__Application__r.Novidea_HPC__Account__r.Name}&amp;
+&quot;_&quot;&amp;TEXT(DAY(TODAY())) &amp; &quot;/&quot; &amp; CASE(MONTH(TODAY()), 
+    1, &quot;Jan&quot;, 
+    2, &quot;Feb&quot;, 
+    3, &quot;Mar&quot;, 
+    4, &quot;Apr&quot;, 
+    5, &quot;May&quot;, 
+    6, &quot;Jun&quot;, 
+    7, &quot;Jul&quot;, 
+    8, &quot;Aug&quot;, 
+    9, &quot;Sep&quot;, 
+    10, &quot;Oct&quot;, 
+    11, &quot;Nov&quot;, 
+    12, &quot;Dec&quot;, 
+    &quot;Error&quot;
+) &amp; &quot;/&quot; &amp; RIGHT(TEXT(YEAR(TODAY())),2) &amp; &quot;_&quot; &amp;
+RIGHT({!Get_Dynamic_form.Name}, 5)</expression>
+    </formulas>
+    <formulas>
+        <name>InboundDocumnetName_RFQ</name>
+        <dataType>String</dataType>
+        <expression>&quot;MRC_&quot; &amp; {!Get_Dynamic_form.Quote_RFQ__r.Novidea_HPC__Application__r.Unique_Market_Reference__c} &amp; &quot;_&quot; &amp;{!Get_Dynamic_form.Quote_RFQ__r.Novidea_HPC__Application__r.Novidea_HPC__Account__r.Name}&amp;
+&quot;_&quot;&amp;TEXT(DAY(TODAY())) &amp; &quot;/&quot; &amp; CASE(MONTH(TODAY()), 
+    1, &quot;Jan&quot;, 
+    2, &quot;Feb&quot;, 
+    3, &quot;Mar&quot;, 
+    4, &quot;Apr&quot;, 
+    5, &quot;May&quot;, 
+    6, &quot;Jun&quot;, 
+    7, &quot;Jul&quot;, 
+    8, &quot;Aug&quot;, 
+    9, &quot;Sep&quot;, 
+    10, &quot;Oct&quot;, 
+    11, &quot;Nov&quot;, 
+    12, &quot;Dec&quot;, 
+    &quot;Error&quot;
+) &amp; &quot;/&quot; &amp; RIGHT(TEXT(YEAR(TODAY())),2) &amp; &quot;_&quot; &amp; 
+RIGHT({!Get_Dynamic_form.Name}, 5)</expression>
+    </formulas>
+    <interviewLabel>FL Before: Update RfqID/ProposalID/PolicyID on Inbound Document Creation {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>FL Before: Update RfqID/ProposalID/PolicyID on Inbound Document Creation</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>FREE_FORM_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <name>Get_Dynamic_form</name>
+        <label>Get Dynamic form</label>
+        <locationX>786</locationX>
+        <locationY>312</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Get_Dynamic_Form_is_not_null</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.NFILING__EntExtId1__c</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>Dynamic_Form__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordUpdates>
+        <name>Update_Inbound_Document_Name</name>
+        <label>Update Inbound Document Name</label>
+        <locationX>603</locationX>
+        <locationY>994</locationY>
+        <inputAssignments>
+            <field>NFILING__Title__c</field>
+            <value>
+                <elementReference>InboundDocumnetName_RFQ</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_Inbound_Document_Name_0</name>
+        <label>Update Inbound Document Name</label>
+        <locationX>790</locationX>
+        <locationY>995</locationY>
+        <inputAssignments>
+            <field>NFILING__Title__c</field>
+            <value>
+                <elementReference>InboundDocumnetName_Proposal</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_Inbound_Document_Name_0_0</name>
+        <label>Update Inbound Document Name</label>
+        <locationX>1020</locationX>
+        <locationY>977</locationY>
+        <inputAssignments>
+            <field>NFILING__Title__c</field>
+            <value>
+                <elementReference>InboundDocumnetName_Policy</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>652</locationX>
+        <locationY>48</locationY>
+        <connector>
+            <targetReference>Get_Dynamic_form</targetReference>
+        </connector>
+        <object>NFILING__InboundDocument__c</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordBeforeSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

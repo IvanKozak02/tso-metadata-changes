@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Expiry_timezone__c</fullName>
+    <description>f-PBI-1067-HIBLADO-84006-HIBL-2643-Inception and Expiry_Timezones_and_Timezone_Qualifiers</description>
+    <label>Expiry timezone</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Australian Eastern Standard Time</fullName>
+                <default>false</default>
+                <label>Australian Eastern Standard Time</label>
+            </value>
+            <value>
+                <fullName>Atlantic Standard Time</fullName>
+                <default>false</default>
+                <label>Atlantic Standard Time</label>
+            </value>
+            <value>
+                <fullName>Baghdad and Russian Zone</fullName>
+                <default>false</default>
+                <label>Baghdad and Russian Zone</label>
+            </value>
+            <value>
+                <fullName>Central Australian Standard Time</fullName>
+                <default>false</default>
+                <label>Central Australian Standard Time</label>
+            </value>
+            <value>
+                <fullName>China Coast Time</fullName>
+                <default>false</default>
+                <label>China Coast Time</label>
+            </value>
+            <value>
+                <fullName>Central Daylight Time</fullName>
+                <default>false</default>
+                <label>Central Daylight Time</label>
+            </value>
+            <value>
+                <fullName>Central European Time</fullName>
+                <default>false</default>
+                <label>Central European Time</label>
+            </value>
+            <value>
+                <fullName>Central Standard Time</fullName>
+                <default>false</default>
+                <label>Central Standard Time</label>
+            </value>
+            <value>
+                <fullName>Eastern European Time and Russia Zone</fullName>
+                <default>false</default>
+                <label>Eastern European Time and Russia Zone</label>
+            </value>
+            <value>
+                <fullName>Eastern Standard Time</fullName>
+                <default>false</default>
+                <label>Eastern Standard Time</label>
+            </value>
+            <value>
+                <fullName>Greenwich Mean Time</fullName>
+                <default>false</default>
+                <label>Greenwich Mean Time</label>
+            </value>
+            <value>
+                <fullName>Guam Standard Time</fullName>
+                <default>false</default>
+                <label>Guam Standard Time</label>
+            </value>
+            <value>
+                <fullName>Hawaiian Standard Time</fullName>
+                <default>false</default>
+                <label>Hawaiian Standard Time</label>
+            </value>
+            <value>
+                <fullName>Indian Standard Time</fullName>
+                <default>false</default>
+                <label>Indian Standard Time</label>
+            </value>
+            <value>
+                <fullName>Japan Standard Time</fullName>
+                <default>false</default>
+                <label>Japan Standard Time</label>
+            </value>
+            <value>
+                <fullName>Local Standard Time</fullName>
+                <default>false</default>
+                <label>Local Standard Time</label>
+            </value>
+            <value>
+                <fullName>Middle European Time</fullName>
+                <default>false</default>
+                <label>Middle European Time</label>
+            </value>
+            <value>
+                <fullName>Mountain Standard Time</fullName>
+                <default>false</default>
+                <label>Mountain Standard Time</label>
+            </value>
+            <value>
+                <fullName>New Zealand Standard Time</fullName>
+                <default>false</default>
+                <label>New Zealand Standard Time</label>
+            </value>
+            <value>
+                <fullName>Pacific Standard Time</fullName>
+                <default>false</default>
+                <label>Pacific Standard Time</label>
+            </value>
+            <value>
+                <fullName>Singapore Time</fullName>
+                <default>false</default>
+                <label>Singapore Time</label>
+            </value>
+            <value>
+                <fullName>Swedish Winter Time</fullName>
+                <default>false</default>
+                <label>Swedish Winter Time</label>
+            </value>
+            <value>
+                <fullName>Universal Coordinated Time</fullName>
+                <default>false</default>
+                <label>Universal Coordinated Time</label>
+            </value>
+            <value>
+                <fullName>Australian Western Standard Time</fullName>
+                <default>false</default>
+                <label>Australian Western Standard Time</label>
+            </value>
+            <value>
+                <fullName>West African Time</fullName>
+                <default>false</default>
+                <label>West African Time</label>
+            </value>
+            <value>
+                <fullName>Western European Time</fullName>
+                <default>false</default>
+                <label>Western European Time</label>
+            </value>
+            <value>
+                <fullName>Alaska Standard Time</fullName>
+                <default>false</default>
+                <label>Alaska Standard Time</label>
+            </value>
+            <value>
+                <fullName>Mountain Daylight Time</fullName>
+                <default>false</default>
+                <label>Mountain Daylight Time</label>
+            </value>
+            <value>
+                <fullName>Standard Time</fullName>
+                <default>false</default>
+                <label>Standard Time</label>
+            </value>
+            <value>
+                <fullName>Dutch Mean Time</fullName>
+                <default>false</default>
+                <label>Dutch Mean Time</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

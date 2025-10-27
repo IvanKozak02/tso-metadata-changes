@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account_Fitch__c</fullName>
+    <description>HIBL-2345</description>
+    <inlineHelpText>Represents the &apos;Fitch&apos; field on the Account.</inlineHelpText>
+    <label>Account Fitch</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>Fitch</valueSetName>
+    </valueSet>
+</CustomField>

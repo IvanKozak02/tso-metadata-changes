@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Broker Number</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Broker Numbers</value>
+    </caseValues>
+    <layouts>
+        <layout>Carrier Producer_Non_Package</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <nameFieldLabel>Broker Number ID</nameFieldLabel>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- Only a Level 1 Legal Entity can be chosen --></errorMessage>
+        <name>Only_Level_1_Legal_Entity</name>
+    </validationRules>
+    <webLinks>
+        <label><!-- New --></label>
+        <name>New</name>
+    </webLinks>
+</CustomObjectTranslation>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ClientTypeModifiedAfterCreation</fullName>
+    <active>false</active>
+    <description>f-PBI46436-HIBLADO-47-HIBL-124-HIBL-1286-Validations_for_Account_Fields</description>
+    <errorConditionFormula>AND(
+$Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+NOT(ISNEW()),
+ISCHANGED(Client_Type__c),
+NOT(ISPICKVAL(Novidea_HPC__Status__c ,&apos;Pending&apos;)),
+ISPICKVAL(Novidea_HPC__Active__c , &apos;Yes&apos;)
+)</errorConditionFormula>
+    <errorDisplayField>Client_Type__c</errorDisplayField>
+    <errorMessage>The Client Type value can&apos;t be changed after record is created and approved</errorMessage>
+</ValidationRule>

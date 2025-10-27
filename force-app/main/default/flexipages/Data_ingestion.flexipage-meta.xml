@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FlexiPage xmlns="http://soap.sforce.com/2006/04/metadata">
+    <flexiPageRegions>
+        <itemInstances>
+            <componentInstance>
+                <componentInstanceProperties>
+                    <name>fetchDispatcher</name>
+                    <value>NIIN.IntegrationDispatcher</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>fetchDispatcherAction</name>
+                    <value>fetchStagingChunksWithLog</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>fetchDispatcherClass</name>
+                    <value>NIIN.StagingService</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>fileUploadAcceptedFormats</name>
+                    <value>.csv, .json</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>fileUploadIcon</name>
+                    <value>standard:process</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>fileUploadTitle</name>
+                    <value>Upload BDX File</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>formId</name>
+                    <value>bdx</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>objectName</name>
+                    <value>Staging_Chunk__c</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>recordId</name>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>startDispatcher</name>
+                    <value>NIIN.IntegrationDispatcher</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>startDispatcherAction</name>
+                    <value>startIntegrationProcessing</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>startDispatcherClass</name>
+                    <value>NIIN.BordereauFileIntegration</value>
+                </componentInstanceProperties>
+                <componentName>niin:bdxProcess</componentName>
+                <identifier>niin_bdxProcess</identifier>
+            </componentInstance>
+        </itemInstances>
+        <name>main</name>
+        <type>Region</type>
+    </flexiPageRegions>
+    <masterLabel>Data ingestion</masterLabel>
+    <template>
+        <name>flexipage:defaultAppHomeTemplate</name>
+    </template>
+    <type>AppPage</type>
+</FlexiPage>

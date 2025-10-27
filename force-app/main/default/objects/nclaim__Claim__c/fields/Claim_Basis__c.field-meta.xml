@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Claim_Basis__c</fullName>
+    <description>https://novidea.atlassian.net/browse/TSOTE-109</description>
+    <label>Claim Basis</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>LOD (Losses Occurring During)</fullName>
+                <default>false</default>
+                <label>LOD (Losses Occurring During)</label>
+            </value>
+            <value>
+                <fullName>LRD (Losses Reported During)</fullName>
+                <default>false</default>
+                <label>LRD (Losses Reported During)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QuickAction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>TSO-1666. Hidden Action.</description>
+    <flowDefinition>Screen_Flow_Add_Commission_Share</flowDefinition>
+    <label>New Commission Share</label>
+    <optionsCreateFeedItem>false</optionsCreateFeedItem>
+    <type>Flow</type>
+</QuickAction>

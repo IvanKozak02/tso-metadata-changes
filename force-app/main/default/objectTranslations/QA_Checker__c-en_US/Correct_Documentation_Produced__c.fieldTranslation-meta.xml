@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Has the user produced correct documentation? --></help>
+    <label><!-- Correct Documentation Produced? --></label>
+    <name>Correct_Documentation_Produced__c</name>
+</CustomFieldTranslation>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>New_Binder_Section_rdf</fullName>
+    <availability>online</availability>
+    <displayType>button</displayType>
+    <encodingKey>UTF-8</encodingKey>
+    <linkType>url</linkType>
+    <masterLabel>New Binder Section</masterLabel>
+    <openType>replace</openType>
+    <protected>false</protected>
+    <url>{!URLFOR(&apos;/lightning/cmp/NOVU__CreateNewRecordContainer&apos;, null, [
+c__recordType=&apos;Novidea_HPC__Policy__c&apos;,
+c__parentRecordId=Novidea_HPC__Policy__c.Id,
+c__fieldName=&apos;Novidea_HPC__Legal_Entity__c&apos;,
+c__dispatcher=&apos;NBU.CustomComponentDispatcher&apos;,
+c__class=&apos;NBU.MLEDataSegregationService&apos;,
+c__action=&apos;filterLEsByLevelForSpecificObjectUserAndLE&apos;,
+c__boundFields=&apos;RecordTypeId,Novidea_HPC__Main_Policy__c&apos;,
+c__boundValues=&apos;0128d000000910UAAQ,&apos; + Novidea_HPC__Policy__c.Id ,
+c__suppressRecordTypeSelection=&apos;true&apos;,
+c__saveFormDispatcher=&apos;Novidea_HPC.CustomComponentDispatcher&apos;,
+c__saveFormClass=&apos;Novidea_HPC.CustomComponentService&apos;,
+c__saveFormAction=&apos;customSaveBinderSectionForRDF&apos;,
+c__formTemplateId=&apos;legal_entity_config_Policy&apos;,
+c__configDname=&apos;NBU.CustomComponentDispatcher&apos;,
+c__configCname=&apos;NBU.MLEDataSegregationService&apos;
+])}</url>
+</WebLink>

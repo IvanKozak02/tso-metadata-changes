@@ -1,0 +1,4 @@
+<aura:component implements="lightning:availableForFlowActions">
+	<aura:attribute name="URL" type="String" required="true" Description="Enter your URL address that you want openup"/>
+    <aura:attribute name="BrowserMode" type="String" Description="Select the location of the redirect (e.g sametab or newwindow or newtab"/>
+</aura:component>

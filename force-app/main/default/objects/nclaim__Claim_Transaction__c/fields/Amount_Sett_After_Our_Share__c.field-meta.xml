@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Amount_Sett_After_Our_Share__c</fullName>
+    <externalId>false</externalId>
+    <formula>ROUND(
+
+    IF(
+
+        nclaim__Claim_Statistics__r.nclaim__Is_Our_Share__c,
+
+        nclaim__Paid_Amount_Sett__c ,
+
+        (nclaim__Paid_Amount_Sett__c * nclaim__Claim_Statistics__r.nclaim__Order_Percentage__c) / 100
+
+    ),
+
+    IF(
+
+        CONTAINS(
+
+            $CustomMetadata.NBU__Currency_Setting__mdt.NBU__Precision_0.NBU__Currency_Full_Name__c,
+
+            TEXT(nclaim__Claim_Statistics__r.nclaim__Settlement_Currency__c)
+
+        ),
+
+        0,
+
+        IF(
+
+            CONTAINS(
+
+                $CustomMetadata.NBU__Currency_Setting__mdt.NBU__Precision_3.NBU__Currency_Full_Name__c,
+
+                TEXT(nclaim__Claim_Statistics__r.nclaim__Settlement_Currency__c)
+
+            ),
+
+            3,
+
+            2
+
+        )
+
+    )
+
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Amount Sett After Our Share</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>4</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

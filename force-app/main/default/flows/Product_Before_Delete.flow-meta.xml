@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>51.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <name>Change_Novidea_HPC_Validation_Control_c</name>
+        <label>Change Novidea_HPC__Validation_Control__c</label>
+        <locationX>698</locationX>
+        <locationY>129</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.Validation_Control_Delete__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>f_INVERT</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Fire_Validation</targetReference>
+        </connector>
+    </assignments>
+    <decisions>
+        <description>product at main policy level Path: Policy__c.Is_Policy_Version_Active__c
+product at section level. Path: Policy__c.Main_Policy__c.Is_Policy_Version_Active__c
+sub product  at section level : CombinedProduct__c.Policy__c.Main_Policy__c.Is_Policy_Version_Active__c</description>
+        <name>PolicyVersion_Locked</name>
+        <label>PolicyVersion_Locked</label>
+        <locationX>457</locationX>
+        <locationY>128</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>main_policy_level</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Novidea_HPC__Policy__r.Novidea_HPC__Is_Policy_Version_Active__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Change_Novidea_HPC_Validation_Control_c</targetReference>
+            </connector>
+            <label>main policy level</label>
+        </rules>
+        <rules>
+            <name>section_level</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Novidea_HPC__Policy__r.Novidea_HPC__Main_Policy__r.Novidea_HPC__Is_Policy_Version_Active__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Change_Novidea_HPC_Validation_Control_c</targetReference>
+            </connector>
+            <label>section level</label>
+        </rules>
+        <rules>
+            <name>sub_product_at_section_level</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Novidea_HPC__CombinedProduct__r.Novidea_HPC__Policy__r.Novidea_HPC__Main_Policy__r.Novidea_HPC__Is_Policy_Version_Active__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Change_Novidea_HPC_Validation_Control_c</targetReference>
+            </connector>
+            <label>sub product  at section level</label>
+        </rules>
+    </decisions>
+    <description>UKP-2351 2.Products + sub products</description>
+    <formulas>
+        <name>f_INVERT</name>
+        <dataType>Boolean</dataType>
+        <expression>IF ({!$Record.Validation_Control_Delete__c} = true, false, true)</expression>
+    </formulas>
+    <interviewLabel>Product Before Delete {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Product Before Delete</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>FREE_FORM_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>Fire_Validation</name>
+        <label>Fire Validation</label>
+        <locationX>934</locationX>
+        <locationY>127</locationY>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>50</locationX>
+        <locationY>50</locationY>
+        <connector>
+            <targetReference>PolicyVersion_Locked</targetReference>
+        </connector>
+        <object>Novidea_HPC__Product__c</object>
+        <recordTriggerType>Delete</recordTriggerType>
+        <triggerType>RecordBeforeDelete</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

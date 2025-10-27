@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Avg Wall height --></label>
+    <name>Avg_Wall_height__c</name>
+    <picklistValues>
+        <masterLabel>10 Feet</masterLabel>
+        <translation><!-- 10 Feet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>11 Feet</masterLabel>
+        <translation><!-- 11 Feet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>12 Feet</masterLabel>
+        <translation><!-- 12 Feet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>13 Feet</masterLabel>
+        <translation><!-- 13 Feet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>14 Feet</masterLabel>
+        <translation><!-- 14 Feet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>15 Feet</masterLabel>
+        <translation><!-- 15 Feet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>16 Feet</masterLabel>
+        <translation><!-- 16 Feet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>17 Feet</masterLabel>
+        <translation><!-- 17 Feet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>18 Feet</masterLabel>
+        <translation><!-- 18 Feet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>19 Feet</masterLabel>
+        <translation><!-- 19 Feet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>20 Feet</masterLabel>
+        <translation><!-- 20 Feet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>8 Feet</masterLabel>
+        <translation><!-- 8 Feet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>9 Feet</masterLabel>
+        <translation><!-- 9 Feet --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

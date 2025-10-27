@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Sub Role --></label>
+    <name>Sub_Role__c</name>
+    <picklistValues>
+        <masterLabel>-None--</masterLabel>
+        <translation><!-- -None- -  --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Introducing Broker</masterLabel>
+        <translation><!-- Introducing Broker --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Open Market Correspondent</masterLabel>
+        <translation><!-- Open Market Correspondent --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other Broker</masterLabel>
+        <translation><!-- Other Broker --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

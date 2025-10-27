@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account_Other_risk_factor_details__c</fullName>
+    <description>HIBL-2345</description>
+    <inlineHelpText>Represents the &apos;Other risk factor details&apos; field on the Account.</inlineHelpText>
+    <label>Account Other risk factor details</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>TextArea</type>
+</CustomField>

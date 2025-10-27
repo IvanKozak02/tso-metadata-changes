@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathAssistant xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <entityName>Novidea_HPC__Policy__c</entityName>
+    <fieldName>Novidea_HPC__Status__c</fieldName>
+    <masterLabel>Binder Multi Section Policy</masterLabel>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;Facility can be only created directly. It is not possible to create a Facility record by converting a Quotation record.&lt;/p&gt;&lt;p&gt;This status is not relevant to Facilities.&lt;/p&gt;</info>
+        <picklistValueName>Approved Coverage</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;&lt;span style=&quot;font-size: 13px;&quot;&gt;No further action required&lt;/span&gt;&lt;/p&gt;</info>
+        <picklistValueName>Cancelled</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;&lt;span style=&quot;font-size: 13px;&quot;&gt;No further action required&lt;/span&gt;&lt;/p&gt;</info>
+        <picklistValueName>Lapsed</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;No further action required&lt;/p&gt;</info>
+        <picklistValueName>NTU</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;&lt;span style=&quot;font-size: 13px;&quot;&gt;No further action required&lt;/span&gt;&lt;/p&gt;</info>
+        <picklistValueName>Not Progressed</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;Facility can be only created directly.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Enter Policy information and complete all mandatory fields (e.g. Contract Certainty dates etc.).&lt;/li&gt;&lt;li&gt;If the Policy is part of a Policy Group then populate the Policy Group field section.&lt;/li&gt;&lt;li&gt;Ensure that any relevant parties involved in the Policy have been captured as Associated Party records.&lt;/li&gt;&lt;li&gt;If a pay-away (e.g. internal brokerage share) is required, then create a Commission Sharing record.&lt;/li&gt;&lt;li&gt;If required, add GPI (Gross Premium Income) Limits on the Main Facility level.&lt;/li&gt;&lt;li&gt;Create Section(s) by invoking the ‘New Binder Section’ button and populate any mandatory fields. Capture the markets information using Policy Break Downs. Finally, if required, add section GPI Limits. If bordereaux are to be produced, set up relevant Bordereau Monitors (e.g. Paid Premium etc.) on each Section.&lt;/li&gt;&lt;li&gt;Ensure all documents have been attached in the ‘Documents’ tab.&lt;/li&gt;&lt;li&gt;Invoke the Bind button.&lt;/li&gt;&lt;/ol&gt;</info>
+        <picklistValueName>Quote</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;Policy has been created through the renewal process.&lt;/p&gt;&lt;p&gt;1.Apply any required changes, if any.&lt;/p&gt;&lt;p&gt;2.Invoke the Bind button. The system automatically updates the status of the Policy to ‘Placement Complete’.&lt;/p&gt;</info>
+        <picklistValueName>Renewed</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;Facility is now bound. Sections of the Facility can now be linked to Policy Breakdown records of Declaration Sections to be used as capacity providers.&lt;/p&gt;&lt;p&gt;If the Facility requires bordereaux to be produced, navigate to a relevant Facility Section and open a Bordereau record corresponding to the time period for which a report needs to be generated. From there, follow the procedure for generating and processing the required bordereau report type.&lt;/p&gt;&lt;p&gt;If GPI Limits have been set up against the Facility / Facility Section, the system will prevent the user from writing premium against the Facility / Facility Section that would exceed the set limit(s).&lt;/p&gt;</info>
+        <picklistValueName>Signed-down</picklistValueName>
+    </pathAssistantSteps>
+    <recordTypeName>Binder_Multi_Section</recordTypeName>
+</PathAssistant>

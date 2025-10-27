@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Legacy_Policy_Reference__c</fullName>
+    <description>f-PBI49167-HIBLADO-163-HIBL-169-Ability_to_store_Legacy_Policy_Reference_for_Binders_and_Lineslips</description>
+    <externalId>false</externalId>
+    <label>Legacy Policy Reference</label>
+    <length>255</length>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

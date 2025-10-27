@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help>
+        <!-- The code-set used to identify the policyholder. 
+
+For different jurisdictions and classes of business, there are different types of code sets used to identify policyholders. -->
+    </help>
+    <label><!-- Policyholder Identification Code Set --></label>
+    <name>Novidea_HPC__Policyholder_Identification_Code_Set__c</name>
+    <picklistValues>
+        <masterLabel>Australian Business Number (ABN)</masterLabel>
+        <translation><!-- Australian Business Number (ABN) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Codice Fiscale</masterLabel>
+        <translation><!-- Codice Fiscale --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Federal Employer Identification Number (FEIN)</masterLabel>
+        <translation><!-- Federal Employer Identification Number (FEIN) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Inland Revenue Department Number (IRD)</masterLabel>
+        <translation><!-- Inland Revenue Department Number (IRD) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>National Association of Insurance Commissioners Code (NAIC)</masterLabel>
+        <translation><!-- National Association of Insurance Commissioners Code (NAIC) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Número de Identificación Fiscal</masterLabel>
+        <translation><!-- Número de Identificación Fiscal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Número de Identificação Fiscal</masterLabel>
+        <translation><!-- Número de Identificação Fiscal --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

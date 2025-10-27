@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Annual_Turnover__c</fullName>
+    <label>Annual Turnover</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>&lt; 1 Mio</fullName>
+                <default>false</default>
+                <label>&lt; 1 Mio</label>
+            </value>
+            <value>
+                <fullName>1 Mio - 5 Mio</fullName>
+                <default>false</default>
+                <label>1 Mio - 5 Mio</label>
+            </value>
+            <value>
+                <fullName>5 Mio - 10 Mio</fullName>
+                <default>false</default>
+                <label>5 Mio - 10 Mio</label>
+            </value>
+            <value>
+                <fullName>&gt; 10 Mio</fullName>
+                <default>false</default>
+                <label>&gt; 10 Mio</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

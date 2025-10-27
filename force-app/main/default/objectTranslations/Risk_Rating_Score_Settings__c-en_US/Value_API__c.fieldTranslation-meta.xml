@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Value (API) --></label>
+    <name>Value_API__c</name>
+    <picklistValues>
+        <masterLabel>0</masterLabel>
+        <translation><!-- 0 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>3</masterLabel>
+        <translation><!-- 3 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>5</masterLabel>
+        <translation><!-- 5 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>9</masterLabel>
+        <translation><!-- 9 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Aviation / Space</masterLabel>
+        <translation><!-- Aviation / Space --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cargo / Transportation: Oil &amp; Gas</masterLabel>
+        <translation><!-- Cargo / Transportation: Oil &amp; Gas --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cargo / Transportation: Other</masterLabel>
+        <translation><!-- Cargo / Transportation: Other --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Construction / Civil Engineering</masterLabel>
+        <translation><!-- Construction / Civil Engineering --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Defence / Weapons &amp; Munitions</masterLabel>
+        <translation><!-- Defence / Weapons &amp; Munitions --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Finance</masterLabel>
+        <translation><!-- Finance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fine Art / Jewellers / Specie</masterLabel>
+        <translation><!-- Fine Art / Jewellers / Specie --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Forestry &amp; Fishing</masterLabel>
+        <translation><!-- Forestry &amp; Fishing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Governmental / quasi-governmental organisations</masterLabel>
+        <translation><!-- Governmental / quasi-governmental organisations --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Health</masterLabel>
+        <translation><!-- Health --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hotels / Catering</masterLabel>
+        <translation><!-- Hotels / Catering --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IT &amp; Telecommunications</masterLabel>
+        <translation><!-- IT &amp; Telecommunications --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Infrastructure (roads, railways, ports)</masterLabel>
+        <translation><!-- Infrastructure (roads, railways, ports) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manufacturing</masterLabel>
+        <translation><!-- Manufacturing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Marine / Specie / Cargo / Fine Art / Energy / Construction</masterLabel>
+        <translation><!-- Marine / Specie / Cargo / Fine Art / Energy / Construction --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Marine Hull / P&amp;I</masterLabel>
+        <translation><!-- Marine Hull / P&amp;I --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mining</masterLabel>
+        <translation><!-- Mining --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No Matches</masterLabel>
+        <translation><!-- No Matches --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Oil &amp; Gas / Power Generation</masterLabel>
+        <translation><!-- Oil &amp; Gas / Power Generation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PEP / Positive material match(es)</masterLabel>
+        <translation><!-- PEP / Positive material match(es) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Personal Accident</masterLabel>
+        <translation><!-- Personal Accident --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Personal Lines</masterLabel>
+        <translation><!-- Personal Lines --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Positive general media match(es) only, but not material</masterLabel>
+        <translation><!-- Positive general media match(es) only, but not material --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Positive match(es), but not material</masterLabel>
+        <translation><!-- Positive match(es), but not material --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Prof Indemnity, D&amp;O</masterLabel>
+        <translation><!-- Prof Indemnity, D&amp;O --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Professional Indemnity / D&amp;O</masterLabel>
+        <translation><!-- Professional Indemnity / D&amp;O --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Property / TP Liability / Motor / PA / Contingency / PR&amp;SC</masterLabel>
+        <translation><!-- Property / TP Liability / Motor / PA / Contingency / PR&amp;SC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Real Estate</masterLabel>
+        <translation><!-- Real Estate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Retail / Commercial (shops, car dealers, etc)</masterLabel>
+        <translation><!-- Retail / Commercial (shops, car dealers, etc) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sports &amp; Entertainment</masterLabel>
+        <translation><!-- Sports &amp; Entertainment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Surety Bond</masterLabel>
+        <translation><!-- Surety Bond --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Trade Credit / Surety Bond</masterLabel>
+        <translation><!-- Trade Credit / Surety Bond --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

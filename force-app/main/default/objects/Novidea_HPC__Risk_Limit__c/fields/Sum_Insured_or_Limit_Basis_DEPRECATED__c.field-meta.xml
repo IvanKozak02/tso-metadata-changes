@@ -1,0 +1,446 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sum_Insured_or_Limit_Basis_DEPRECATED__c</fullName>
+    <description>f-PBI97841-HIBLADO-1274-HIBL-3547-CDR_Limit_Deductible_Basis_fields</description>
+    <label>Sum Insured or Limit Basis DEPRECATED</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Agg with 2 round clock reinst</fullName>
+                <default>false</default>
+                <label>Agg with 2 round clock reinst</label>
+            </value>
+            <value>
+                <fullName>Aggregate over whole policy</fullName>
+                <default>false</default>
+                <label>Aggregate over whole policy</label>
+            </value>
+            <value>
+                <fullName>Any 1 loss any 1 conveyance</fullName>
+                <default>false</default>
+                <label>Any 1 loss any 1 conveyance</label>
+            </value>
+            <value>
+                <fullName>Any 1 person and pas and pat any 1 acc</fullName>
+                <default>false</default>
+                <label>Any 1 person and pas and pat any 1 acc</label>
+            </value>
+            <value>
+                <fullName>Any 1 person passenger patient</fullName>
+                <default>false</default>
+                <label>Any 1 person passenger patient</label>
+            </value>
+            <value>
+                <fullName>Any one accident or occurrence</fullName>
+                <default>false</default>
+                <label>Any one accident or occurrence</label>
+            </value>
+            <value>
+                <fullName>Any one aircraft</fullName>
+                <default>false</default>
+                <label>Any one aircraft</label>
+            </value>
+            <value>
+                <fullName>Any one assured</fullName>
+                <default>false</default>
+                <label>Any one assured</label>
+            </value>
+            <value>
+                <fullName>Any one animal</fullName>
+                <default>false</default>
+                <label>Any one animal</label>
+            </value>
+            <value>
+                <fullName>Any one barge</fullName>
+                <default>false</default>
+                <label>Any one barge</label>
+            </value>
+            <value>
+                <fullName>Any one building</fullName>
+                <default>false</default>
+                <label>Any one building</label>
+            </value>
+            <value>
+                <fullName>Any one catastrophe</fullName>
+                <default>false</default>
+                <label>Any one catastrophe</label>
+            </value>
+            <value>
+                <fullName>Any one claim</fullName>
+                <default>false</default>
+                <label>Any one claim</label>
+            </value>
+            <value>
+                <fullName>Any one claim and in all</fullName>
+                <default>false</default>
+                <label>Any one claim and in all</label>
+            </value>
+            <value>
+                <fullName>Any one contract</fullName>
+                <default>false</default>
+                <label>Any one contract</label>
+            </value>
+            <value>
+                <fullName>Any one conveyance</fullName>
+                <default>false</default>
+                <label>Any one conveyance</label>
+            </value>
+            <value>
+                <fullName>Any one country</fullName>
+                <default>false</default>
+                <label>Any one country</label>
+            </value>
+            <value>
+                <fullName>Any one crew member</fullName>
+                <default>false</default>
+                <label>Any one crew member</label>
+            </value>
+            <value>
+                <fullName>Any one declaration</fullName>
+                <default>false</default>
+                <label>Any one declaration</label>
+            </value>
+            <value>
+                <fullName>Any one event</fullName>
+                <default>false</default>
+                <label>Any one event</label>
+            </value>
+            <value>
+                <fullName>Any one grounding</fullName>
+                <default>false</default>
+                <label>Any one grounding</label>
+            </value>
+            <value>
+                <fullName>Any one hull</fullName>
+                <default>false</default>
+                <label>Any one hull</label>
+            </value>
+            <value>
+                <fullName>Any one interest</fullName>
+                <default>false</default>
+                <label>Any one interest</label>
+            </value>
+            <value>
+                <fullName>Any one item</fullName>
+                <default>false</default>
+                <label>Any one item</label>
+            </value>
+            <value>
+                <fullName>Any one known accumulation</fullName>
+                <default>false</default>
+                <label>Any one known accumulation</label>
+            </value>
+            <value>
+                <fullName>Any one life</fullName>
+                <default>false</default>
+                <label>Any one life</label>
+            </value>
+            <value>
+                <fullName>Any one loc any one assured</fullName>
+                <default>false</default>
+                <label>Any one loc any one assured</label>
+            </value>
+            <value>
+                <fullName>Any one location</fullName>
+                <default>false</default>
+                <label>Any one location</label>
+            </value>
+            <value>
+                <fullName>Any one loss</fullName>
+                <default>false</default>
+                <label>Any one loss</label>
+            </value>
+            <value>
+                <fullName>Any one loss any one location</fullName>
+                <default>false</default>
+                <label>Any one loss any one location</label>
+            </value>
+            <value>
+                <fullName>Any one loss or series of losses</fullName>
+                <default>false</default>
+                <label>Any one loss or series of losses</label>
+            </value>
+            <value>
+                <fullName>Any one member</fullName>
+                <default>false</default>
+                <label>Any one member</label>
+            </value>
+            <value>
+                <fullName>Any one occurrence</fullName>
+                <default>false</default>
+                <label>Any one occurrence</label>
+            </value>
+            <value>
+                <fullName>Any one platform</fullName>
+                <default>false</default>
+                <label>Any one platform</label>
+            </value>
+            <value>
+                <fullName>Any one policy</fullName>
+                <default>false</default>
+                <label>Any one policy</label>
+            </value>
+            <value>
+                <fullName>Any one property</fullName>
+                <default>false</default>
+                <label>Any one property</label>
+            </value>
+            <value>
+                <fullName>Any one risk</fullName>
+                <default>false</default>
+                <label>Any one risk</label>
+            </value>
+            <value>
+                <fullName>Any one satellite</fullName>
+                <default>false</default>
+                <label>Any one satellite</label>
+            </value>
+            <value>
+                <fullName>Any one satellite launch</fullName>
+                <default>false</default>
+                <label>Any one satellite launch</label>
+            </value>
+            <value>
+                <fullName>Any one schedule</fullName>
+                <default>false</default>
+                <label>Any one schedule</label>
+            </value>
+            <value>
+                <fullName>Any one sending</fullName>
+                <default>false</default>
+                <label>Any one sending</label>
+            </value>
+            <value>
+                <fullName>Any one shipment</fullName>
+                <default>false</default>
+                <label>Any one shipment</label>
+            </value>
+            <value>
+                <fullName>Any one show</fullName>
+                <default>false</default>
+                <label>Any one show</label>
+            </value>
+            <value>
+                <fullName>Any one steamer</fullName>
+                <default>false</default>
+                <label>Any one steamer</label>
+            </value>
+            <value>
+                <fullName>Any one time</fullName>
+                <default>false</default>
+                <label>Any one time</label>
+            </value>
+            <value>
+                <fullName>Any one truck</fullName>
+                <default>false</default>
+                <label>Any one truck</label>
+            </value>
+            <value>
+                <fullName>Any one unit</fullName>
+                <default>false</default>
+                <label>Any one unit</label>
+            </value>
+            <value>
+                <fullName>Any one vehicle</fullName>
+                <default>false</default>
+                <label>Any one vehicle</label>
+            </value>
+            <value>
+                <fullName>Any one vessel</fullName>
+                <default>false</default>
+                <label>Any one vessel</label>
+            </value>
+            <value>
+                <fullName>As original</fullName>
+                <default>false</default>
+                <label>As original</label>
+            </value>
+            <value>
+                <fullName>Combined single limit</fullName>
+                <default>false</default>
+                <label>Combined single limit</label>
+            </value>
+            <value>
+                <fullName>Combined single lmt any 1 loss</fullName>
+                <default>false</default>
+                <label>Combined single lmt any 1 loss</label>
+            </value>
+            <value>
+                <fullName>Contractual limit of indemnity</fullName>
+                <default>false</default>
+                <label>Contractual limit of indemnity</label>
+            </value>
+            <value>
+                <fullName>Each and every acceptance</fullName>
+                <default>false</default>
+                <label>Each and every acceptance</label>
+            </value>
+            <value>
+                <fullName>Each and every accident</fullName>
+                <default>false</default>
+                <label>Each and every accident</label>
+            </value>
+            <value>
+                <fullName>Each and every aircraft</fullName>
+                <default>false</default>
+                <label>Each and every aircraft</label>
+            </value>
+            <value>
+                <fullName>Each and every claim</fullName>
+                <default>false</default>
+                <label>Each and every claim</label>
+            </value>
+            <value>
+                <fullName>Each and every event</fullName>
+                <default>false</default>
+                <label>Each and every event</label>
+            </value>
+            <value>
+                <fullName>Each and every interest</fullName>
+                <default>false</default>
+                <label>Each and every interest</label>
+            </value>
+            <value>
+                <fullName>Each and every loss</fullName>
+                <default>false</default>
+                <label>Each and every loss</label>
+            </value>
+            <value>
+                <fullName>Each and every loss and each loc</fullName>
+                <default>false</default>
+                <label>Each and every loss and each loc</label>
+            </value>
+            <value>
+                <fullName>Each and every occurrence</fullName>
+                <default>false</default>
+                <label>Each and every occurrence</label>
+            </value>
+            <value>
+                <fullName>Each and every risk</fullName>
+                <default>false</default>
+                <label>Each and every risk</label>
+            </value>
+            <value>
+                <fullName>Each claim</fullName>
+                <default>false</default>
+                <label>Each claim</label>
+            </value>
+            <value>
+                <fullName>Each incident</fullName>
+                <default>false</default>
+                <label>Each incident</label>
+            </value>
+            <value>
+                <fullName>Each occurrence</fullName>
+                <default>false</default>
+                <label>Each occurrence</label>
+            </value>
+            <value>
+                <fullName>Each or every loss or series or event</fullName>
+                <default>false</default>
+                <label>Each or every loss or series or event</label>
+            </value>
+            <value>
+                <fullName>Each or every loss xcept c clause</fullName>
+                <default>false</default>
+                <label>Each or every loss xcept c clause</label>
+            </value>
+            <value>
+                <fullName>Each single voyage each vessel</fullName>
+                <default>false</default>
+                <label>Each single voyage each vessel</label>
+            </value>
+            <value>
+                <fullName>Each unit each interest</fullName>
+                <default>false</default>
+                <label>Each unit each interest</label>
+            </value>
+            <value>
+                <fullName>Highest sum insured</fullName>
+                <default>false</default>
+                <label>Highest sum insured</label>
+            </value>
+            <value>
+                <fullName>In agg followed by each or every</fullName>
+                <default>false</default>
+                <label>In agg followed by each or every</label>
+            </value>
+            <value>
+                <fullName>In agg with unlimited reinst</fullName>
+                <default>false</default>
+                <label>In agg with unlimited reinst</label>
+            </value>
+            <value>
+                <fullName>In aggregate</fullName>
+                <default>false</default>
+                <label>In aggregate</label>
+            </value>
+            <value>
+                <fullName>In all</fullName>
+                <default>false</default>
+                <label>In all</label>
+            </value>
+            <value>
+                <fullName>Limit of loss</fullName>
+                <default>false</default>
+                <label>Limit of loss</label>
+            </value>
+            <value>
+                <fullName>Maximum</fullName>
+                <default>false</default>
+                <label>Maximum</label>
+            </value>
+            <value>
+                <fullName>Maximum any one person</fullName>
+                <default>false</default>
+                <label>Maximum any one person</label>
+            </value>
+            <value>
+                <fullName>Not applicable</fullName>
+                <default>false</default>
+                <label>Not applicable</label>
+            </value>
+            <value>
+                <fullName>Per covered person</fullName>
+                <default>false</default>
+                <label>Per covered person</label>
+            </value>
+            <value>
+                <fullName>Per insured event</fullName>
+                <default>false</default>
+                <label>Per insured event</label>
+            </value>
+            <value>
+                <fullName>Per person</fullName>
+                <default>false</default>
+                <label>Per person</label>
+            </value>
+            <value>
+                <fullName>Per week</fullName>
+                <default>false</default>
+                <label>Per week</label>
+            </value>
+            <value>
+                <fullName>Sum insured or reinsured</fullName>
+                <default>false</default>
+                <label>Sum insured or reinsured</label>
+            </value>
+            <value>
+                <fullName>Total loss only</fullName>
+                <default>false</default>
+                <label>Total loss only</label>
+            </value>
+            <value>
+                <fullName>Unlimited</fullName>
+                <default>false</default>
+                <label>Unlimited</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

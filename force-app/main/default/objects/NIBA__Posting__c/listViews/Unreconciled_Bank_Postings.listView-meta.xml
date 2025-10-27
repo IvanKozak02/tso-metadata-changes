@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Unreconciled_Bank_Postings</fullName>
+    <columns>NAME</columns>
+    <columns>NIBA__Account__c</columns>
+    <columns>NIBA__Posting_Type_Acronym__c</columns>
+    <columns>NIBA__Original_Currency_Amount__c</columns>
+    <columns>NIBA__Settlement_Currency_Amount__c</columns>
+    <columns>NIBA__Ledger_Entry__c</columns>
+    <columns>CREATED_DATE</columns>
+    <columns>NIBA__Reconciled__c</columns>
+    <columns>NIHC__Payment_Request__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>NIBA__Account_Type__c</field>
+        <operation>equals</operation>
+        <value>Bank</value>
+    </filters>
+    <filters>
+        <field>NIBA__Reconciled__c</field>
+        <operation>equals</operation>
+        <value>0</value>
+    </filters>
+    <label>Unreconciled Bank Postings</label>
+</ListView>

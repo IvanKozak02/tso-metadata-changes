@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>TOBA_Variation__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>f-PBI46085-HIBLADO-140-HIBL-161-HIBL-691-Create_fields_on_Agreement_object</description>
+    <label>TOBA Variation</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

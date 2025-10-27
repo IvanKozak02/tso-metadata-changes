@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <buckets>
+        <bucketType>number</bucketType>
+        <developerName>BucketField_6380991</developerName>
+        <masterLabel>Days from Due</masterLabel>
+        <nullTreatment>z</nullTreatment>
+        <sourceColumnName>NIBA__Posting__c$Days_from_Due__c</sourceColumnName>
+        <useOther>false</useOther>
+        <values>
+            <sourceValues>
+                <to>0</to>
+            </sourceValues>
+            <value>Not Due</value>
+        </values>
+        <values>
+            <sourceValues>
+                <from>0</from>
+                <to>30</to>
+            </sourceValues>
+            <value>Current (30)</value>
+        </values>
+        <values>
+            <sourceValues>
+                <from>30</from>
+                <to>60</to>
+            </sourceValues>
+            <value>Over 30</value>
+        </values>
+        <values>
+            <sourceValues>
+                <from>60</from>
+                <to>90</to>
+            </sourceValues>
+            <value>Over 60</value>
+        </values>
+        <values>
+            <sourceValues>
+                <from>90</from>
+                <to>180</to>
+            </sourceValues>
+            <value>Over 90</value>
+        </values>
+        <values>
+            <sourceValues>
+                <from>180</from>
+                <to>365</to>
+            </sourceValues>
+            <value>Over 180</value>
+        </values>
+        <values>
+            <sourceValues>
+                <from>365</from>
+            </sourceValues>
+            <value>Over a year</value>
+        </values>
+    </buckets>
+    <columns>
+        <field>NIBA__Posting__c$NIBA__Assured__c</field>
+    </columns>
+    <columns>
+        <field>NIBA__Posting__c$NIHC__Unique_Market_Reference__c</field>
+    </columns>
+    <columns>
+        <field>NIBA__Posting__c$NIHC__Receipt__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>NIBA__Posting__c$NIBA__Debit_Amount_In_Settlement_CCY__c</field>
+    </columns>
+    <columns>
+        <field>NIBA__Posting__c$Name</field>
+    </columns>
+    <currency>GBP</currency>
+    <filter>
+        <criteriaItems>
+            <column>NIBA__Posting__c$NIBA__Allocation_Ref__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>false</isUnlocked>
+            <operator>equals</operator>
+            <value></value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>NIBA__Posting__c$NIBA__Account_Type__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>Client,(Re)Insurer,Third Party</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>NIBA__Posting__c$NIBA__Debit_Amount_In_Settlement_CCY__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>notEqual</operator>
+            <value>0</value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Matrix</format>
+    <groupingsAcross>
+        <dateGranularity>Day</dateGranularity>
+        <field>BucketField_6380991</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsAcross>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>NIBA__Posting__c$NIBA__Account__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>NIBA__Posting__c$NIBA__Settlement_Currency__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>Aged Debt</name>
+    <params>
+        <name>co</name>
+        <value>0</value>
+    </params>
+    <reportType>Postings_Sectioned__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>false</showGrandTotal>
+    <showSubTotals>false</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>NIBA__Posting__c$CreatedDate</dateColumn>
+        <interval>INTERVAL_CURRENT</interval>
+    </timeFrameFilter>
+</Report>

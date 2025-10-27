@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sorted>false</sorted>
+    <standardValue>
+        <fullName>Call</fullName>
+        <default>false</default>
+        <label>Call</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Meeting</fullName>
+        <default>false</default>
+        <label>Meeting</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Other</fullName>
+        <default>false</default>
+        <label>Other</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Chase Client</fullName>
+        <default>false</default>
+        <label>Chase Client</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Chase Underwriter</fullName>
+        <default>false</default>
+        <label>Chase Underwriter</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Chase Loss Adjuster</fullName>
+        <default>false</default>
+        <label>Chase Loss Adjuster</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Chase Colleague</fullName>
+        <default>false</default>
+        <label>Chase Colleague</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Chase Accounts/Cashiers</fullName>
+        <default>false</default>
+        <label>Chase Accounts/Cashiers</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Check ECF for response</fullName>
+        <default>false</default>
+        <label>Check ECF for response</label>
+    </standardValue>
+</StandardValueSet>

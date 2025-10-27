@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>DocPrefixToType</label>
+    <protected>false</protected>
+    <values>
+        <field>NOVU__General_Editable__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>NOVU__General_Subscriber_Controlled__c</field>
+        <value xsi:type="xsd:string">{
+&quot;version&quot;: &quot;1&quot;,
+&quot;LPAN&quot;: {
+&quot;category&quot;: &quot;LM Premiums&quot;,
+&quot;category2&quot;: &quot;London Premium advice note (LPAN)&quot;,
+&quot;category3&quot;: &quot;lm_premium_advice_note&quot;
+},
+&quot;MRC&quot;: {
+&quot;category&quot;: &quot;LM Policy MRC&quot;,
+&quot;category2&quot;: &quot;Signed placing slip&quot;,
+&quot;category3&quot;: &quot;document_placing_slip_signed&quot;
+},
+&quot;MRCe&quot;: {
+&quot;category&quot;: &quot;LM Endorsement MRCe&quot;,
+&quot;category2&quot;: &quot;Signed placing endorsement&quot;,
+&quot;category3&quot;: &quot;document_placing_endorsement_signed&quot;
+}
+}</value>
+    </values>
+    <values>
+        <field>NOVU__General__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>NOVU__Is_Active__c</field>
+        <value xsi:type="xsd:boolean">true</value>
+    </values>
+    <values>
+        <field>NOVU__Namespace__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>NOVU__New_Is_Active__c</field>
+        <value xsi:type="xsd:boolean">true</value>
+    </values>
+    <values>
+        <field>NOVU__New_Namespace__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>NOVU__New_SObject__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>NOVU__SObject__c</field>
+        <value xsi:nil="true"/>
+    </values>
+</CustomMetadata>

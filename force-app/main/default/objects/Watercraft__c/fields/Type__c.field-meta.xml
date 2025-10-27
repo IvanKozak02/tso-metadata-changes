@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Type__c</fullName>
+    <label>Type</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Cabin Cruiser</fullName>
+                <default>false</default>
+                <label>Cabin Cruiser</label>
+            </value>
+            <value>
+                <fullName>Open Cockpit</fullName>
+                <default>false</default>
+                <label>Open Cockpit</label>
+            </value>
+            <value>
+                <fullName>Sailboat</fullName>
+                <default>false</default>
+                <label>Sailboat</label>
+            </value>
+            <value>
+                <fullName>Pontoon</fullName>
+                <default>false</default>
+                <label>Pontoon</label>
+            </value>
+            <value>
+                <fullName>Bass</fullName>
+                <default>false</default>
+                <label>Bass</label>
+            </value>
+            <value>
+                <fullName>Personal Watercraft</fullName>
+                <default>false</default>
+                <label>Personal Watercraft</label>
+            </value>
+            <value>
+                <fullName>Ski</fullName>
+                <default>false</default>
+                <label>Ski</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

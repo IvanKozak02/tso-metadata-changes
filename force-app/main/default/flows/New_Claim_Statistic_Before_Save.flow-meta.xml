@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>57.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <description>Populate Claim Statistic Rule Category</description>
+        <name>Populate_Claim_Statistic_Rule_Category</name>
+        <label>Populate Claim Statistic Rule Category</label>
+        <locationX>684</locationX>
+        <locationY>479</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.nclaim__Posting_Rule_Categories__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Label.Postings_Claim_Transactions</elementReference>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <decisions>
+        <description>Check Rule Category</description>
+        <name>Check_Rule_Category</name>
+        <label>Check Rule Category</label>
+        <locationX>1080</locationX>
+        <locationY>479</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>No_Rule_Category</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.nclaim__Posting_Rule_Categories__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Populate_Claim_Statistic_Rule_Category</targetReference>
+            </connector>
+            <label>No Rule Category</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Insert_Or_Update</name>
+        <label>Insert Or Update</label>
+        <locationX>882</locationX>
+        <locationY>359</locationY>
+        <defaultConnector>
+            <targetReference>Check_Rule_Category</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Update</defaultConnectorLabel>
+        <rules>
+            <name>Insert</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Id</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Populate_Claim_Statistic_Rule_Category</targetReference>
+            </connector>
+            <label>Insert</label>
+        </rules>
+    </decisions>
+    <description>Populate Posting Rule Category For Claim Statistic</description>
+    <environments>Default</environments>
+    <interviewLabel>Claim Statistic before save {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Claim Statistic Before Save</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>FREE_FORM_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>756</locationX>
+        <locationY>48</locationY>
+        <connector>
+            <targetReference>Insert_Or_Update</targetReference>
+        </connector>
+        <object>nclaim__Claim_Statistics__c</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordBeforeSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

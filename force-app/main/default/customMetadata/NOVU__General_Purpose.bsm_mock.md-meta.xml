@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>bsm_mock</label>
+    <protected>false</protected>
+    <values>
+        <field>NOVU__General_Editable__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>NOVU__General_Subscriber_Controlled__c</field>
+        <value xsi:type="xsd:string">&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot; standalone=&quot;no&quot;?&gt;
+&lt;Interchange&gt;
+	&lt;UNB&gt;
+		&lt;SyntaxID&gt;
+			&lt;SyntaxRulesId&gt;UNOA&lt;/SyntaxRulesId&gt;
+			&lt;SyntaxVersionNo&gt;1&lt;/SyntaxVersionNo&gt;
+		&lt;/SyntaxID&gt;
+		&lt;InterchangeSender&gt;
+			&lt;SenderId&gt;LLOYDS OF LONDON&lt;/SenderId&gt;
+		&lt;/InterchangeSender&gt;
+		&lt;InterchangeRecipient&gt;
+			&lt;RecipientId&gt;BSM USER 2789&lt;/RecipientId&gt;
+		&lt;/InterchangeRecipient&gt;
+		&lt;DateTime&gt;
+			&lt;Date&gt;220907&lt;/Date&gt;
+			&lt;Time&gt;1917&lt;/Time&gt;
+		&lt;/DateTime&gt;
+		&lt;InterchangeControlAddress&gt;00000014&lt;/InterchangeControlAddress&gt;
+		&lt;ApplicationRef&gt;SIGNIN&lt;/ApplicationRef&gt;
+		&lt;TestIndicator&gt;1&lt;/TestIndicator&gt;
+	&lt;/UNB&gt;
+	&lt;BSM&gt;
+		&lt;UNH&gt;
+			&lt;MessageRefNo&gt;00000015&lt;/MessageRefNo&gt;
+			&lt;MessageID&gt;
+				&lt;MessageType&gt;SIGNIN&lt;/MessageType&gt;
+				&lt;MessageVersionNo&gt;1&lt;/MessageVersionNo&gt;
+			&lt;/MessageID&gt;
+		&lt;/UNH&gt;
+		&lt;GRP&gt;
+			&lt;BurIdentifier&gt;L&lt;/BurIdentifier&gt;
+			&lt;GroupBkrNo&gt;2789&lt;/GroupBkrNo&gt;
+			&lt;ProcessingDate&gt;220907&lt;/ProcessingDate&gt;
+		&lt;/GRP&gt;
+		&lt;GRP01&gt;
+			&lt;BRK&gt;
+				&lt;BkrNo&gt;1903&lt;/BkrNo&gt;
+			&lt;/BRK&gt;
+			&lt;GRP02&gt;
+				&lt;CUR&gt;
+					&lt;SettCurr&gt;EUR&lt;/SettCurr&gt;
+				&lt;/CUR&gt;
+				&lt;GRP03&gt;
+					&lt;SGN&gt;
+						&lt;UniqueMarketRef&gt;B190322MA240&lt;/UniqueMarketRef&gt;
+						&lt;BkrRef1&gt;22MA240&lt;/BkrRef1&gt;
+						&lt;BkrRef2&gt;4WBWMH7OSSEH&lt;/BkrRef2&gt;
+						&lt;BkrContactName&gt;ADMIN&lt;/BkrContactName&gt;
+						&lt;BkrContactPhone&gt;54642211554454&lt;/BkrContactPhone&gt;
+						&lt;EntryType&gt;NPM&lt;/EntryType&gt;
+						&lt;TabulationNo&gt;PRM1908&lt;/TabulationNo&gt;
+						&lt;BurSignRef&gt;2108192140001&lt;/BurSignRef&gt;
+						&lt;BurOrigRef&gt;00000000000&lt;/BurOrigRef&gt;
+						&lt;InsuredReinsured&gt;TEST&lt;/InsuredReinsured&gt;
+						&lt;UnderWritingYear&gt;21&lt;/UnderWritingYear&gt;
+						&lt;SettDueDate&gt;220907&lt;/SettDueDate&gt;
+						&lt;ActPaymentDate&gt;220907&lt;/ActPaymentDate&gt;
+						&lt;BurShareSett&gt;-5213.56&lt;/BurShareSett&gt;
+						&lt;AccountingType&gt;A&lt;/AccountingType&gt;
+					&lt;/SGN&gt;
+				&lt;/GRP03&gt;
+				&lt;TRL&gt;
+					&lt;SignItemCount&gt;1&lt;/SignItemCount&gt;
+					&lt;SignBalanceAmt&gt;-5213.56&lt;/SignBalanceAmt&gt;
+				&lt;/TRL&gt;
+			&lt;/GRP02&gt;
+		&lt;/GRP01&gt;
+		&lt;UNT&gt;
+			&lt;NoOfSegmentsInTheMessage&gt;7&lt;/NoOfSegmentsInTheMessage&gt;
+			&lt;MessageRefNo&gt;00000015&lt;/MessageRefNo&gt;
+		&lt;/UNT&gt;
+	&lt;/BSM&gt;
+	&lt;UNZ&gt;
+		&lt;InterchangeControlCount&gt;1&lt;/InterchangeControlCount&gt;
+		&lt;InterchangeControlRef&gt;00000014&lt;/InterchangeControlRef&gt;
+	&lt;/UNZ&gt;
+&lt;/Interchange&gt;</value>
+    </values>
+    <values>
+        <field>NOVU__General__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>NOVU__Is_Active__c</field>
+        <value xsi:type="xsd:boolean">false</value>
+    </values>
+    <values>
+        <field>NOVU__Namespace__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>NOVU__New_Is_Active__c</field>
+        <value xsi:type="xsd:boolean">false</value>
+    </values>
+    <values>
+        <field>NOVU__New_Namespace__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>NOVU__New_SObject__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>NOVU__SObject__c</field>
+        <value xsi:nil="true"/>
+    </values>
+</CustomMetadata>

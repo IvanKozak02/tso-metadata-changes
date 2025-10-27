@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Primary_Endorsement_Reason__c</fullName>
+    <label>Primary Endorsement Reason</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Client Name / Address Change</fullName>
+                <default>false</default>
+                <label>Client Name / Address Change</label>
+            </value>
+            <value>
+                <fullName>Clause Change</fullName>
+                <default>false</default>
+                <label>Clause Change</label>
+            </value>
+            <value>
+                <fullName>Amendment of Cover</fullName>
+                <default>false</default>
+                <label>Amendment of Cover</label>
+            </value>
+            <value>
+                <fullName>Schedule Update</fullName>
+                <default>false</default>
+                <label>Schedule Update</label>
+            </value>
+            <value>
+                <fullName>Adding an Insured</fullName>
+                <default>false</default>
+                <label>Adding an Insured</label>
+            </value>
+            <value>
+                <fullName>Mid-Term Market Change</fullName>
+                <default>false</default>
+                <label>Mid-Term Market Change</label>
+            </value>
+            <value>
+                <fullName>Long Term Agreement Re-Signing</fullName>
+                <default>false</default>
+                <label>Long Term Agreement Re-Signing</label>
+            </value>
+            <value>
+                <fullName>Extensions to Period</fullName>
+                <default>false</default>
+                <label>Extensions to Period</label>
+            </value>
+            <value>
+                <fullName>Insurer Specific Endorsement</fullName>
+                <default>false</default>
+                <label>Insurer Specific Endorsement</label>
+            </value>
+            <value>
+                <fullName>Tax Schedules</fullName>
+                <default>false</default>
+                <label>Tax Schedules</label>
+            </value>
+            <value>
+                <fullName>Premium Correction</fullName>
+                <default>false</default>
+                <label>Premium Correction</label>
+            </value>
+            <value>
+                <fullName>Administrative Correction (internally raised)</fullName>
+                <default>false</default>
+                <label>Administrative Correction (internally raised)</label>
+            </value>
+            <value>
+                <fullName>Policy Correction (externally raised)</fullName>
+                <default>false</default>
+                <label>Policy Correction (externally raised)</label>
+            </value>
+            <value>
+                <fullName>Tidy Up (multiple immediate additions at inception)</fullName>
+                <default>false</default>
+                <label>Tidy Up (multiple immediate additions at inception)</label>
+            </value>
+            <value>
+                <fullName>BIPAR</fullName>
+                <default>false</default>
+                <label>BIPAR</label>
+            </value>
+            <value>
+                <fullName>Profit Commission</fullName>
+                <default>false</default>
+                <label>Profit Commission</label>
+            </value>
+            <value>
+                <fullName>Declarations on Adjustable Policy</fullName>
+                <default>false</default>
+                <label>Declarations on Adjustable Policy</label>
+            </value>
+            <value>
+                <fullName>Fee</fullName>
+                <default>false</default>
+                <label>Fee</label>
+            </value>
+            <value>
+                <fullName>Third Party Binder BDX Declaration</fullName>
+                <default>false</default>
+                <label>Third Party Binder BDX Declaration</label>
+            </value>
+            <value>
+                <fullName>Client Reinstated</fullName>
+                <default>false</default>
+                <label>Client Reinstated</label>
+            </value>
+            <value>
+                <fullName>Carrier Reinstated</fullName>
+                <default>false</default>
+                <label>Carrier Reinstated</label>
+            </value>
+            <value>
+                <fullName>Policy Cancelled in Error</fullName>
+                <default>false</default>
+                <label>Policy Cancelled in Error</label>
+            </value>
+            <value>
+                <fullName>Claims Service</fullName>
+                <default>false</default>
+                <label>Claims Service</label>
+            </value>
+            <value>
+                <fullName>Poor Service / Complaint</fullName>
+                <default>false</default>
+                <label>Poor Service / Complaint</label>
+            </value>
+            <value>
+                <fullName>Client Acquired / Merged</fullName>
+                <default>false</default>
+                <label>Client Acquired / Merged</label>
+            </value>
+            <value>
+                <fullName>Ceased Trading</fullName>
+                <default>false</default>
+                <label>Ceased Trading</label>
+            </value>
+            <value>
+                <fullName>Better Terms Elsewhere</fullName>
+                <default>false</default>
+                <label>Better Terms Elsewhere</label>
+            </value>
+            <value>
+                <fullName>Cover No Longer Required</fullName>
+                <default>false</default>
+                <label>Cover No Longer Required</label>
+            </value>
+            <value>
+                <fullName>Product Unsuitable / Misunderstood</fullName>
+                <default>false</default>
+                <label>Product Unsuitable / Misunderstood</label>
+            </value>
+            <value>
+                <fullName>Carrier Unsuitable</fullName>
+                <default>false</default>
+                <label>Carrier Unsuitable</label>
+            </value>
+            <value>
+                <fullName>Product Cancelled Within Cooling Off Period</fullName>
+                <default>false</default>
+                <label>Product Cancelled Within Cooling Off Period</label>
+            </value>
+            <value>
+                <fullName>Outside of Our Appetite</fullName>
+                <default>false</default>
+                <label>Outside of Our Appetite</label>
+            </value>
+            <value>
+                <fullName>Non-Payment</fullName>
+                <default>false</default>
+                <label>Non-Payment</label>
+            </value>
+            <value>
+                <fullName>Subjectivities / Warranties</fullName>
+                <default>false</default>
+                <label>Subjectivities / Warranties</label>
+            </value>
+            <value>
+                <fullName>Change of Appetite</fullName>
+                <default>false</default>
+                <label>Change of Appetite</label>
+            </value>
+            <value>
+                <fullName>Run Out of Capacity</fullName>
+                <default>false</default>
+                <label>Run Out of Capacity</label>
+            </value>
+            <value>
+                <fullName>Outside of LTA Provisions</fullName>
+                <default>false</default>
+                <label>Outside of LTA Provisions</label>
+            </value>
+            <value>
+                <fullName>Lack of Reinsurance Capacity</fullName>
+                <default>false</default>
+                <label>Lack of Reinsurance Capacity</label>
+            </value>
+            <value>
+                <fullName>true</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>true</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QuickAction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>TSO-1669. Hidden Action.</description>
+    <flowDefinition>Screen_Flow_Add_Associated_Party</flowDefinition>
+    <label>Add Associated Party to Policy</label>
+    <optionsCreateFeedItem>false</optionsCreateFeedItem>
+    <type>Flow</type>
+</QuickAction>

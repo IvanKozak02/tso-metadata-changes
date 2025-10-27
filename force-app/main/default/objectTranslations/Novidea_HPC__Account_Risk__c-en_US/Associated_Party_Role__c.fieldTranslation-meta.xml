@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Associated Party Role --></label>
+    <name>Associated_Party_Role__c</name>
+    <picklistValues>
+        <masterLabel>Cedant</masterLabel>
+        <translation><!-- Cedant --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Coverholder</masterLabel>
+        <translation><!-- Coverholder --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Insured</masterLabel>
+        <translation><!-- Insured --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Introducer</masterLabel>
+        <translation><!-- Introducer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Original Insured</masterLabel>
+        <translation><!-- Original Insured --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Primary Contact Party</masterLabel>
+        <translation><!-- Primary Contact Party --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Producing Intermediary</masterLabel>
+        <translation><!-- Producing Intermediary --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Reinsured</masterLabel>
+        <translation><!-- Reinsured --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Surplus Lines Broker</masterLabel>
+        <translation><!-- Surplus Lines Broker --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Third Party</masterLabel>
+        <translation><!-- Third Party --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

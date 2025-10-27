@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Unique_Identifier_Type__c</fullName>
+    <description>The type of the unique reference for the insurable interest.</description>
+    <inlineHelpText>The type of the unique reference for the insurable interest.</inlineHelpText>
+    <label>Unique Identifier Type</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Aircraft registration number</fullName>
+                <default>false</default>
+                <label>Aircraft registration number</label>
+            </value>
+            <value>
+                <fullName>Ship Identification Number (IMO)</fullName>
+                <default>false</default>
+                <label>Ship Identification Number (IMO)</label>
+            </value>
+            <value>
+                <fullName>Property Unique identifier number</fullName>
+                <default>false</default>
+                <label>Property Unique identifier number</label>
+            </value>
+            <value>
+                <fullName>Vehicle registration number</fullName>
+                <default>false</default>
+                <label>Vehicle registration number</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

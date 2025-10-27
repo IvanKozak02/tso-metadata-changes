@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Represents the &apos;Client - result of introduction&apos; field on the Account. --></help>
+    <label><!-- Account Client - result of introduction --></label>
+    <name>Account_Client_result_of_introduction__c</name>
+</CustomFieldTranslation>

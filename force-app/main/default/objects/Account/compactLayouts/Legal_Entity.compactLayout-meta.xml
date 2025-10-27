@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Legal_Entity</fullName>
+    <fields>Name</fields>
+    <fields>Legal_Entity_Type__c</fields>
+    <fields>ParentId</fields>
+    <fields>Division_Code__c</fields>
+    <fields>NBU__Legal_Entity_Group__c</fields>
+    <label>Legal Entity</label>
+</CompactLayout>

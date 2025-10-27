@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Paid This Time Fees (Original Ccy) --></label>
+    <name>Paid_This_Time_Fees_Original_Ccy__c</name>
+</CustomFieldTranslation>

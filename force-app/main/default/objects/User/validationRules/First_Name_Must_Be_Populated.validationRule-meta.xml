@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>First_Name_Must_Be_Populated</fullName>
+    <active>true</active>
+    <description>b-PBI57336-HIBLADO-310-First_Name_of_new_user_is_not_mandatory</description>
+    <errorConditionFormula>$Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True &amp;&amp; 	ISBLANK(FirstName)</errorConditionFormula>
+    <errorDisplayField>FirstName</errorDisplayField>
+    <errorMessage>First Name of new user is mandatory</errorMessage>
+</ValidationRule>

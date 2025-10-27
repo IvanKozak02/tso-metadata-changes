@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Associated Party</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Associates Parties</value>
+    </caseValues>
+    <layouts>
+        <layout>Account Risk Layout Non_Package</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <nameFieldLabel>Associated Party Name</nameFieldLabel>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- Producing Intermediaries that cannot hold client money must not act as Invoiced Entities. Please select another Account record. --></errorMessage>
+        <name>Invoiced_Entities_cant_hold_Client_Money</name>
+    </validationRules>
+    <webLinks>
+        <label><!-- Add_Associated_Party_to_Policy --></label>
+        <name>Add_Associated_Party_to_Policy</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Add_Associated_Party_to_Quotation --></label>
+        <name>Add_Associated_Party_to_Quotation</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- New_Custom --></label>
+        <name>New_Custom</name>
+    </webLinks>
+</CustomObjectTranslation>

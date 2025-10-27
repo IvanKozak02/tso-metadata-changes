@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Credit_Card_Fee__c</fullName>
+    <label>Credit Card Fee</label>
+    <summarizedField>Novidea_HPC__Collection__c.Credit_Card_Fee__c</summarizedField>
+    <summaryForeignKey>Novidea_HPC__Collection__c.Novidea_HPC__Policy__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

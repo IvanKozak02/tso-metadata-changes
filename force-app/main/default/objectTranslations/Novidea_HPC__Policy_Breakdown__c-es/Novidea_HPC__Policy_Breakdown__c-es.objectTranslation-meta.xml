@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Póliza Descomposición</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Póliza Descomposicións</value>
+    </caseValues>
+    <gender>Feminine</gender>
+    <layouts>
+        <layout>Policy Breakdown_Non_Package</layout>
+        <sections>
+            <label><!-- Carrier Security Details --></label>
+            <section>Carrier Security Details</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Line Information --></label>
+            <section>Line Information</section>
+        </sections>
+        <sections>
+            <label><!-- Main Policy Commission Details --></label>
+            <section>Main Policy Commission Details</section>
+        </sections>
+        <sections>
+            <label><!-- Policy Section Commission Details --></label>
+            <section>Policy Section Commission Details</section>
+        </sections>
+        <sections>
+            <label><!-- Premium &amp; Commissions --></label>
+            <section>Premium &amp; Commissions</section>
+        </sections>
+        <sections>
+            <label><!-- Special Acceptance --></label>
+            <section>Special Acceptance</section>
+        </sections>
+    </layouts>
+    <nameFieldLabel>Breve Descripción</nameFieldLabel>
+    <validationRules>
+        <errorMessage><!-- Indirect/Unqualified Accounts cannot be used as a (Re)Insurer --></errorMessage>
+        <name>Indirect_accounts_as_insurers</name>
+    </validationRules>
+    <webLinks>
+        <label><!-- New_URL_PBD --></label>
+        <name>New_URL_PBD</name>
+    </webLinks>
+</CustomObjectTranslation>

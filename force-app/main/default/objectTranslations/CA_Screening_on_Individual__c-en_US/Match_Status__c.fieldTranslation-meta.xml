@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Match Status --></label>
+    <name>Match_Status__c</name>
+    <picklistValues>
+        <masterLabel>Error</masterLabel>
+        <translation><!-- Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>False Positive</masterLabel>
+        <translation><!-- False Positive --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No Match</masterLabel>
+        <translation><!-- No Match --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Potential Match</masterLabel>
+        <translation><!-- Potential Match --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Processing</masterLabel>
+        <translation><!-- Processing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>True Positive</masterLabel>
+        <translation><!-- True Positive --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>True Positive - Approve</masterLabel>
+        <translation><!-- True Positive - Approve --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>True Positive - Reject</masterLabel>
+        <translation><!-- True Positive - Reject --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Unknown</masterLabel>
+        <translation><!-- Unknown --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

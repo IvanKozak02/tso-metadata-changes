@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PreventDeleteSubTxnJunctionObject__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>TSO-2177</description>
+    <inlineHelpText>TSO-2177</inlineHelpText>
+    <label>PreventDeleteSubTxnJunctionObject</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

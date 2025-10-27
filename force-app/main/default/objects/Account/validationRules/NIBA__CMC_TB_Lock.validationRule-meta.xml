@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NIBA__CMC_TB_Lock</fullName>
+    <active>false</active>
+    <errorConditionFormula>OR(ISCHANGED(NIBA__Is_Separate_CMC__c),ISCHANGED(NIBA__Is_Separate_TB__c))</errorConditionFormula>
+    <errorMessage>No permission to change Is Separate CMC \ TB Fields.</errorMessage>
+</ValidationRule>

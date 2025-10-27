@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>51.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <name>Change_Validation_Control_Delete</name>
+        <label>Change Validation_Control_Delete</label>
+        <locationX>472</locationX>
+        <locationY>311</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.Validation_Control_Delete__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>f_INVERT</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Fire_Validation</targetReference>
+        </connector>
+    </assignments>
+    <decisions>
+        <description>UKP-4222</description>
+        <name>Delete_or_NoGo</name>
+        <label>Delete or NoGo</label>
+        <locationX>682</locationX>
+        <locationY>213</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Related_Transactions_Exist</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Get_Claim_Transactions</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Change_Validation_Control_Delete</targetReference>
+            </connector>
+            <label>Related Transactions Exist</label>
+        </rules>
+        <rules>
+            <name>Related_Claim_Closed</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.nclaim__Movement__r.nclaim__Claim__r.nclaim__Status__c</leftValueReference>
+                <operator>NotEqualTo</operator>
+                <rightValue>
+                    <stringValue>Open</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Change_Validation_Control_Delete</targetReference>
+            </connector>
+            <label>Related Claim Closed</label>
+        </rules>
+        <rules>
+            <name>Claim_Level</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.nclaim__Claim_Reference_No__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Change_Validation_Control_Delete</targetReference>
+            </connector>
+            <label>Claim Level</label>
+        </rules>
+    </decisions>
+    <description>UKP-5696, UKP-4763, UKP-4222</description>
+    <formulas>
+        <name>f_INVERT</name>
+        <dataType>Boolean</dataType>
+        <expression>IF ({!$Record.Validation_Control_Delete__c} = true, false, true)</expression>
+    </formulas>
+    <interviewLabel>Claim Statistics Before Delete {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Claim Statistics Before Delete</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>FREE_FORM_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <description>UKP-4222</description>
+        <name>Get_Claim_Transactions</name>
+        <label>Get Claim Transactions</label>
+        <locationX>486</locationX>
+        <locationY>131</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Delete_or_NoGo</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>nclaim__Claim_Statistics__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>nclaim__Claim_Transaction__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordUpdates>
+        <name>Fire_Validation</name>
+        <label>Fire Validation</label>
+        <locationX>474</locationX>
+        <locationY>490</locationY>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>50</locationX>
+        <locationY>50</locationY>
+        <connector>
+            <targetReference>Get_Claim_Transactions</targetReference>
+        </connector>
+        <object>nclaim__Claim_Statistics__c</object>
+        <recordTriggerType>Delete</recordTriggerType>
+        <triggerType>RecordBeforeDelete</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

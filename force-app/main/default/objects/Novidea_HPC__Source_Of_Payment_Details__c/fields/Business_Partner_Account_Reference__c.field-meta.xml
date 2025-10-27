@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Business_Partner_Account_Reference__c</fullName>
+    <description>f-PBI78382-HIBLADO-1121-HIBL-2796-FT_001_It_should_be_possible_for_a_user_to_complete_a_Bank_Account_Verification_Request</description>
+    <externalId>false</externalId>
+    <formula>Novidea_HPC__Client__r.Account_Reference__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Business Partner Account Reference</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

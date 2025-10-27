@@ -1,0 +1,439 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Póliza</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Pólizas</value>
+    </caseValues>
+    <gender>Feminine</gender>
+    <layouts>
+        <layout>Binder Multi Section_Non_Package</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Fields --></label>
+            <section>Fields</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Binder Section_Non_Package</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Policy Details --></label>
+            <section>Policy Details</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Claim Management_Non_Package</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Fields --></label>
+            <section>Fields</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Claim Policy Details</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Fields --></label>
+            <section>Fields</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Declaration Multi Section_Non_Package</layout>
+        <sections>
+            <label><!-- Broker Details --></label>
+            <section>Broker Details</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Fields --></label>
+            <section>Fields</section>
+        </sections>
+        <sections>
+            <label><!-- Source Information --></label>
+            <section>Source Information</section>
+        </sections>
+        <sections>
+            <label><!-- Special Acceptance --></label>
+            <section>Special Acceptance</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Declaration Section_Non_Package</layout>
+        <sections>
+            <label><!-- Commission Details --></label>
+            <section>Commission Details</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Main Policy Commission Details --></label>
+            <section>Main Policy Commission Details</section>
+        </sections>
+        <sections>
+            <label><!-- Policy Details --></label>
+            <section>Policy Details</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Financial Transactions Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Policy Details --></label>
+            <section>Policy Details</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Multi Section_Non_Package</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Dates --></label>
+            <section>Dates</section>
+        </sections>
+        <sections>
+            <label><!-- Insurance Details --></label>
+            <section>Insurance Details</section>
+        </sections>
+        <sections>
+            <label><!-- Payment Details --></label>
+            <section>Payment Details</section>
+        </sections>
+        <sections>
+            <label><!-- Policy Details --></label>
+            <section>Policy Details</section>
+        </sections>
+        <sections>
+            <label><!-- Premium Payment Warranty --></label>
+            <section>Premium Payment Warranty</section>
+        </sections>
+        <sections>
+            <label><!-- Service Details --></label>
+            <section>Service Details</section>
+        </sections>
+        <sections>
+            <label><!-- Source Information --></label>
+            <section>Source Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Policy Layout_Non_Package</layout>
+        <sections>
+            <label><!-- Agency Fees --></label>
+            <section>Agency Fees</section>
+        </sections>
+        <sections>
+            <label><!-- Car Details --></label>
+            <section>Car Details</section>
+        </sections>
+        <sections>
+            <label><!-- Commission --></label>
+            <section>Commission</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Dates --></label>
+            <section>Dates</section>
+        </sections>
+        <sections>
+            <label><!-- Fees &amp; Discount --></label>
+            <section>Fees &amp; Discount</section>
+        </sections>
+        <sections>
+            <label><!-- Financial Details --></label>
+            <section>Financial Details</section>
+        </sections>
+        <sections>
+            <label><!-- Insurance Details --></label>
+            <section>Insurance Details</section>
+        </sections>
+        <sections>
+            <label><!-- Liability Details --></label>
+            <section>Liability Details</section>
+        </sections>
+        <sections>
+            <label><!-- Payment Collection --></label>
+            <section>Payment Collection</section>
+        </sections>
+        <sections>
+            <label><!-- Payment Details --></label>
+            <section>Payment Details</section>
+        </sections>
+        <sections>
+            <label><!-- Policy Details --></label>
+            <section>Policy Details</section>
+        </sections>
+        <sections>
+            <label><!-- Premium --></label>
+            <section>Premium</section>
+        </sections>
+        <sections>
+            <label><!-- Service Details --></label>
+            <section>Service Details</section>
+        </sections>
+        <sections>
+            <label><!-- Source Information --></label>
+            <section>Source Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Section_Non_Package</layout>
+        <sections>
+            <label><!-- Agency Fees --></label>
+            <section>Agency Fees</section>
+        </sections>
+        <sections>
+            <label><!-- Commission Details --></label>
+            <section>Commission Details</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Dates --></label>
+            <section>Dates</section>
+        </sections>
+        <sections>
+            <label><!-- Fees &amp; Discount --></label>
+            <section>Fees &amp; Discount</section>
+        </sections>
+        <sections>
+            <label><!-- Main Policy Commission Details --></label>
+            <section>Main Policy Commission Details</section>
+        </sections>
+        <sections>
+            <label><!-- Payment Collection --></label>
+            <section>Payment Collection</section>
+        </sections>
+        <sections>
+            <label><!-- Payment Details --></label>
+            <section>Payment Details</section>
+        </sections>
+        <sections>
+            <label><!-- Policy Details --></label>
+            <section>Policy Details</section>
+        </sections>
+        <sections>
+            <label><!-- Premium --></label>
+            <section>Premium</section>
+        </sections>
+        <sections>
+            <label><!-- Service Details --></label>
+            <section>Service Details</section>
+        </sections>
+        <sections>
+            <label><!-- Source Information --></label>
+            <section>Source Information</section>
+        </sections>
+    </layouts>
+    <nameFieldLabel>Póliza Nombre</nameFieldLabel>
+    <quickActions>
+        <label><!-- Add Associated Party to Policy --></label>
+        <name>Add_Associated_Party_to_Policy</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Add Binder Policy Market --></label>
+        <name>Add_Binder_Policy_Market</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Add Carrier Policy Market --></label>
+        <name>Add_Carrier_Policy_Market</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Complete Endorsement --></label>
+        <name>Complete_Endorsement</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Create Brokerage Transaction --></label>
+        <name>Create_Brokerage_Transaction</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Deprecated --></label>
+        <name>Create_Profit_Commission</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Generate MRC --></label>
+        <name>Generate_MRC</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Ghost Policy Details --></label>
+        <name>Ghost_Policy_Details</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Ghost Wholesale Policy --></label>
+        <name>Ghost_Wholesale_Policy</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- New Commission Share --></label>
+        <name>New_Commission_Share</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- New Commission Sharing --></label>
+        <name>New_Commission_Sharing</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- New User Entity Association --></label>
+        <name>New_User_Entity_Association</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Override UMR --></label>
+        <name>Override_UMR</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Policy Details --></label>
+        <name>Policy_Details</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Policy Details for Claim --></label>
+        <name>Policy_Details_for_Claim</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Reinstate Policy --></label>
+        <name>Reinstate_Policy_c</name>
+    </quickActions>
+    <recordTypes>
+        <label><!-- Financial Transactions --></label>
+        <name>Financial_Transactions</name>
+    </recordTypes>
+    <validationRules>
+        <errorMessage><!-- Please check the invoiced entity account status --></errorMessage>
+        <name>Account_Status_Restriction</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- The Broker Transfer flag cannot be changed on records with manually overridden UMR --></errorMessage>
+        <name>Broker_Transfer_Changed_When_TUMR_Blank</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Only users with the ability to transfer Broker of Record are allowed to amend the Broker Transfer flag --></errorMessage>
+        <name>Broker_Transfer_Flag_Change</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Class field must be populated before binding the policy --></errorMessage>
+        <name>Class_Field_Mandatory_Before_Binding</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Once a Legal Entity has been set to this Policy, it cannot be changed. --></errorMessage>
+        <name>PreventLegalEntityUpdate</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Risk Reference must be at least 9 characters. --></errorMessage>
+        <name>Risk_Reference_Should_At_Least_9_Symbols</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- This action cannot be performed. Check the related Account’s Status. --></errorMessage>
+        <name>SignedDownStatusRules</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- UMR should be up to 14-chars long and alphanumeric --></errorMessage>
+        <name>UMR_Cannot_Be_Overridden</name>
+    </validationRules>
+    <webLinks>
+        <label><!-- Create_MRC --></label>
+        <name>Create_MRC</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Detail_Report --></label>
+        <name>Detail_Report</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Endorse_Policy --></label>
+        <name>Endorse_Policy</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- File_a_Document --></label>
+        <name>File_a_Document</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Generate_Binder_Docomotion --></label>
+        <name>Generate_Binder_Docomotion</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Generate_Document --></label>
+        <name>Generate_Document</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Generate_Document_Docomotion --></label>
+        <name>Generate_Document_Docomotion</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Generate_Form --></label>
+        <name>Generate_Form</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Generate_MRC --></label>
+        <name>Generate_MRC</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Generate_MRC_Slip --></label>
+        <name>Generate_MRC_Slip</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Generate_documents --></label>
+        <name>Generate_documents</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- New_Binder --></label>
+        <name>New_Binder</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- New_Binder_Section_rdf --></label>
+        <name>New_Binder_Section_rdf</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- New_Policy --></label>
+        <name>New_Policy</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Reinstate_Policy_custom_link --></label>
+        <name>Reinstate_Policy_custom_link</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Summary_Report --></label>
+        <name>Summary_Report</name>
+    </webLinks>
+</CustomObjectTranslation>

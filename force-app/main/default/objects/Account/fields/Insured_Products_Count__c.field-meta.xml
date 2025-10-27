@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Insured_Products_Count__c</fullName>
+    <defaultValue>0</defaultValue>
+    <description>f-PBI59456-HIBLADO-355-HIBL-1129-Sub_Placing_Broker_Indirect/Unqualified_status_for_markets_accessed_by_sub-placing_broker</description>
+    <externalId>false</externalId>
+    <label>Insured Products Count</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

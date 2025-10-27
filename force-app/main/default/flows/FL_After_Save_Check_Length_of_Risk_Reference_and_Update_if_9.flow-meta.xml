@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>64.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <description>TSO-2618</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>CheckLengthAddX</name>
+        <dataType>String</dataType>
+        <expression>IF(
+  LEN($Record.Novidea_HPC__Risk_Reference__c) = 8,
+  $Record.Novidea_HPC__Risk_Reference__c &amp; &quot;X&quot;,
+  IF(
+    LEN($Record.Novidea_HPC__Risk_Reference__c) = 7,
+    $Record.Novidea_HPC__Risk_Reference__c &amp; &quot;XX&quot;,
+    IF(
+      LEN($Record.Novidea_HPC__Risk_Reference__c) = 6,
+      $Record.Novidea_HPC__Risk_Reference__c &amp; &quot;XXX&quot;,
+      $Record.Novidea_HPC__Risk_Reference__c
+    )
+  )
+)</expression>
+    </formulas>
+    <interviewLabel>FL - After Save - Check Length of Risk Reference and Update if &lt; 9 {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>FL - After Save - Check Length of Risk Reference and Update if &lt; 9</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>Update_Risk_Reference1</name>
+        <label>Update Risk Reference</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <inputAssignments>
+            <field>Novidea_HPC__Risk_Reference__c</field>
+            <value>
+                <elementReference>CheckLengthAddX</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Update_Risk_Reference1</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Novidea_HPC__Risk_Reference__c</field>
+            <operator>IsNull</operator>
+            <value>
+                <booleanValue>false</booleanValue>
+            </value>
+        </filters>
+        <object>Novidea_HPC__Policy__c</object>
+        <recordTriggerType>Update</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

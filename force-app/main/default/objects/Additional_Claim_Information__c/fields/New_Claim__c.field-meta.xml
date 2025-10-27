@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>New_Claim__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>f-PBI64512-HIBLADO-731-HIBL-1704-Claims_Data_capture</description>
+    <label>Claim</label>
+    <referenceTo>nclaim__Claim__c</referenceTo>
+    <relationshipLabel>New_Additional Claim Informations</relationshipLabel>
+    <relationshipName>New_Additional_Claim_Informations</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

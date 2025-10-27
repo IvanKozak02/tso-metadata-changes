@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>TSO_Postings</fullName>
+    <fields>Name</fields>
+    <fields>NIBA__Account__c</fields>
+    <fields>NIBA__Ledger_Entry__c</fields>
+    <fields>NIHC__Receipt__c</fields>
+    <fields>NIHC__Claim_Transaction__c</fields>
+    <fields>NIBA__Legal_Entity__c</fields>
+    <label>TSO Postings</label>
+</CompactLayout>

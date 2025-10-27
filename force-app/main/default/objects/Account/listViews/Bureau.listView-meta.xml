@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Bureau</fullName>
+    <columns>ACCOUNT.NAME</columns>
+    <columns>Novidea_HPC__Bureau_Type__c</columns>
+    <columns>ACCOUNT.RECORDTYPE</columns>
+    <columns>Legal_Entity_Association__c</columns>
+    <columns>Legal_Entities__c</columns>
+    <columns>NBU__Sharing_Criteria__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>ACCOUNT.RECORDTYPE</field>
+        <operation>equals</operation>
+        <value>Account.Novidea_HPC__Bureau</value>
+    </filters>
+    <label>Bureau</label>
+</ListView>

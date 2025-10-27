@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>58.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <name>Change_Validation_Control_c</name>
+        <label>Change Validation_Control__c</label>
+        <locationX>657</locationX>
+        <locationY>435</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.Validation_Control_Delete__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>f_INVERT</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Fire_Validation</targetReference>
+        </connector>
+    </assignments>
+    <decisions>
+        <description>UKP-11424</description>
+        <name>Delete_or_NoGo</name>
+        <label>Delete or NoGo</label>
+        <locationX>648</locationX>
+        <locationY>278</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Policy_is_Active</name>
+            <conditionLogic>or</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Novidea_HPC__Policy__r.Novidea_HPC__Main_Policy__r.Novidea_HPC__Is_Policy_Version_Active__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Novidea_HPC__Policy__r.Novidea_HPC__Is_Policy_Version_Active__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Change_Validation_Control_c</targetReference>
+            </connector>
+            <label>Policy is Active</label>
+        </rules>
+        <rules>
+            <name>Transaction_has_Carrier_splits</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Novidea_HPC__Transaction_Section__r.Novidea_HPC__Income__r.Novidea_HPC__Underwriter_Transaction_Created__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Change_Validation_Control_c</targetReference>
+            </connector>
+            <label>Transaction has Carrier splits</label>
+        </rules>
+        <rules>
+            <name>Approved_Posted</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Novidea_HPC__Transaction_Section__r.Novidea_HPC__Income__r.HPC_Collection__Is_Approved__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Change_Validation_Control_c</targetReference>
+            </connector>
+            <label>Approved &amp; Posted</label>
+        </rules>
+    </decisions>
+    <description>UKP-11424 12-13 Entity Location get updated in before delete Flow
+UKP-10939 10  cannot delete if Carrier Split exists or Client Income is Approved &amp; Posted</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>f_INVERT</name>
+        <dataType>Boolean</dataType>
+        <expression>IF ({!$Record.Validation_Control_Delete__c} = true, false, true)</expression>
+    </formulas>
+    <interviewLabel>Entity Location Before Delete {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Entity Location Before Delete</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>FREE_FORM_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>Fire_Validation</name>
+        <label>Fire Validation</label>
+        <locationX>657</locationX>
+        <locationY>606</locationY>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>530</locationX>
+        <locationY>48</locationY>
+        <connector>
+            <targetReference>Delete_or_NoGo</targetReference>
+        </connector>
+        <object>NBU__Entity_Location__c</object>
+        <recordTriggerType>Delete</recordTriggerType>
+        <triggerType>RecordBeforeDelete</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

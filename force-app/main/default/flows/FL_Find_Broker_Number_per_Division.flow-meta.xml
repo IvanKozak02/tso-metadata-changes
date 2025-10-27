@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>60.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <name>Assign_Broker_Number</name>
+        <label>Assign Broker Number</label>
+        <locationX>50</locationX>
+        <locationY>458</locationY>
+        <assignmentItems>
+            <assignToReference>var_Broker_Number</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Get_Broker_Number</elementReference>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <decisions>
+        <name>Check_Fetched_Broker_Number</name>
+        <label>Check Fetched Broker Number</label>
+        <locationX>182</locationX>
+        <locationY>350</locationY>
+        <defaultConnectorLabel>NO Broker Number</defaultConnectorLabel>
+        <rules>
+            <name>Broker_Number_Exist</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Get_Broker_Number.Id</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_Broker_Number</targetReference>
+            </connector>
+            <label>Broker Number Exist</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Check_Legal_Entity_Type</name>
+        <label>Check Legal Entity Type</label>
+        <locationX>380</locationX>
+        <locationY>134</locationY>
+        <defaultConnectorLabel>NOT Business Unit</defaultConnectorLabel>
+        <rules>
+            <name>BusinessUnit</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>var_Curr_Legal_Entity.Legal_Entity_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Business Unit</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Get_Broker_Number</targetReference>
+            </connector>
+            <label>Business Unit</label>
+        </rules>
+    </decisions>
+    <description>[16/06/2024][LINDA]: Get Broker Number following Legal Entity Name</description>
+    <environments>Default</environments>
+    <interviewLabel>FL - Find Broker Number per Division {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>FL - Find Broker Number per Division</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <name>Get_Broker_Number</name>
+        <label>Get Broker Number</label>
+        <locationX>182</locationX>
+        <locationY>242</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Check_Fetched_Broker_Number</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Novidea_HPC__Legal_Entity__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>var_Curr_Legal_Entity.Related_Trading_Entity__c</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>Novidea_HPC__Broker_Number__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <start>
+        <locationX>254</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Check_Legal_Entity_Type</targetReference>
+        </connector>
+    </start>
+    <status>Active</status>
+    <variables>
+        <name>var_Broker_Number</name>
+        <dataType>SObject</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>true</isOutput>
+        <objectType>Novidea_HPC__Broker_Number__c</objectType>
+    </variables>
+    <variables>
+        <name>var_Curr_Legal_Entity</name>
+        <dataType>SObject</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>true</isOutput>
+        <objectType>Account</objectType>
+    </variables>
+</Flow>

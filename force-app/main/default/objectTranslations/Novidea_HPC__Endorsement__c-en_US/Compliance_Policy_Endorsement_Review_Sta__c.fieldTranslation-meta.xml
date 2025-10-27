@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Compliance Policy Endorsement Review Sta --></label>
+    <name>Compliance_Policy_Endorsement_Review_Sta__c</name>
+    <picklistValues>
+        <masterLabel>Compliance Approved</masterLabel>
+        <translation><!-- Compliance Approved --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not Started</masterLabel>
+        <translation><!-- Not Started --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rejected</masterLabel>
+        <translation><!-- Rejected --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Review Requested</masterLabel>
+        <translation><!-- Review Requested --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

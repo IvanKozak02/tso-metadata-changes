@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Claim_Task</fullName>
+    <active>true</active>
+    <label>Claim Task</label>
+    <picklistValues>
+        <picklist>Event__c</picklist>
+        <values>
+            <fullName>Health-Related</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Man-Made %26 Technological</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Natural %26 Climate Change</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Movement_Type__c</picklist>
+        <values>
+            <fullName>Direct Payment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Direct Refund</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non-Financial Payment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non-Financial Refund</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Payment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Recovery</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Refund</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Reserve</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>NOVU__Meeting_status__c</picklist>
+        <values>
+            <fullName>בקשה לביטול- יש לתאם מחדש</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>הלקוח לא מעוניין בפגישה</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>התקיימה</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>לקוח לא הגיע לפגישה-יש לתאם מחדש</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>פגישה תואמה מחדש</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Priority</picklist>
+        <values>
+            <fullName>High</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Low</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Normal</fullName>
+            <default>true</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Processing_Type__c</picklist>
+        <values>
+            <fullName>Advice only</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Direct settlements</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fast Claims Payment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fees only</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non-Financial</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rate of Exchange difference</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Settlement Advice</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Reminder_Category__c</picklist>
+        <values>
+            <fullName>Premium Adjustment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Profit Commission</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Subjectivity</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Warranty</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Settlement_Currency__c</picklist>
+        <values>
+            <fullName>BIF</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>EUR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GBP</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>USD</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Status</picklist>
+        <values>
+            <fullName>Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Deferred</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>In Progress</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Started</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Waiting on someone else</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Subject</picklist>
+        <values>
+            <fullName>Chase Accounts%2FCashiers</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chase Client</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chase Colleague</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chase Loss Adjuster</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chase Underwriter</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Check ECF for response</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Claim Update</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FNOL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Meeting</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Settlement Request</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type</picklist>
+        <values>
+            <fullName>Chase Accounts%2FCashiers</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chase Client</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chase Colleague</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chase Loss Adjuster</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chase Underwriter</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Check ECF for response</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Roof Deck Attachment --></label>
+    <name>Roof_Deck_Attachment__c</name>
+    <picklistValues>
+        <masterLabel>Level A</masterLabel>
+        <translation><!-- Level A --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Level B</masterLabel>
+        <translation><!-- Level B --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Level C</masterLabel>
+        <translation><!-- Level C --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Metal Deck</masterLabel>
+        <translation><!-- Metal Deck --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Reinforced Concrete</masterLabel>
+        <translation><!-- Reinforced Concrete --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Roof Deck</masterLabel>
+        <translation><!-- Roof Deck --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wood Deck</masterLabel>
+        <translation><!-- Wood Deck --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

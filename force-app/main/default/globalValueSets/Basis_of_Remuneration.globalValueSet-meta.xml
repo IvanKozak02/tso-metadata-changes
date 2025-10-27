@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Not Applicable</fullName>
+        <default>false</default>
+        <label>Not Applicable</label>
+    </customValue>
+    <customValue>
+        <fullName>Not Known</fullName>
+        <default>false</default>
+        <label>Not Known</label>
+    </customValue>
+    <customValue>
+        <fullName>Retainer only (consultants)</fullName>
+        <default>false</default>
+        <label>Retainer only (consultants)</label>
+    </customValue>
+    <customValue>
+        <fullName>50% or less of total commission (commission agents) or less than 70% (other)</fullName>
+        <default>false</default>
+        <label>50% or less of total commission (commission agents) or less than 70% (other)</label>
+    </customValue>
+    <customValue>
+        <fullName>Greater than 50% of total commission (commission agents) or 70% (other)</fullName>
+        <default>false</default>
+        <label>Greater than 50% of total commission (commission agents) or 70% (other)</label>
+    </customValue>
+    <customValue>
+        <fullName>Combined</fullName>
+        <default>false</default>
+        <label>Combined</label>
+    </customValue>
+    <description>f-PBI46085-HIBLADO-140-HIBL-161-HIBL-520-Create_new_fields_on_Account_object</description>
+    <masterLabel>Basis of Remuneration</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

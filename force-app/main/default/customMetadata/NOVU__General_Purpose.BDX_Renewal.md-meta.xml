@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>BDX_Renewal</label>
+    <protected>false</protected>
+    <values>
+        <field>NOVU__General_Editable__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>NOVU__General_Subscriber_Controlled__c</field>
+        <value xsi:type="xsd:string">{
+	&quot;matchers&quot;: [
+		{
+			&quot;type&quot;: &quot;RulesEngine&quot;,
+			&quot;instances&quot;: [
+				{
+					&quot;matchingIds&quot;: [
+						&quot;Coverholder Account&quot;,
+						&quot;Formatted Effective Date&quot;,
+						&quot;Formatted Expiration Date&quot;,
+						&quot;Insured Account Name&quot;,
+						&quot;Insured Country&quot;,
+						&quot;Found Insured Account&quot;,
+						&quot;Original Declaration MultiSection&quot;,
+						&quot;Surplus Lines Broker Account&quot;,
+						&quot;Surplus Lines Broker License&quot;,
+						&quot;Third Party Account&quot;,
+						&quot;Policy Header&quot;
+					],
+					&quot;categoryExternalIds&quot;: [
+						&quot;Bdx_CommonOnsetValidations&quot;,
+						&quot;Bdx_CommonMatch&quot;,
+						&quot;BdxEndMatch&quot;,
+						&quot;Bdx_EndPremValidations&quot;
+					]
+				}
+			]
+		}
+	],
+	&quot;validators&quot;: [
+		{
+			&quot;type&quot;: &quot;RulesEngine&quot;,
+			&quot;instances&quot;: [
+				{
+					&quot;categoryExternalIds&quot;: [
+						&quot;BdxNewPremValidSignDown&quot;
+					]
+				}
+			]
+		}
+	],
+	&quot;mappers&quot;: [
+		{
+			&quot;name&quot;: &quot;Create Renewal&quot;,
+			&quot;type&quot;: &quot;RulesEngine&quot;,
+			&quot;configuration&quot;: {
+				&quot;addToCache&quot;: true,
+				&quot;categoryExternalIds&quot;: [
+					&quot;BdxRenewal_Policy&quot;
+				],
+				&quot;output&quot;: [
+				]
+			}
+		},
+		{
+			&quot;name&quot;: &quot;Find Renewal&quot;,
+			&quot;type&quot;: &quot;RulesEngine&quot;,
+			&quot;configuration&quot;: {
+				&quot;addToCache&quot;: true,
+				&quot;categoryExternalIds&quot;: [
+					&quot;BdxRenewal_Find&quot;
+				],
+				&quot;output&quot;: [
+				]
+			}
+		},
+		{
+			&quot;name&quot;: &quot;Update Endorsement Policy Product&quot;,
+			&quot;type&quot;: &quot;RulesEngine&quot;,
+			&quot;configuration&quot;: {
+				&quot;addToCache&quot;: true,
+				&quot;categoryExternalIds&quot;: [
+					&quot;BdxEnd_SetPolicy_Product&quot;
+				]
+			}
+		},
+		{
+			&quot;name&quot;: &quot;Create Insured Account&quot;,
+			&quot;type&quot;: &quot;RulesEngine&quot;,
+			&quot;configuration&quot;: {
+				&quot;addToCache&quot;: true,
+				&quot;categoryExternalIds&quot;: [
+					&quot;BdxNewPremInsured&quot;
+				],
+				&quot;output&quot;: [
+					{
+						&quot;match&quot;: [
+							{
+								&quot;objectType&quot;: &quot;Account&quot;
+							}
+						],
+						&quot;valueName&quot;: &quot;New Insured Account&quot;
+					}
+				]
+			}
+		},
+		{
+			&quot;name&quot;: &quot;Match Account Risk&quot;,
+			&quot;type&quot;: &quot;RulesEngine&quot;,
+			&quot;configuration&quot;: {
+				&quot;addToCache&quot;: true,
+				&quot;categoryExternalIds&quot;: [
+					&quot;BdxEnd_FindAccountRisk&quot;
+				]
+			}
+		},
+		{
+			&quot;name&quot;: &quot;Delete Account Risk&quot;,
+			&quot;type&quot;: &quot;RulesEngine&quot;,
+			&quot;configuration&quot;: {
+				&quot;addToCache&quot;: true,
+				&quot;categoryExternalIds&quot;: [
+					&quot;BdxEnd_DeleteAccountRisk&quot;
+				]
+			}
+		},
+		{
+			&quot;name&quot;: &quot;Create Account Risk&quot;,
+			&quot;type&quot;: &quot;RulesEngine&quot;,
+			&quot;configuration&quot;: {
+				&quot;addToCache&quot;: true,
+				&quot;categoryExternalIds&quot;: [
+					&quot;Bdx_New_Prem_Acc_Risk_Mapping&quot;
+				]
+			}
+		},
+		{
+			&quot;name&quot;: &quot;Update Main Policy&quot;,
+			&quot;type&quot;: &quot;RulesEngine&quot;,
+			&quot;configuration&quot;: {
+				&quot;addToCache&quot;: true,
+				&quot;categoryExternalIds&quot;: [
+					&quot;BdxEnd_UpdateMainPolicy&quot;
+				],
+				&quot;output&quot;: [
+				]
+			}
+		},
+		{
+			&quot;name&quot;: &quot;Update Risk Premium&quot;,
+			&quot;type&quot;: &quot;RulesEngine&quot;,
+			&quot;configuration&quot;: {
+				&quot;addToCache&quot;: true,
+				&quot;categoryExternalIds&quot;: [
+					&quot;BdxEnd_UpdateRiskPremium&quot;
+				],
+				&quot;output&quot;: [
+					{
+						&quot;match&quot;: [
+							{
+								&quot;objectType&quot;: &quot;Novidea_HPC__Risk_Premium__c&quot;
+							}
+						],
+						&quot;valueName&quot;: &quot;Found Risk Premium&quot;
+					}
+				]
+			}
+		},
+		{
+			&quot;name&quot;: &quot;New Risk Premium&quot;,
+			&quot;type&quot;: &quot;RulesEngine&quot;,
+			&quot;configuration&quot;: {
+				&quot;addToCache&quot;: true,
+				&quot;categoryExternalIds&quot;: [
+					&quot;BDX_New_Premium_RiskPremium&quot;
+				]
+			}
+		},
+		{
+			&quot;name&quot;: &quot;Update Risk Limit&quot;,
+			&quot;type&quot;: &quot;RulesEngine&quot;,
+			&quot;configuration&quot;: {
+				&quot;addToCache&quot;: true,
+				&quot;categoryExternalIds&quot;: [
+					&quot;BdxEnd_UpdateRiskLimit&quot;
+				]
+			}
+		},
+		{
+			&quot;name&quot;: &quot;Create Risk Limit&quot;,
+			&quot;type&quot;: &quot;RulesEngine&quot;,
+			&quot;configuration&quot;: {
+				&quot;addToCache&quot;: true,
+				&quot;categoryExternalIds&quot;: [
+					&quot;BDX_New_Premium_Risk_Limit&quot;
+				]
+			}
+		},
+		{
+			&quot;type&quot;: &quot;RulesEngine&quot;,
+			&quot;name&quot;: &quot;Sign-down policy&quot;,
+			&quot;configuration&quot;: {
+				&quot;addToCache&quot;: true,
+				&quot;categoryExternalIds&quot;: [
+					&quot;Bdx_NewPrem_SignDown_Policy&quot;
+				]
+			}
+		},
+		{
+			&quot;type&quot;: &quot;RulesEngine&quot;,
+			&quot;name&quot;: &quot;Create Transaction Group&quot;,
+			&quot;configuration&quot;: {
+				&quot;addToCache&quot;: true,
+				&quot;categoryExternalIds&quot;: [
+					&quot;BDX_New_Premium_TrxGroup&quot;
+				],
+				&quot;output&quot;: [
+					{
+						&quot;match&quot;: [
+							{
+								&quot;objectType&quot;: &quot;Novidea_HPC__Transaction_Group__c&quot;
+							}
+						],
+						&quot;valueName&quot;: &quot;Transaction Group&quot;
+					}
+				]
+			}
+		},
+		{
+			&quot;type&quot;: &quot;RulesEngine&quot;,
+			&quot;name&quot;: &quot;Client Transaction creation&quot;,
+			&quot;configuration&quot;: {
+				&quot;addToCache&quot;: true,
+				&quot;categoryExternalIds&quot;: [
+					&quot;BdxNewPrem_Client_Tx&quot;
+				],
+				&quot;output&quot;: [
+					{
+						&quot;match&quot;: [
+							{
+								&quot;objectType&quot;: &quot;Novidea_HPC__Income__c&quot;
+							}
+						],
+						&quot;valueName&quot;: &quot;Client Transaction&quot;
+					}
+				]
+			}
+		},
+		{
+			&quot;type&quot;: &quot;RulesEngine&quot;,
+			&quot;name&quot;: &quot;Transaction Sections creation&quot;,
+			&quot;configuration&quot;: {
+				&quot;addToCache&quot;: true,
+				&quot;categoryExternalIds&quot;: [
+					&quot;Bdx_New_Premium_Tx_Section&quot;
+				]
+			}
+		},
+		{
+			&quot;type&quot;: &quot;RulesEngine&quot;,
+			&quot;name&quot;: &quot;Carrier Transaction creation&quot;,
+			&quot;configuration&quot;: {
+				&quot;addToCache&quot;: true,
+				&quot;categoryExternalIds&quot;: [
+					&quot;Bdx_NewPrem_Carrier_Transaction&quot;
+				]
+			}
+		},
+		{
+			&quot;type&quot;: &quot;RulesEngine&quot;,
+			&quot;name&quot;: &quot;Approve Transactions&quot;,
+			&quot;configuration&quot;: {
+				&quot;addToCache&quot;: true,
+				&quot;categoryExternalIds&quot;: [
+					&quot;Bdx_NewPrem_ApproveTransactions&quot;
+				]
+			}
+
+		},
+		{
+			&quot;type&quot;: &quot;RulesEngine&quot;,
+			&quot;name&quot;: &quot;Update Staging Chunk&quot;,
+			&quot;configuration&quot;: {
+				&quot;addToCache&quot;: true,
+				&quot;categoryExternalIds&quot;: [
+					&quot;BdxNewPremChunkUpdate&quot;
+				]
+			}
+		}
+	]
+}</value>
+    </values>
+    <values>
+        <field>NOVU__General__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>NOVU__Is_Active__c</field>
+        <value xsi:type="xsd:boolean">false</value>
+    </values>
+    <values>
+        <field>NOVU__Namespace__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>NOVU__New_Is_Active__c</field>
+        <value xsi:type="xsd:boolean">true</value>
+    </values>
+    <values>
+        <field>NOVU__New_Namespace__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>NOVU__New_SObject__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>NOVU__SObject__c</field>
+        <value xsi:nil="true"/>
+    </values>
+</CustomMetadata>

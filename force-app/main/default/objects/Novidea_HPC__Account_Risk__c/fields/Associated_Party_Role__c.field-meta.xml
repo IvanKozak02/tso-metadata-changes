@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Associated_Party_Role__c</fullName>
+    <description>f-PBI78741-HIBLADO-753-HIBL-1851-Validation_on_3rd_Party_account_roles_for_account_risk</description>
+    <label>Associated Party Role</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Insured</fullName>
+                <default>false</default>
+                <label>Insured</label>
+            </value>
+            <value>
+                <fullName>Reinsured</fullName>
+                <default>false</default>
+                <label>Reinsured</label>
+            </value>
+            <value>
+                <fullName>Original Insured</fullName>
+                <default>false</default>
+                <label>Original Insured</label>
+            </value>
+            <value>
+                <fullName>Introducer</fullName>
+                <default>false</default>
+                <label>Introducer</label>
+            </value>
+            <value>
+                <fullName>Third Party</fullName>
+                <default>false</default>
+                <label>Third Party</label>
+            </value>
+            <value>
+                <fullName>Coverholder</fullName>
+                <default>false</default>
+                <label>Coverholder</label>
+            </value>
+            <value>
+                <fullName>Surplus Lines Broker</fullName>
+                <default>false</default>
+                <label>Surplus Lines Broker</label>
+            </value>
+            <value>
+                <fullName>Cedant</fullName>
+                <default>false</default>
+                <label>Cedant</label>
+            </value>
+            <value>
+                <fullName>Primary Contact Party</fullName>
+                <default>false</default>
+                <label>Primary Contact Party</label>
+            </value>
+            <value>
+                <fullName>Producing Intermediary</fullName>
+                <default>false</default>
+                <label>Producing Intermediary</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

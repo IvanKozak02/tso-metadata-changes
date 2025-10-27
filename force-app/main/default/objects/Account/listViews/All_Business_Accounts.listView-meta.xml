@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All_Business_Accounts</fullName>
+    <columns>ACCOUNT.RECORDTYPE</columns>
+    <columns>ACCOUNT.NAME</columns>
+    <columns>NIBA__Account_Type__c</columns>
+    <columns>Client_Type__c</columns>
+    <columns>Novidea_HPC__Account_Sub_Type__c</columns>
+    <columns>Third_Party_Type__c</columns>
+    <columns>Introducer_Type__c</columns>
+    <columns>Service_Provider_Type__c</columns>
+    <columns>Novidea_HPC__Re_Insurer_Type__c</columns>
+    <columns>Novidea_HPC__Country_of_Registration__c</columns>
+    <columns>ACCOUNT.INDUSTRY</columns>
+    <columns>Novidea_HPC__Status__c</columns>
+    <columns>Legal_Entity_Association__c</columns>
+    <columns>ACCOUNT.CREATED_DATE</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>ACCOUNT.RECORDTYPE</field>
+        <operation>equals</operation>
+        <value>Account.Novidea_HPC__Business,Account.Novidea_HPC__Carrier,Account.Novidea_HPC__Broker,Account.Novidea_HPC__Service_Company</value>
+    </filters>
+    <label>All Business Accounts</label>
+</ListView>

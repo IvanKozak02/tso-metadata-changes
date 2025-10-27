@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FlexiPage xmlns="http://soap.sforce.com/2006/04/metadata">
+    <flexiPageRegions>
+        <itemInstances>
+            <componentInstance>
+                <componentInstanceProperties>
+                    <name>additionalRetrivalParametersFormTemplateExternalId</name>
+                    <value>dynamic-allocation-additional-parameters-with-include-related-postings</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>layoutStyle</name>
+                    <value>column</value>
+                </componentInstanceProperties>
+                <componentName>NIBA:dynamicAllocationMain</componentName>
+                <identifier>NIBA_dynamicAllocationMain1</identifier>
+            </componentInstance>
+        </itemInstances>
+        <name>main</name>
+        <type>Region</type>
+    </flexiPageRegions>
+    <masterLabel>Dynamic Allocation</masterLabel>
+    <template>
+        <name>flexipage:defaultAppHomeTemplate</name>
+    </template>
+    <type>AppPage</type>
+</FlexiPage>

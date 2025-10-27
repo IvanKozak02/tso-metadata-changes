@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Subsidence Form --></label>
+    <name>Subsidence_Form__c</name>
+    <picklistValues>
+        <masterLabel>Needed</masterLabel>
+        <translation><!-- Needed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Received</masterLabel>
+        <translation><!-- Received --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Remind me</masterLabel>
+        <translation><!-- Remind me --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

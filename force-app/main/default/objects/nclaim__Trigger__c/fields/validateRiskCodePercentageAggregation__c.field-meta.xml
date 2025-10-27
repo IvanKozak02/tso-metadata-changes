@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>validateRiskCodePercentageAggregation__c</fullName>
+    <defaultValue>true</defaultValue>
+    <description>CS-410 - R3 - LPANs creating per Carrier for ILU and LIRMA</description>
+    <inlineHelpText>CS-410 - R3 - LPANs creating per Carrier for ILU and LIRMA</inlineHelpText>
+    <label>validateRiskCodePercentageAggregation</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

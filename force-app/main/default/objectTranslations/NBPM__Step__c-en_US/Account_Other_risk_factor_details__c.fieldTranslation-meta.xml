@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Represents the &apos;Other risk factor details&apos; field on the Account. --></help>
+    <label><!-- Account Other risk factor details --></label>
+    <name>Account_Other_risk_factor_details__c</name>
+</CustomFieldTranslation>

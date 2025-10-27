@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NIBA__Bureau_Type__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Deprecated - Bureau Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Lloyd&apos;s</fullName>
+                <default>false</default>
+                <label>Lloyd’s</label>
+            </value>
+            <value>
+                <fullName>ILU</fullName>
+                <default>false</default>
+                <label>ILU</label>
+            </value>
+            <value>
+                <fullName>LIRMA</fullName>
+                <default>false</default>
+                <label>LIRMA</label>
+            </value>
+            <value>
+                <fullName>Lloyds</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Lloyds</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

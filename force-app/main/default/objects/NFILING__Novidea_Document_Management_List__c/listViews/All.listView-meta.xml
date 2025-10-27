@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All</fullName>
+    <columns>NAME</columns>
+    <columns>NFILING__Account_Field_Api_Name__c</columns>
+    <columns>NFILING__Account_Relation_Api_Name__c</columns>
+    <columns>NFILING__Contact_Field_Api_Name__c</columns>
+    <columns>NFILING__Contact_Relation_Api_Name__c</columns>
+    <columns>NFILING__Value_In_Task_Connect_To_DD__c</columns>
+    <columns>NFILING__Active__c</columns>
+    <columns>NFILING__Additional_Identifying_Fields_Api_Csv__c</columns>
+    <columns>NFILING__Custom__c</columns>
+    <columns>NFILING__Json_Base_Field_Name__c</columns>
+    <columns>NFILING__This_Relation_To_Account_Api_Name__c</columns>
+    <columns>NFILING__Relation_To_Account_Implementation_Class__c</columns>
+    <columns>NFILING__Relation_To_Contact_Implementation_Class__c</columns>
+    <columns>NFILING__This_Relation_To_Contact_Api_Name__c</columns>
+    <columns>NFILING__Query_Fields_Display_Mark_Obj_Csv__c</columns>
+    <filterScope>Everything</filterScope>
+    <label>All</label>
+    <language>en_US</language>
+</ListView>

@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Siniestro</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Siniestros</value>
+    </caseValues>
+    <gender>Masculine</gender>
+    <layouts>
+        <layout>Car_Non_Package</layout>
+        <sections>
+            <label><!-- (DEPRECATED) Accounting --></label>
+            <section>(DEPRECATED) Accounting</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) Claim --></label>
+            <section>(DEPRECATED) Claim</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) Custom Links --></label>
+            <section>(DEPRECATED) Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) Event Description --></label>
+            <section>(DEPRECATED) Event Description</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) Information --></label>
+            <section>(DEPRECATED) Information</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) New Section --></label>
+            <section>(DEPRECATED) New Section</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) System Information --></label>
+            <section>(DEPRECATED) System Information</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) מסמכים --></label>
+            <section>(DEPRECATED) מסמכים</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) פרטי הנהג --></label>
+            <section>(DEPRECATED) פרטי הנהג</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Claim Layout _Non_Package</layout>
+        <sections>
+            <label><!-- (DEPRECATED) Custom Links --></label>
+            <section>(DEPRECATED) Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) Information --></label>
+            <section>(DEPRECATED) Information</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) System Information --></label>
+            <section>(DEPRECATED) System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Claim Page Layout</layout>
+        <sections>
+            <label><!-- (DEPRECATED) Accounting --></label>
+            <section>(DEPRECATED) Accounting</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) Claim --></label>
+            <section>(DEPRECATED) Claim</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) Claim Details --></label>
+            <section>(DEPRECATED) Claim Details</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) Claim Summary --></label>
+            <section>(DEPRECATED) Claim Summary</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) Custom Links --></label>
+            <section>(DEPRECATED) Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) Event Details --></label>
+            <section>(DEPRECATED) Event Details</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) Policy Details --></label>
+            <section>(DEPRECATED) Policy Details</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) System Information --></label>
+            <section>(DEPRECATED) System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Copy of Claim Layout Clone</layout>
+        <sections>
+            <label><!-- (DEPRECATED) Custom Links --></label>
+            <section>(DEPRECATED) Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) Information --></label>
+            <section>(DEPRECATED) Information</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) System Information --></label>
+            <section>(DEPRECATED) System Information</section>
+        </sections>
+    </layouts>
+    <nameFieldLabel>Siniestro Nombre</nameFieldLabel>
+    <quickActions>
+        <label><!-- (DEPRECATED) --></label>
+        <name>New_User_Entity_Association</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- (DEPRECATED) test --></label>
+        <name>test</name>
+    </quickActions>
+    <recordTypes>
+        <label><!-- Buillding --></label>
+        <name>Buillding</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Content --></label>
+        <name>Content</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Employers laibility --></label>
+        <name>Employers_laibility</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Loss of rent --></label>
+        <name>Loss_of_rent</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Property owner --></label>
+        <name>Property_owner</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Public laibility --></label>
+        <name>Public_laibility</name>
+    </recordTypes>
+    <validationRules>
+        <errorMessage><!-- (DEPRECATED) As SCAP is applicable, the Loss name should not be left blank --></errorMessage>
+        <name>CheckLossNameForIsSCAP</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- (DEPRECATED) This action cannot be performed. Check the related Account’s Status. --></errorMessage>
+        <name>CreationBasedOnRelatedAccounts</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- (DEPRECATED) Please update Contentious/Sensitive reason --></errorMessage>
+        <name>Empty_Contentious_Sensitive_Reason</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- (DEPRECATED) Please update Contentious or Sensitive --></errorMessage>
+        <name>Empty_Is_claim_contentious_or_sensitive</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- (DEPRECATED) Once set, the Legal Entity cannot be updated. --></errorMessage>
+        <name>PreventLegalEntityUpdate</name>
+    </validationRules>
+    <webLinks>
+        <label><!-- Claim_Edit --></label>
+        <name>Claim_Edit</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- File_a_Document --></label>
+        <name>File_a_Document</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Generate_with_Perform --></label>
+        <name>Generate_with_Perform</name>
+    </webLinks>
+</CustomObjectTranslation>

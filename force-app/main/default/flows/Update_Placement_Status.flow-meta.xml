@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>65.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <decisions>
+        <name>Check_Placement_Status</name>
+        <label>Check Placement Status</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Quote_Options_Received</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>recordId.NPlacement__Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Quote Options Received</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_Placement_Status_To_Quote_Sent_to_Client</targetReference>
+            </connector>
+            <label>Quote Options Received</label>
+        </rules>
+        <rules>
+            <name>Quote_Sent_to_Client</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>recordId.NPlacement__Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Quote Sent to Client</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_Placement_Status_To_Client_Requested_New_Quote</targetReference>
+            </connector>
+            <label>Quote Sent to Client</label>
+        </rules>
+    </decisions>
+    <environments>Default</environments>
+    <interviewLabel>Update Placement Status {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Update Placement Status</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>Update_Placement_Status_To_Client_Requested_New_Quote</name>
+        <label>Update Placement Status To Client Requested New Quote</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>recordId.Id</elementReference>
+            </value>
+        </filters>
+        <inputAssignments>
+            <field>NPlacement__Status__c</field>
+            <value>
+                <stringValue>Client Requested New Quote</stringValue>
+            </value>
+        </inputAssignments>
+        <object>NPlacement__Placement__c</object>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_Placement_Status_To_Quote_Sent_to_Client</name>
+        <label>Update Placement Status To Quote Sent to Client</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>recordId.Id</elementReference>
+            </value>
+        </filters>
+        <inputAssignments>
+            <field>NPlacement__Status__c</field>
+            <value>
+                <stringValue>Quote Sent to Client</stringValue>
+            </value>
+        </inputAssignments>
+        <object>NPlacement__Placement__c</object>
+    </recordUpdates>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Check_Placement_Status</targetReference>
+        </connector>
+    </start>
+    <status>Obsolete</status>
+    <variables>
+        <name>recordId</name>
+        <dataType>SObject</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <objectType>NPlacement__Placement__c</objectType>
+    </variables>
+</Flow>

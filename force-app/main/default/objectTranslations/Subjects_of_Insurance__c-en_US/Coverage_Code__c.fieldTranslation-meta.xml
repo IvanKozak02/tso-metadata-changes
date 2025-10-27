@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Coverage Code --></label>
+    <name>Coverage_Code__c</name>
+    <picklistValues>
+        <masterLabel>Building</masterLabel>
+        <translation><!-- Building --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Business Income</masterLabel>
+        <translation><!-- Business Income --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Business Income 12 Mos ALS</masterLabel>
+        <translation><!-- Business Income 12 Mos ALS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Business Income w/ EE 12 Mos ALS</masterLabel>
+        <translation><!-- Business Income w/ EE 12 Mos ALS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Business Income w/ Extra Expense</masterLabel>
+        <translation><!-- Business Income w/ Extra Expense --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Business Income w/ Extra Expense ALS</masterLabel>
+        <translation><!-- Business Income w/ Extra Expense ALS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Business Personal Property</masterLabel>
+        <translation><!-- Business Personal Property --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Earthquake</masterLabel>
+        <translation><!-- Earthquake --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Electronic Data Processing</masterLabel>
+        <translation><!-- Electronic Data Processing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Extra Expense</masterLabel>
+        <translation><!-- Extra Expense --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fence</masterLabel>
+        <translation><!-- Fence --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Flood</masterLabel>
+        <translation><!-- Flood --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lights</masterLabel>
+        <translation><!-- Lights --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Outdoor Property</masterLabel>
+        <translation><!-- Outdoor Property --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Swimming Pool</masterLabel>
+        <translation><!-- Swimming Pool --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

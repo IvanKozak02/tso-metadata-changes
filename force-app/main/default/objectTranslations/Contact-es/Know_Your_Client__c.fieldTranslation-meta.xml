@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Know Your Client --></label>
+    <name>Know_Your_Client__c</name>
+    <picklistValues>
+        <masterLabel>Payment Verificat</masterLabel>
+        <translation><!-- Payment Verificat --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Verified ID &amp; Proof of addression</masterLabel>
+        <translation><!-- Verified ID &amp; Proof of addression --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

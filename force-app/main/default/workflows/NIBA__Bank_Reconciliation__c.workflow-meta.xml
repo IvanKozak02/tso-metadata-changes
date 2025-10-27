@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fieldUpdates>
+        <fullName>Change_Status_To_Pending</fullName>
+        <field>NIBA__Status__c</field>
+        <literalValue>Pending Approval</literalValue>
+        <name>Change Status To Pending</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Set_Status_as_Approved</fullName>
+        <field>NIBA__Status__c</field>
+        <literalValue>Approved</literalValue>
+        <name>Set Status as Approved</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Set_Status_as_Reopen</fullName>
+        <field>NIBA__Status__c</field>
+        <literalValue>ReOpen</literalValue>
+        <name>Set Status as Reopen</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Status_Update_to_Approved</fullName>
+        <field>NIBA__Status__c</field>
+        <literalValue>Approved</literalValue>
+        <name>Status Update to Approved</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Status_Update_to_Approved_ABRAP</fullName>
+        <field>NIBA__Status__c</field>
+        <literalValue>Approved</literalValue>
+        <name>Status Update to Approved</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Status_Update_to_Pending_Approval</fullName>
+        <field>NIBA__Status__c</field>
+        <literalValue>Pending Approval</literalValue>
+        <name>Status Update to Pending Approval</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Status_Update_to_Pending_Approval_ABRAP</fullName>
+        <field>NIBA__Status__c</field>
+        <literalValue>Pending Approval</literalValue>
+        <name>Status Update to Pending Approval</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Status_Update_to_ReOpen</fullName>
+        <field>NIBA__Status__c</field>
+        <literalValue>ReOpen</literalValue>
+        <name>Status Update to ReOpen</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Status_Update_to_ReOpen_ABRAP</fullName>
+        <field>NIBA__Status__c</field>
+        <literalValue>ReOpen</literalValue>
+        <name>Status Update to ReOpen</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+</Workflow>

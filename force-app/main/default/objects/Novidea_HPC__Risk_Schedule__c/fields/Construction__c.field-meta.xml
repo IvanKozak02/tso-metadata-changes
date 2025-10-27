@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Construction__c</fullName>
+    <label>Construction</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Frame</fullName>
+                <default>false</default>
+                <label>Frame</label>
+            </value>
+            <value>
+                <fullName>Joisted Masonary</fullName>
+                <default>false</default>
+                <label>Joisted Masonary</label>
+            </value>
+            <value>
+                <fullName>Non-Combustible</fullName>
+                <default>false</default>
+                <label>Non-Combustible</label>
+            </value>
+            <value>
+                <fullName>Masonary</fullName>
+                <default>false</default>
+                <label>Masonary</label>
+            </value>
+            <value>
+                <fullName>Modified</fullName>
+                <default>false</default>
+                <label>Modified</label>
+            </value>
+            <value>
+                <fullName>Fire Resistive</fullName>
+                <default>false</default>
+                <label>Fire Resistive</label>
+            </value>
+            <value>
+                <fullName>Superiror Construction</fullName>
+                <default>false</default>
+                <label>Superiror Construction</label>
+            </value>
+            <value>
+                <fullName>Steel Frame</fullName>
+                <default>false</default>
+                <label>Steel Frame</label>
+            </value>
+            <value>
+                <fullName>Concrete Block</fullName>
+                <default>false</default>
+                <label>Concrete Block</label>
+            </value>
+            <value>
+                <fullName>Pre-Engineered Metal</fullName>
+                <default>false</default>
+                <label>Pre-Engineered Metal</label>
+            </value>
+            <value>
+                <fullName>Wood Frame</fullName>
+                <default>false</default>
+                <label>Wood Frame</label>
+            </value>
+            <value>
+                <fullName>Mixed Construction</fullName>
+                <default>false</default>
+                <label>Mixed Construction</label>
+            </value>
+            <value>
+                <fullName>Unknown</fullName>
+                <default>false</default>
+                <label>Unknown</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

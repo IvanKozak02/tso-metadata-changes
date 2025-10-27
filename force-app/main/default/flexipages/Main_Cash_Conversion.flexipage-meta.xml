@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FlexiPage xmlns="http://soap.sforce.com/2006/04/metadata">
+    <flexiPageRegions>
+        <itemInstances>
+            <componentInstance>
+                <componentInstanceProperties>
+                    <name>postingIds</name>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>showCashConversionAccount</name>
+                    <value>false</value>
+                </componentInstanceProperties>
+                <componentName>NIBA:cashConversion</componentName>
+                <identifier>NIBA_cashConversion</identifier>
+            </componentInstance>
+        </itemInstances>
+        <name>main</name>
+        <type>Region</type>
+    </flexiPageRegions>
+    <masterLabel>Main Cash Conversion</masterLabel>
+    <template>
+        <name>flexipage:defaultAppHomeTemplate</name>
+    </template>
+    <type>AppPage</type>
+</FlexiPage>

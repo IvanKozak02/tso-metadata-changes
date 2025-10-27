@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Business Step</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Business Steps</value>
+    </caseValues>
+    <layouts>
+        <layout>Step Non Package Layout</layout>
+        <sections>
+            <label><!-- קישורים מותאמים אישית --></label>
+            <section>קישורים מותאמים אישית</section>
+        </sections>
+    </layouts>
+    <nameFieldLabel>Business Step Name</nameFieldLabel>
+    <recordTypes>
+        <label><!-- Account S&amp;CP Completion --></label>
+        <name>Account_SCP_Completion</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- HIBL-2345. --></description>
+        <label><!-- Approve Account Update --></label>
+        <name>Approve_Account_Update</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- HIBL-2345. --></description>
+        <label><!-- Cascade Account Details --></label>
+        <name>Cascade_Account_Details</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Due diligence process --></label>
+        <name>Due_diligence_process</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- PD Account - Request permission to use existing account - S1 --></label>
+        <name>PD_Account_Request_permission_to_use_existing_account_S1</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- PD Account Request permission to use existing account - S2 --></label>
+        <name>PD_Account_Request_permission_to_use_existing_account_S2</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- HIBL-2919. Used to customize layout for step. --></description>
+        <label><!-- Post or Reject Transaction --></label>
+        <name>Post_or_Reject_Transaction</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Resubmit Request --></label>
+        <name>Resubmit_Request</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- HIBL-2345. --></description>
+        <label><!-- Submit Account for Update --></label>
+        <name>Submit_Account_for_Update</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Submit LE for approval --></label>
+        <name>Submit_LE_for_approval</name>
+    </recordTypes>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- Please assign this step to a user before updating it&apos;s status. --></errorMessage>
+        <name>CannotUpdateStatusWhenOwnerIsQueue</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- You must select a Legal Entity on the Process. --></errorMessage>
+        <name>CannotUpdateStatusWithoutLegalEntity</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Please update at least one field before submitting for approval. --></errorMessage>
+        <name>CantSubmitWithoutUpdatingFields</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Only a SCP Approver user can update the Status of ‘Prohibited’, ‘Archived’ or ‘Closed’ --></errorMessage>
+        <name>LimitStatusUpdateToScpApprover</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Only Approver can update the Step to this Status --></errorMessage>
+        <name>StatusNotApproved</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- You can&apos;t update a closed Step. --></errorMessage>
+        <name>UpdatingClosedStep</name>
+    </validationRules>
+</CustomObjectTranslation>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AccountMustBeLegalEntity</fullName>
+    <active>true</active>
+    <description>HIBL-3702.</description>
+    <errorConditionFormula>AND (
+    $Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+    NBU__Active__c = true,
+    NOT (
+        NBU__Account__r.HPC_Collection__Record_Type_Developer_Name__c = &apos;Legal_Entity&apos;
+    )
+)</errorConditionFormula>
+    <errorDisplayField>NBU__Account__c</errorDisplayField>
+    <errorMessage>Only Legal entity Accounts can be associated to a User.</errorMessage>
+</ValidationRule>

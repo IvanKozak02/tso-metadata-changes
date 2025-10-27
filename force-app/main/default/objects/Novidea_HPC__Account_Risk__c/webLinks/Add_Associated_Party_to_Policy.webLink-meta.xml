@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Add_Associated_Party_to_Policy</fullName>
+    <availability>online</availability>
+    <description>TSO-1669. Uses the hidden action on the Policy.</description>
+    <displayType>massActionButton</displayType>
+    <encodingKey>UTF-8</encodingKey>
+    <height>600</height>
+    <linkType>url</linkType>
+    <masterLabel>Add Associated Party to Policy</masterLabel>
+    <openType>sidebar</openType>
+    <protected>false</protected>
+    <requireRowSelection>false</requireRowSelection>
+    <url>/lightning/action/quick/Novidea_HPC__Policy__c.Add_Associated_Party_to_Policy?objectApiName&amp;context=RECORD_DETAIL&amp;recordId={!CASESAFEID( Novidea_HPC__Policy__c.Id)}&amp;backgroundContext=%2Flightning%2Fr%2FNovidea_HPC__Policy__c%2F{!CASESAFEID( Novidea_HPC__Policy__c.Id)}%2Fview</url>
+</WebLink>

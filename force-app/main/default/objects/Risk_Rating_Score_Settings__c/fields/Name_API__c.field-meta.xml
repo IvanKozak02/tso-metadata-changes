@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Name_API__c</fullName>
+    <description>HIBL-2586. This field contains the DeveloperName of the relevant Account Risk Rating Score field.</description>
+    <label>Name (API)</label>
+    <required>true</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>CPI__c</fullName>
+                <default>false</default>
+                <label>CPI__c</label>
+            </value>
+            <value>
+                <fullName>Approval_related_class__c</fullName>
+                <default>false</default>
+                <label>Approval_related_class__c</label>
+            </value>
+            <value>
+                <fullName>Screening_Matches__c</fullName>
+                <default>false</default>
+                <label>Screening_Matches__c</label>
+            </value>
+            <value>
+                <fullName>Industry</fullName>
+                <default>false</default>
+                <label>Industry</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

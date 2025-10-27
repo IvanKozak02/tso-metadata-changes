@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LegalEntityLevelNotAllowed</fullName>
+    <active>false</active>
+    <errorConditionFormula>AND (
+    $Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+    NBU__Is_Active__c = true,
+    NOT (
+        OR (
+            CONTAINS(Legal_Entity_Type__c, &apos;Level 1&apos;),
+            CONTAINS(Legal_Entity_Type__c, &apos;Level 4&apos;),
+            CONTAINS(Legal_Entity_Type__c, &apos;Level 8&apos;)
+        )
+    )
+)</errorConditionFormula>
+    <errorDisplayField>NBU__Legal_Entity__c</errorDisplayField>
+    <errorMessage>Please associate the Account with Legal Entity on level 1 (Legal Entity), 4 (Division) or 8 (Branch).</errorMessage>
+</ValidationRule>

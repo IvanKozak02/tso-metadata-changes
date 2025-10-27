@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Main_Policy_18_digits__c</fullName>
+    <description>Main Policy ID 18 digits</description>
+    <externalId>false</externalId>
+    <formula>CASESAFEID(IF(NOT(ISBLANK(Novidea_HPC__Policy__c)), Novidea_HPC__Policy__r.Novidea_HPC__Main_Policy__c, null))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Main Policy 18 digits</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

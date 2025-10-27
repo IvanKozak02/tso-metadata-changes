@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Direct Insured means that the Insured is also the Client of the policy. --></help>
+    <label><!-- Direct Insured --></label>
+    <name>Direct_Insured__c</name>
+</CustomFieldTranslation>

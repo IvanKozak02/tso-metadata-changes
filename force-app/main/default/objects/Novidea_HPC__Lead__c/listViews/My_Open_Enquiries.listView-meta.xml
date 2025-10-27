@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>My_Open_Enquiries</fullName>
+    <columns>NAME</columns>
+    <columns>Novidea_HPC__Legal_Entity__c</columns>
+    <columns>Novidea_HPC__Client__c</columns>
+    <columns>Novidea_HPC__Business_Contact__c</columns>
+    <columns>Class_of_Business__c</columns>
+    <columns>Novidea_HPC__Effective_Date__c</columns>
+    <columns>Expected_premium__c</columns>
+    <columns>Expected_comission__c</columns>
+    <columns>Novidea_HPC__Status__c</columns>
+    <columns>CREATED_DATE</columns>
+    <columns>OWNER.ALIAS</columns>
+    <filterScope>Mine</filterScope>
+    <filters>
+        <field>Novidea_HPC__Status__c</field>
+        <operation>equals</operation>
+        <value>New,Open,In process,Appointment Set</value>
+    </filters>
+    <label>My Open Enquiries</label>
+</ListView>

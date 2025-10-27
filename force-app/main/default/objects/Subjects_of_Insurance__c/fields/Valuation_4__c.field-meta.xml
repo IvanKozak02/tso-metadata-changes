@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Valuation_4__c</fullName>
+    <label>Valuation 4</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Replacement Cost</fullName>
+                <default>false</default>
+                <label>Replacement Cost</label>
+            </value>
+            <value>
+                <fullName>Actual Cash Value</fullName>
+                <default>false</default>
+                <label>Actual Cash Value</label>
+            </value>
+            <value>
+                <fullName>Guaranteed Replacement Cost</fullName>
+                <default>false</default>
+                <label>Guaranteed Replacement Cost</label>
+            </value>
+            <value>
+                <fullName>Functional Replacement Cost</fullName>
+                <default>false</default>
+                <label>Functional Replacement Cost</label>
+            </value>
+            <value>
+                <fullName>Agreed Amount</fullName>
+                <default>false</default>
+                <label>Agreed Amount</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

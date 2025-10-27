@@ -1,0 +1,1646 @@
+<template>
+    <!-- Use the generic ACORD manager directly without slots -->
+    <div class="slds-card">
+        <div class="slds-card__header slds-grid">
+            <header class="slds-media slds-media_center slds-has-flexi-truncate">
+                <div class="slds-media__figure">
+                    <lightning-icon icon-name={componentIcon} alternative-text={componentTitle} title={componentTitle}></lightning-icon>
+                </div>
+                <div class="slds-media__body">
+                    <h2 class="slds-card__header-title">
+                        <span>{componentTitle}</span>
+                    </h2>
+                </div>
+            </header>
+        </div>
+
+        <div class="slds-card__body slds-card__body_inner">
+            <template if:true={isLoading}>
+                <lightning-spinner alternative-text="Loading" size="medium"></lightning-spinner>
+                        </template>
+
+            <template if:true={error}>
+                <div class="slds-notify slds-notify_toast slds-theme_error" role="alert">
+                    <span class="slds-assistive-text">Error</span>
+                    <div class="slds-notify__content">
+                        <h2 class="slds-text-heading_small">Error loading data: {error.body.message}</h2>
+                    </div>
+                </div>
+            </template>
+
+            <template if:true={hasValidationErrors}>
+                <div class="slds-notify slds-notify_alert slds-theme_warning" role="alert">
+                    <span class="slds-assistive-text">Warning</span>
+                    <div class="slds-notify__content">
+                        <h2 class="slds-text-heading_small">Please complete all required fields before saving.</h2>
+                    </div>
+                </div>
+            </template>
+
+            <!-- Watercraft Fields Section -->
+            <lightning-accordion allow-multiple-sections-open>
+                <template for:each={sectionsWithCounts} for:item="section">
+                    <lightning-accordion-section 
+                        key={section.name}
+                        name={section.name} 
+                        label={section.label}
+                        class="custom-accordion-section">
+                        
+                        <template if:true={section.items}>
+                            <!-- Add Button -->
+                            <template if:true={section.allowAdd}>
+                                <div class="slds-m-bottom_small add-button-container">
+                                    <lightning-button 
+                                        variant="neutral" 
+                                        label={section.addLabel}
+                                        icon-name="utility:add"
+                                        onclick={handleAddItem}
+                                        data-section={section.name}
+                                        class="slds-m-bottom_small">
+                                    </lightning-button>
+                                </div>
+                            </template>
+
+                            <!-- Items List -->
+                            <template for:each={section.items} for:item="item" for:index="itemIndex">
+                                <div key={item.recordIdForValidation} class="slds-box slds-m-bottom_medium">
+                                    
+                                    <!-- Item Header (Not for Additional Interests - they have their own record header) -->
+                                    <template if:false={section.isAdditionalInterests}>
+                                        <div class="record-header">
+                                            <span>{item.displayName}</span>
+                                            <template if:true={section.allowDelete}>
+                                                <lightning-button-icon 
+                                                    icon-name="utility:delete" 
+                                                    variant="destructive" 
+                                                    alternative-text="Delete"
+                                                    title="Delete"
+                                                    onclick={handleDeleteItem}
+                                                    data-section={section.name}
+                                                    data-item-id={item.recordIdForValidation}
+                                                    class="delete-icon">
+                                                </lightning-button-icon>
+                                            </template>
+                                        </div>
+                                    </template>
+
+                                    <!-- Dynamic Fields based on section type -->
+        <!-- Watercraft Fields -->
+                                    <template if:true={section.isWatercrafts}>
+                <div class="slds-grid slds-wrap slds-gutters form-row">
+                    <!-- Name Field - AutoNumber (Read-only, displayed in header) -->
+                    
+                    <!-- Year Field -->
+                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                        <lightning-input
+                            label="Year"
+                            value={item.Year__c}
+                            type="number"
+                            min="1900"
+                            max="2025"
+                            data-section="watercrafts"
+                            data-item-id={item.recordIdForValidation}
+                            data-field="Year__c"
+                            onchange={handleItemChange}
+                            required={isWatercraftYearRequired}
+                        ></lightning-input>
+                    </div>
+                    
+                    <!-- Manufacturer Field -->
+                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                        <lightning-input
+                            label="Manufacturer"
+                            value={item.Manufacturer__c}
+                            data-section="watercrafts"
+                            data-item-id={item.recordIdForValidation}
+                            data-field="Manufacturer__c"
+                            onchange={handleItemChange}
+                            required={isWatercraftManufacturerRequired}
+                        ></lightning-input>
+                    </div>
+                    
+                    <!-- Model Field -->
+                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                        <lightning-input
+                            label="Model"
+                            value={item.Model__c}
+                            data-section="watercrafts"
+                            data-item-id={item.recordIdForValidation}
+                            data-field="Model__c"
+                            onchange={handleItemChange}
+                            required={isWatercraftModelRequired}
+                        ></lightning-input>
+                    </div>
+                    
+                    <!-- Type Field -->
+                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                        <lightning-combobox
+                            label="Type"
+                            value={item.Type__c}
+                            options={picklistOptions.typeOptions}
+                            data-section="watercrafts"
+                            data-item-id={item.recordIdForValidation}
+                            data-field="Type__c"
+                            onchange={handleItemChange}
+                            required={isWatercraftTypeRequired}
+                        ></lightning-combobox>
+                    </div>
+                    
+                    <!-- Hull ID Field -->
+                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                        <lightning-input
+                            label="Hull ID #"
+                            value={item.Hull_ID__c}
+                            data-section="watercrafts"
+                            data-item-id={item.recordIdForValidation}
+                            data-field="Hull_ID__c"
+                            onchange={handleItemChange}
+                        ></lightning-input>
+                    </div>
+                    
+                    <!-- Power Field -->
+                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                        <lightning-combobox
+                            label="Power"
+                            value={item.Power__c}
+                            options={picklistOptions.powerOptions}
+                            data-section="watercrafts"
+                            data-item-id={item.recordIdForValidation}
+                            data-field="Power__c"
+                            onchange={handleItemChange}
+                        ></lightning-combobox>
+                    </div>
+                    
+                    <!-- Hull Material Field -->
+                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                        <lightning-combobox
+                            label="Hull Material"
+                            value={item.Hull_Material__c}
+                            options={picklistOptions.hullMaterialOptions}
+                            data-section="watercrafts"
+                            data-item-id={item.recordIdForValidation}
+                            data-field="Hull_Material__c"
+                            onchange={handleItemChange}
+                        ></lightning-combobox>
+                    </div>
+                    
+                    <!-- Length Field -->
+                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                        <lightning-input
+                            label="Length"
+                            value={item.Length__c}
+                            data-section="watercrafts"
+                            data-item-id={item.recordIdForValidation}
+                            data-field="Length__c"
+                            onchange={handleItemChange}
+                        ></lightning-input>
+                    </div>
+                    
+                    <!-- Cost New Field -->
+                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                        <lightning-input
+                            label="Cost New"
+                            value={item.Cost_New__c}
+                            type="number"
+                            formatter="currency"
+                            data-section="watercrafts"
+                            data-item-id={item.recordIdForValidation}
+                            data-field="Cost_New__c"
+                            onchange={handleItemChange}
+                        ></lightning-input>
+                    </div>
+                    
+                    <!-- Present Value Field -->
+                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                        <lightning-input
+                            label="Present Value"
+                            value={item.Present_Value__c}
+                            type="number"
+                            formatter="currency"
+                            data-section="watercrafts"
+                            data-item-id={item.recordIdForValidation}
+                            data-field="Present_Value__c"
+                            onchange={handleItemChange}
+                        ></lightning-input>
+                    </div>
+                    
+                    <!-- Valuation Field -->
+                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                        <lightning-combobox
+                            label="Valuation"
+                            value={item.Valuation__c}
+                            options={picklistOptions.valuationOptions}
+                            data-section="watercrafts"
+                            data-item-id={item.recordIdForValidation}
+                            data-field="Valuation__c"
+                            onchange={handleItemChange}
+                        ></lightning-combobox>
+                    </div>
+
+                    <!-- Hull Design Field -->
+                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                <lightning-combobox
+                            label="Hull Design"
+                            value={item.Hull_Design__c}
+                            options={picklistOptions.hullDesignOptions}
+                            data-section="watercrafts"
+                            data-item-id={item.recordIdForValidation}
+                            data-field="Hull_Design__c"
+                            onchange={handleItemChange}
+                                                ></lightning-combobox>
+                </div>
+
+                    <!-- Max Speed Field -->
+                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                <lightning-input
+                            label="Max Speed"
+                            value={item.Max_Speed__c}
+                            type="number"
+                            min="0"
+                            max="999"
+                            data-section="watercrafts"
+                            data-item-id={item.recordIdForValidation}
+                            data-field="Max_Speed__c"
+                            onchange={handleItemChange}
+                                                ></lightning-input>
+                                            </div>
+
+                    <!-- Date Purchased Field -->
+                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                <lightning-input
+                            label="Date Purchased"
+                            value={item.Date_Purchased__c}
+                            type="date"
+                            data-section="watercrafts"
+                            data-item-id={item.recordIdForValidation}
+                            data-field="Date_Purchased__c"
+                            onchange={handleItemChange}
+                                                ></lightning-input>
+                                            </div>
+
+                    <!-- Primary Berth City Field -->
+                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                <lightning-input
+                            label="Primary Berth City"
+                            value={item.Primary_Berth_City__c}
+                            data-section="watercrafts"
+                            data-item-id={item.recordIdForValidation}
+                            data-field="Primary_Berth_City__c"
+                            onchange={handleItemChange}
+                                                ></lightning-input>
+                                            </div>
+
+                    <!-- Primary Berth State Field -->
+                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                <lightning-input
+                            label="Primary Berth State"
+                            value={item.Primary_Berth_State__c}
+                            data-section="watercrafts"
+                            data-item-id={item.recordIdForValidation}
+                            data-field="Primary_Berth_State__c"
+                            onchange={handleItemChange}
+                                                ></lightning-input>
+                                            </div>
+
+                    <!-- Primary Berth Zip Field -->
+                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                <lightning-input
+                            label="Primary Berth Zip"
+                            value={item.Primary_Berth_Zip__c}
+                            data-section="watercrafts"
+                            data-item-id={item.recordIdForValidation}
+                            data-field="Primary_Berth_Zip__c"
+                            onchange={handleItemChange}
+                                                ></lightning-input>
+                                            </div>
+
+                    <!-- Primary Berth Summer/Winter Field -->
+                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                <lightning-combobox
+                            label="Primary Berth Summer/Winter"
+                            value={item.Primary_Berth_Summer_Winter__c}
+                            options={picklistOptions.primaryBerthSummerWinterOptions}
+                            data-section="watercrafts"
+                            data-item-id={item.recordIdForValidation}
+                            data-field="Primary_Berth_Summer_Winter__c"
+                            onchange={handleItemChange}
+                                                ></lightning-combobox>
+                                            </div>
+
+                    <!-- Secondary Berth City Field -->
+                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                <lightning-input
+                            label="Secondary Berth City"
+                            value={item.Secondary_Berth_City__c}
+                            data-section="watercrafts"
+                            data-item-id={item.recordIdForValidation}
+                            data-field="Secondary_Berth_City__c"
+                            onchange={handleItemChange}
+                                                ></lightning-input>
+                                            </div>
+
+                    <!-- Secondary Berth State Field -->
+                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                <lightning-input
+                            label="Secondary Berth State"
+                            value={item.Secondary_Berth_State__c}
+                            data-section="watercrafts"
+                            data-item-id={item.recordIdForValidation}
+                            data-field="Secondary_Berth_State__c"
+                            onchange={handleItemChange}
+                                                ></lightning-input>
+                                            </div>
+
+                    <!-- Secondary Berth Zip Field -->
+                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                <lightning-input
+                            label="Secondary Berth Zip"
+                            value={item.Secondary_Berth_Zip__c}
+                            data-section="watercrafts"
+                            data-item-id={item.recordIdForValidation}
+                            data-field="Secondary_Berth_Zip__c"
+                            onchange={handleItemChange}
+                                                ></lightning-input>
+                                            </div>
+
+                    <!-- Secondary Berth Summer/Winter Field -->
+                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                <lightning-combobox
+                            label="Secondary Berth Summer/Winter"
+                            value={item.Secondary_Berth_Summer_Winter__c}
+                            options={picklistOptions.secondaryBerthSummerWinterOptions}
+                            data-section="watercrafts"
+                            data-item-id={item.recordIdForValidation}
+                            data-field="Secondary_Berth_Summer_Winter__c"
+                            onchange={handleItemChange}
+                                                ></lightning-combobox>
+                                            </div>
+                                        </div>
+
+                                        <!-- Sub-accordions for Engines and Trailers -->
+                                        <div class="slds-m-top_medium">
+                                            <lightning-accordion allow-multiple-sections-open active-section-name="engines,trailers,watercraftJunctions,additionalInterests">
+                                                
+                                                <!-- Engines Accordion Section -->
+                                                <lightning-accordion-section 
+                                                    name="engines"
+                                                    label={item.enginesLabel}
+                                                    class="custom-accordion-section">
+                                                    
+                                                    <!-- Add Engine Button -->
+                                                    <div class="slds-m-bottom_small add-button-container">
+                                                        <lightning-button 
+                                                            variant="neutral" 
+                                                            label="Add Engine"
+                                                            icon-name="utility:add"
+                                                            onclick={handleAddItem}
+                                                            data-section="engines"
+                                                            data-parent-id={item.recordIdForValidation}
+                                                            class="add-new-button">
+                                                        </lightning-button>
+                                                    </div>
+
+                                                    <!-- Engine Items -->
+                                                    <template if:true={item.engines}>
+                                                        <template for:each={item.engines} for:item="engine">
+                                                            <div key={engine.recordIdForValidation} class="slds-box slds-m-bottom_small">
+                                                                
+                                                                <!-- Engine Header with Delete Button -->
+                                                                <div class="record-header">
+                                                                    <span>{engine.displayName}</span>
+                                                                    <lightning-button-icon 
+                                                                        icon-name="utility:delete"
+                                                                        variant="destructive"
+                                                                        alternative-text="Delete"
+                                                                        title="Delete Engine"
+                                                                        class="delete-icon"
+                                                                        onclick={handleDeleteItem}
+                                                                        data-section="engines"
+                                                                        data-item-id={engine.recordIdForValidation}>
+                                                                    </lightning-button-icon>
+                </div>
+        
+        <!-- Engine Fields -->
+                <div class="slds-grid slds-wrap slds-gutters form-row">
+                                                                    <!-- Engine Year -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <lightning-input
+                                                                            label="Engine Year"
+                                                                            value={engine.Engine_Year__c}
+                                                                            type="number"
+                                                                            min="1900"
+                                                                            max="2025"
+                                                                            data-section="engines"
+                                                                            data-item-id={engine.recordIdForValidation}
+                                                                            data-field="Engine_Year__c"
+                                                                            onchange={handleItemChange}
+                                                                        ></lightning-input>
+                                                                    </div>
+
+                    <!-- Engine Manufacturer -->
+                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                        <lightning-input
+                            label="Engine Manufacturer"
+                            value={engine.Engine_Manufacturer__c}
+                            data-section="engines"
+                            data-item-id={engine.recordIdForValidation}
+                            data-field="Engine_Manufacturer__c"
+                            onchange={handleItemChange}
+                            required={isEngineManufacturerRequired}
+                        ></lightning-input>
+                    </div>
+                    
+                    <!-- Engine Model -->
+                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                        <lightning-input
+                            label="Engine Model"
+                            value={engine.Engine_Model__c}
+                            data-section="engines"
+                            data-item-id={engine.recordIdForValidation}
+                            data-field="Engine_Model__c"
+                            onchange={handleItemChange}
+                            required={isEngineModelRequired}
+                        ></lightning-input>
+                    </div>
+                    
+                    <!-- Engine Horsepower -->
+                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                        <lightning-input
+                            label="Engine Horsepower"
+                                                                            value={engine.Engine_Horsepower__c}
+                            type="number"
+                                                                            min="0"
+                                                                            max="9999"
+                            data-section="engines"
+                                                                            data-item-id={engine.recordIdForValidation}
+                            data-field="Engine_Horsepower__c"
+                            onchange={handleItemChange}
+                        ></lightning-input>
+                    </div>
+
+                                                                    <!-- Engine Serial -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <lightning-input
+                                                                            label="Engine Serial"
+                                                                            value={engine.Engine_Serial__c}
+                                                                            data-section="engines"
+                                                                            data-item-id={engine.recordIdForValidation}
+                                                                            data-field="Engine_Serial__c"
+                            onchange={handleItemChange}
+                        ></lightning-input>
+                    </div>
+                    
+                    <!-- Engine Fuel -->
+                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                        <lightning-combobox
+                            label="Engine Fuel"
+                                                                            value={engine.Engine_Fuel__c}
+                            options={picklistOptions.engineFuelOptions}
+                            data-section="engines"
+                                                                            data-item-id={engine.recordIdForValidation}
+                            data-field="Engine_Fuel__c"
+                            onchange={handleItemChange}
+                        ></lightning-combobox>
+                                                                    </div>
+
+                                                                    <!-- Engine Cost New -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <lightning-input
+                                                                            label="Engine Cost New"
+                                                                            value={engine.Engine_Cost_New__c}
+                                                                            type="number"
+                                                                            step="0.01"
+                                                                            formatter="currency"
+                                                                            data-section="engines"
+                                                                            data-item-id={engine.recordIdForValidation}
+                                                                            data-field="Engine_Cost_New__c"
+                                                                            onchange={handleItemChange}
+                                                                        ></lightning-input>
+                                                                    </div>
+
+                                                                    <!-- Engine Present Value -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <lightning-input
+                                                                            label="Engine Present Value"
+                                                                            value={engine.Engine_Present_Value__c}
+                                                                            type="number"
+                                                                            step="0.01"
+                                                                            formatter="currency"
+                                                                            data-section="engines"
+                                                                            data-item-id={engine.recordIdForValidation}
+                                                                            data-field="Engine_Present_Value__c"
+                                                                            onchange={handleItemChange}
+                                                                        ></lightning-input>
+                                                                    </div>
+                    </div>
+                </div>
+            </template>
+        </template>
+                                                </lightning-accordion-section>
+
+                                                <!-- Trailers Accordion Section -->
+                                                <lightning-accordion-section 
+                                                    name="trailers"
+                                                    label={item.trailersLabel}
+                                                    class="custom-accordion-section">
+                                                    
+                                                    <!-- Add Trailer Button -->
+                                                    <div class="slds-m-bottom_small add-button-container">
+                                                        <lightning-button 
+                                                            variant="neutral" 
+                                                            label="Add Trailer"
+                                                            icon-name="utility:add"
+                                                            onclick={handleAddItem}
+                                                            data-section="trailers"
+                                                            data-parent-id={item.recordIdForValidation}
+                                                            class="add-new-button">
+                                                        </lightning-button>
+                                                    </div>
+
+                                                    <!-- Trailer Items -->
+                                                    <template if:true={item.trailers}>
+                                                        <template for:each={item.trailers} for:item="trailer">
+                                                            <div key={trailer.recordIdForValidation} class="slds-box slds-m-bottom_small">
+                                                                
+                                                                <!-- Trailer Header with Delete Button -->
+                                                                <div class="record-header">
+                                                                    <span>{trailer.displayName}</span>
+                                                                    <lightning-button-icon 
+                                                                        icon-name="utility:delete"
+                                                                        variant="destructive"
+                                                                        alternative-text="Delete"
+                                                                        title="Delete Trailer"
+                                                                        class="delete-icon"
+                                                                        onclick={handleDeleteItem}
+                                                                        data-section="trailers"
+                                                                        data-item-id={trailer.recordIdForValidation}>
+                                                                    </lightning-button-icon>
+                                                                </div>
+
+                                                                <!-- Trailer Fields -->
+                                                                <div class="slds-grid slds-wrap slds-gutters form-row">
+                                                                    <!-- Trailer Year -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <lightning-input
+                                                                            label="Trailer Year"
+                                                                            value={trailer.Trailer_Year__c}
+                                                                            type="number"
+                                                                            min="1900"
+                                                                            max="2025"
+                                                                            data-section="trailers"
+                                                                            data-item-id={trailer.recordIdForValidation}
+                                                                            data-field="Trailer_Year__c"
+                                                                            onchange={handleItemChange}
+                                                                        ></lightning-input>
+                                                                    </div>
+
+                                                                    <!-- Trailer Manufacturer -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <lightning-input
+                                                                            label="Trailer Manufacturer"
+                                                                            value={trailer.Trailer_Manufacturer__c}
+                                                                            data-section="trailers"
+                                                                            data-item-id={trailer.recordIdForValidation}
+                                                                            data-field="Trailer_Manufacturer__c"
+                                                                            onchange={handleItemChange}
+                                                                            required={isTrailerManufacturerRequired}
+                                                                        ></lightning-input>
+                                                                    </div>
+
+                                                                    <!-- Trailer Model -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <lightning-input
+                                                                            label="Trailer Model"
+                                                                            value={trailer.Trailer_Model__c}
+                                                                            data-section="trailers"
+                                                                            data-item-id={trailer.recordIdForValidation}
+                                                                            data-field="Trailer_Model__c"
+                                                                            onchange={handleItemChange}
+                                                                            required={isTrailerModelRequired}
+                                                                        ></lightning-input>
+                                                                    </div>
+
+                                                                    <!-- Trailer Serial -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <lightning-input
+                                                                            label="Trailer Serial"
+                                                                            value={trailer.Trailer_Serial__c}
+                                                                            data-section="trailers"
+                                                                            data-item-id={trailer.recordIdForValidation}
+                                                                            data-field="Trailer_Serial__c"
+                                                                            onchange={handleItemChange}
+                                                                        ></lightning-input>
+                                                                    </div>
+
+                                                                    <!-- Trailer Axles -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <lightning-input
+                                                                            label="Trailer Axles"
+                                                                            value={trailer.Trailer_Axles__c}
+                                                                            data-section="trailers"
+                                                                            data-item-id={trailer.recordIdForValidation}
+                                                                            data-field="Trailer_Axles__c"
+                                                                            onchange={handleItemChange}
+                                                                        ></lightning-input>
+                                                                    </div>
+
+                                                                    <!-- Trailer Capacity -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <lightning-input
+                                                                            label="Trailer Capacity (lbs)"
+                                                                            value={trailer.Trailer_Capacity_lbs__c}
+                                                                            data-section="trailers"
+                                                                            data-item-id={trailer.recordIdForValidation}
+                                                                            data-field="Trailer_Capacity_lbs__c"
+                                                                            onchange={handleItemChange}
+                                                                        ></lightning-input>
+                                                                    </div>
+
+                                                                    <!-- Trailer Date Purchased -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <lightning-input
+                                                                            label="Trailer Date Purchased"
+                                                                            value={trailer.Trailer_Date_Purchased__c}
+                                                                            type="date"
+                                                                            data-section="trailers"
+                                                                            data-item-id={trailer.recordIdForValidation}
+                                                                            data-field="Trailer_Date_Purchased__c"
+                                                                            onchange={handleItemChange}
+                                                                        ></lightning-input>
+                                                                    </div>
+
+                                                                    <!-- Trailer Cost -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <lightning-input
+                                                                            label="Trailer Cost"
+                                                                            value={trailer.Trailer_Cost__c}
+                                                                            type="number"
+                                                                            step="0.01"
+                                                                            formatter="currency"
+                                                                            data-section="trailers"
+                                                                            data-item-id={trailer.recordIdForValidation}
+                                                                            data-field="Trailer_Cost__c"
+                                                                            onchange={handleItemChange}
+                                                                        ></lightning-input>
+                                                                    </div>
+
+                                                                    <!-- Coverage Fields from Watercraft Junctions -->
+
+                                                                    <!-- Liability -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <div class="toggle-with-label">
+                                                                            <label class="toggle-label-above">Liability</label>
+                                                                            <lightning-input
+                                                                                label="Liability"
+                                                                                variant="label-hidden"
+                                                                                type="toggle"
+                                                                                checked={trailer.Liability__c}
+                                                                                data-section="trailers"
+                                                                                data-item-id={trailer.recordIdForValidation}
+                                                                                data-field="Liability__c"
+                                                                                onchange={handleItemChange}
+                                                                            ></lightning-input>
+                                                                        </div>
+                                                                    </div>
+
+                                                                    <!-- Medical Payments -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <div class="toggle-with-label">
+                                                                            <label class="toggle-label-above">Medical Payments</label>
+                                                                            <lightning-input
+                                                                                label="Medical Payments"
+                                                                                variant="label-hidden"
+                                                                                type="toggle"
+                                                                                checked={trailer.Medical_Payments__c}
+                                                                                data-section="trailers"
+                                                                                data-item-id={trailer.recordIdForValidation}
+                                                                                data-field="Medical_Payments__c"
+                                                                                onchange={handleItemChange}
+                                                                            ></lightning-input>
+                                                                        </div>
+                                                                    </div>
+
+                                                                    <!-- Uninsured Boaters -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <div class="toggle-with-label">
+                                                                            <label class="toggle-label-above">Uninsured Boaters</label>
+                                                                            <lightning-input
+                                                                                label="Uninsured Boaters"
+                                                                                variant="label-hidden"
+                                                                                type="toggle"
+                                                                                checked={trailer.Uninsured_Boaters__c}
+                                                                                data-section="trailers"
+                                                                                data-item-id={trailer.recordIdForValidation}
+                                                                                data-field="Uninsured_Boaters__c"
+                                                                                onchange={handleItemChange}
+                                                                            ></lightning-input>
+                                                                        </div>
+                                                                    </div>
+
+                                                                    <!-- Underinsured Boaters -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <div class="toggle-with-label">
+                                                                            <label class="toggle-label-above">Underinsured Boaters</label>
+                                                                            <lightning-input
+                                                                                label="Underinsured Boaters"
+                                                                                variant="label-hidden"
+                                                                                type="toggle"
+                                                                                checked={trailer.Underinsured_Boaters__c}
+                                                                                data-section="trailers"
+                                                                                data-item-id={trailer.recordIdForValidation}
+                                                                                data-field="Underinsured_Boaters__c"
+                                                                                onchange={handleItemChange}
+                                                                            ></lightning-input>
+                                                                        </div>
+                                                                    </div>
+
+                                                                    <!-- Comprehensive -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <div class="toggle-with-label">
+                                                                            <label class="toggle-label-above">Comprehensive</label>
+                                                                            <lightning-input
+                                                                                label="Comprehensive"
+                                                                                variant="label-hidden"
+                                                                                type="toggle"
+                                                                                checked={trailer.Comprehensive__c}
+                                                                                data-section="trailers"
+                                                                                data-item-id={trailer.recordIdForValidation}
+                                                                                data-field="Comprehensive__c"
+                                                                                onchange={handleItemChange}
+                                                                            ></lightning-input>
+                                                                        </div>
+                                                                    </div>
+
+                                                                    <!-- Comprehensive Deductible -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <lightning-input
+                                                                            label="Comprehensive Deductible"
+                                                                            value={trailer.Comprehensive_Deductible__c}
+                                                                            type="number"
+                                                                            step="0.01"
+                                                                            formatter="currency"
+                                                                            data-section="trailers"
+                                                                            data-item-id={trailer.recordIdForValidation}
+                                                                            data-field="Comprehensive_Deductible__c"
+                                                                            onchange={handleItemChange}
+                                                                        ></lightning-input>
+                                                                    </div>
+
+                                                                    <!-- Collision -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <div class="toggle-with-label">
+                                                                            <label class="toggle-label-above">Collision</label>
+                                                                            <lightning-input
+                                                                                label="Collision"
+                                                                                variant="label-hidden"
+                                                                                type="toggle"
+                                                                                checked={trailer.Collision__c}
+                                                                                data-section="trailers"
+                                                                                data-item-id={trailer.recordIdForValidation}
+                                                                                data-field="Collision__c"
+                                                                                onchange={handleItemChange}
+                                                                            ></lightning-input>
+                                                                        </div>
+                                                                    </div>
+
+                                                                    <!-- Collision Deductible -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <lightning-input
+                                                                            label="Collision Deductible"
+                                                                            value={trailer.Collision_Deductible__c}
+                                                                            type="number"
+                                                                            step="0.01"
+                                                                            formatter="currency"
+                                                                            data-section="trailers"
+                                                                            data-item-id={trailer.recordIdForValidation}
+                                                                            data-field="Collision_Deductible__c"
+                                                                            onchange={handleItemChange}
+                                                                        ></lightning-input>
+                                                                    </div>
+
+                                                                    <!-- Portable Accessories -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <lightning-input
+                                                                            label="Portable Accessories"
+                                                                            value={trailer.Portable_Accessories__c}
+                                                                            type="number"
+                                                                            step="0.01"
+                                                                            formatter="currency"
+                                                                            data-section="trailers"
+                                                                            data-item-id={trailer.recordIdForValidation}
+                                                                            data-field="Portable_Accessories__c"
+                                                                            onchange={handleItemChange}
+                                                                        ></lightning-input>
+                                                                    </div>
+
+                                                                    <!-- Towing & Labor -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <div class="toggle-with-label">
+                                                                            <label class="toggle-label-above">Towing & Labor</label>
+                                                                            <lightning-input
+                                                                                label="Towing & Labor"
+                                                                                variant="label-hidden"
+                                                                                type="toggle"
+                                                                                checked={trailer.Towing_Labor__c}
+                                                                                data-section="trailers"
+                                                                                data-item-id={trailer.recordIdForValidation}
+                                                                                data-field="Towing_Labor__c"
+                                                                                onchange={handleItemChange}
+                                                                            ></lightning-input>
+                                                                        </div>
+                                                                    </div>
+
+                                                                    <!-- Personal Effects -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <lightning-input
+                                                                            label="Personal Effects"
+                                                                            value={trailer.Personal_Effects__c}
+                                                                            type="number"
+                                                                            step="0.01"
+                                                                            formatter="currency"
+                                                                            data-section="trailers"
+                                                                            data-item-id={trailer.recordIdForValidation}
+                                                                            data-field="Personal_Effects__c"
+                                                                            onchange={handleItemChange}
+                                                                        ></lightning-input>
+                                                                    </div>
+
+                                                                    <!-- Hurricane Haul-Out -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <lightning-input
+                                                                            label="Hurricane Haul-Out"
+                                                                            value={trailer.Hurricane_Haul_Out__c}
+                                                                            type="number"
+                                                                            step="0.01"
+                                                                            formatter="currency"
+                                                                            data-section="trailers"
+                                                                            data-item-id={trailer.recordIdForValidation}
+                                                                            data-field="Hurricane_Haul_Out__c"
+                                                                            onchange={handleItemChange}
+                                                                        ></lightning-input>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </template>
+                                                    </template>
+                                                </lightning-accordion-section>
+
+                                                <!-- Watercraft Junctions Accordion Section -->
+                                                <lightning-accordion-section 
+                                                    name="watercraftJunctions"
+                                                    label={item.watercraftJunctionsLabel}
+                                                    class="custom-accordion-section">
+                                                    
+                                                    <!-- Add Watercraft Junction Button -->
+                                                    <div class="slds-m-bottom_small add-button-container">
+                                                        <lightning-button
+                                                            variant="neutral"
+                                                            label="Add Watercraft Junction"
+                                                            icon-name="utility:add"
+                                                            onclick={handleAddItem}
+                                                            data-section="watercraftJunctions"
+                                                            data-parent-id={item.recordIdForValidation}
+                                                            class="add-new-button">
+                                                        </lightning-button>
+                                                    </div>
+
+                                                    <!-- Watercraft Junction Items -->
+                                                    <template if:true={item.watercraftJunctions}>
+                                                        <template for:each={item.watercraftJunctions} for:item="junction">
+                                                            <div key={junction.recordIdForValidation} class="slds-box slds-m-bottom_small">
+
+                                                                <!-- Junction Header with Delete Button -->
+                                                                <div class="record-header">
+                                                                    <span>{junction.displayName}</span>
+                                                                    <lightning-button-icon
+                                                                        icon-name="utility:delete"
+                                                                        variant="destructive"
+                                                                        alternative-text="Delete"
+                                                                        title="Delete Watercraft Junction"
+                                                                        class="delete-icon"
+                                                                        onclick={handleDeleteItem}
+                                                                        data-section="watercraftJunctions"
+                                                                        data-item-id={junction.recordIdForValidation}>
+                                                                    </lightning-button-icon>
+                                                                </div>
+
+                                                                <!-- Watercraft Junction Fields -->
+                                                                <div class="slds-grid slds-wrap slds-gutters form-row">
+                                                                    <!-- Liability -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <div class="toggle-with-label">
+                                                                            <label class="toggle-label-above">Liability</label>
+                                                                            <lightning-input
+                                                                                label="Liability"
+                                                                                variant="label-hidden"
+                                                                                type="toggle"
+                                                                                checked={junction.Liability__c}
+                                                                                data-section="watercraftJunctions"
+                                                                                data-item-id={junction.recordIdForValidation}
+                                                                                data-field="Liability__c"
+                                                                                onchange={handleItemChange}
+                                                                            ></lightning-input>
+                                                                        </div>
+                                                                    </div>
+
+                                                                    <!-- Medical Payments -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <div class="toggle-with-label">
+                                                                            <label class="toggle-label-above">Medical Payments</label>
+                                                                            <lightning-input
+                                                                                label="Medical Payments"
+                                                                                variant="label-hidden"
+                                                                                type="toggle"
+                                                                                checked={junction.Medical_Payments__c}
+                                                                                data-section="watercraftJunctions"
+                                                                                data-item-id={junction.recordIdForValidation}
+                                                                                data-field="Medical_Payments__c"
+                                                                                onchange={handleItemChange}
+                                                                            ></lightning-input>
+                                                                        </div>
+                                                                    </div>
+
+                                                                    <!-- Uninsured Boaters -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <div class="toggle-with-label">
+                                                                            <label class="toggle-label-above">Uninsured Boaters</label>
+                                                                            <lightning-input
+                                                                                label="Uninsured Boaters"
+                                                                                variant="label-hidden"
+                                                                                type="toggle"
+                                                                                checked={junction.Uninsured_Boaters__c}
+                                                                                data-section="watercraftJunctions"
+                                                                                data-item-id={junction.recordIdForValidation}
+                                                                                data-field="Uninsured_Boaters__c"
+                                                                                onchange={handleItemChange}
+                                                                            ></lightning-input>
+                                                                        </div>
+                                                                    </div>
+
+                                                                    <!-- Underinsured Boaters -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <div class="toggle-with-label">
+                                                                            <label class="toggle-label-above">Underinsured Boaters</label>
+                                                                            <lightning-input
+                                                                                label="Underinsured Boaters"
+                                                                                variant="label-hidden"
+                                                                                type="toggle"
+                                                                                checked={junction.Underinsured_Boaters__c}
+                                                                                data-section="watercraftJunctions"
+                                                                                data-item-id={junction.recordIdForValidation}
+                                                                                data-field="Underinsured_Boaters__c"
+                                                                                onchange={handleItemChange}
+                                                                            ></lightning-input>
+                                                                        </div>
+                                                                    </div>
+
+                                                                    <!-- Comprehensive -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <div class="toggle-with-label">
+                                                                            <label class="toggle-label-above">Comprehensive</label>
+                                                                            <lightning-input
+                                                                                label="Comprehensive"
+                                                                                variant="label-hidden"
+                                                                                type="toggle"
+                                                                                checked={junction.Comprehensive__c}
+                                                                                data-section="watercraftJunctions"
+                                                                                data-item-id={junction.recordIdForValidation}
+                                                                                data-field="Comprehensive__c"
+                                                                                onchange={handleItemChange}
+                                                                            ></lightning-input>
+                                                                        </div>
+                                                                    </div>
+
+                                                                    <!-- Comprehensive Deductible -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <lightning-input
+                                                                            label="Comprehensive Deductible"
+                                                                            value={junction.Comprehensive_Deductible__c}
+                                                                            type="number"
+                                                                            step="0.01"
+                                                                            formatter="currency"
+                                                                            data-section="watercraftJunctions"
+                                                                            data-item-id={junction.recordIdForValidation}
+                                                                            data-field="Comprehensive_Deductible__c"
+                                                                            onchange={handleItemChange}
+                                                                        ></lightning-input>
+                                                                    </div>
+
+                                                                    <!-- Collision -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <div class="toggle-with-label">
+                                                                            <label class="toggle-label-above">Collision</label>
+                                                                            <lightning-input
+                                                                                label="Collision"
+                                                                                variant="label-hidden"
+                                                                                type="toggle"
+                                                                                checked={junction.Collision__c}
+                                                                                data-section="watercraftJunctions"
+                                                                                data-item-id={junction.recordIdForValidation}
+                                                                                data-field="Collision__c"
+                                                                                onchange={handleItemChange}
+                                                                            ></lightning-input>
+                                                                        </div>
+                                                                    </div>
+
+                                                                    <!-- Collision Deductible -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <lightning-input
+                                                                            label="Collision Deductible"
+                                                                            value={junction.Collision_Deductible__c}
+                                                                            type="number"
+                                                                            step="0.01"
+                                                                            formatter="currency"
+                                                                            data-section="watercraftJunctions"
+                                                                            data-item-id={junction.recordIdForValidation}
+                                                                            data-field="Collision_Deductible__c"
+                                                                            onchange={handleItemChange}
+                                                                        ></lightning-input>
+                                                                    </div>
+
+                                                                    <!-- Portable Accessories -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <lightning-input
+                                                                            label="Portable Accessories"
+                                                                            value={junction.Portable_Accessories__c}
+                                                                            type="number"
+                                                                            step="0.01"
+                                                                            formatter="currency"
+                                                                            data-section="watercraftJunctions"
+                                                                            data-item-id={junction.recordIdForValidation}
+                                                                            data-field="Portable_Accessories__c"
+                                                                            onchange={handleItemChange}
+                                                                        ></lightning-input>
+                                                                    </div>
+
+                                                                    <!-- Towing & Labor -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <div class="toggle-with-label">
+                                                                            <label class="toggle-label-above">Towing & Labor</label>
+                                                                            <lightning-input
+                                                                                label="Towing & Labor"
+                                                                                variant="label-hidden"
+                                                                                type="toggle"
+                                                                                checked={junction.Towing_Labor__c}
+                                                                                data-section="watercraftJunctions"
+                                                                                data-item-id={junction.recordIdForValidation}
+                                                                                data-field="Towing_Labor__c"
+                                                                                onchange={handleItemChange}
+                                                                            ></lightning-input>
+                                                                        </div>
+                                                                    </div>
+
+                                                                    <!-- Personal Effects -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <lightning-input
+                                                                            label="Personal Effects"
+                                                                            value={junction.Personal_Effects__c}
+                                                                            type="number"
+                                                                            step="0.01"
+                                                                            formatter="currency"
+                                                                            data-section="watercraftJunctions"
+                                                                            data-item-id={junction.recordIdForValidation}
+                                                                            data-field="Personal_Effects__c"
+                                                                            onchange={handleItemChange}
+                                                                        ></lightning-input>
+                                                                    </div>
+
+                                                                    <!-- Hurricane Haul-Out -->
+                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                        <lightning-input
+                                                                            label="Hurricane Haul-Out"
+                                                                            value={junction.Hurricane_Haul_Out__c}
+                                                                            type="number"
+                                                                            step="0.01"
+                                                                            formatter="currency"
+                                                                            data-section="watercraftJunctions"
+                                                                            data-item-id={junction.recordIdForValidation}
+                                                                            data-field="Hurricane_Haul_Out__c"
+                                                                            onchange={handleItemChange}
+                                                                        ></lightning-input>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </template>
+                                                    </template>
+                                                </lightning-accordion-section>
+
+                                                <!-- Additional Interests Accordion Section -->
+                                                <lightning-accordion-section 
+                                                    name="additionalInterests"
+                                                    label={item.additionalInterestsLabel}
+                                                    class="custom-accordion-section">
+                                                    <div class="add-button-container">
+                                                        <lightning-button 
+                                                            variant="neutral" 
+                                                            label="Add Additional Interest" 
+                                                            icon-name="utility:add"
+                                                            data-section="additionalInterests"
+                                                            data-parent-id={item.recordIdForValidation}
+                                                            onclick={handleAddItem}
+                                                            class="add-new-button">
+                                                        </lightning-button>
+                                                    </div>
+                                                    
+                                                    <!-- Additional Interests List -->
+                                                    <template for:each={item.additionalInterests} for:item="interest">
+                                                        <div key={interest.recordIdForValidation} class="slds-m-bottom_small">
+                                                            <!-- Record Header with Delete Button -->
+                                                            <div class="record-header">
+                                                                <span>{interest.displayName}</span>
+                                                                <lightning-button-icon 
+                                                                    icon-name="utility:delete"
+                                                                    variant="destructive"
+                                                                    alternative-text="Delete"
+                                                                    title="Delete Additional Interest"
+                                                                    class="delete-icon"
+                                                                    data-section="additionalInterests"
+                                                                    data-item-id={interest.recordIdForValidation}
+                                                                    onclick={handleDeleteItem}>
+                                                                </lightning-button-icon>
+                                                            </div>
+                                                            
+                                                            <div class="slds-grid slds-wrap slds-gutters">
+                                                                <!-- Interest Type -->
+                                                                <div class="slds-col slds-size_6-of-12 slds-large-size_2-of-12">
+                                                                    <lightning-input 
+                                                                        label="Interest Type"
+                                                                        value={interest.Type__c}
+                                                                        required
+                                                                        data-section="additionalInterests"
+                                                                        data-item-id={interest.recordIdForValidation}
+                                                                        data-field="Type__c"
+                                                                        onchange={handleItemChange}>
+                                                                    </lightning-input>
+                                                                </div>
+                                                                
+                                                                <!-- Interest Address - Street 1 -->
+                                                                <div class="slds-col slds-size_12-of-12 slds-large-size_4-of-12">
+                                                                    <lightning-input 
+                                                                        label="Interest Address - Street 1"
+                                                                        value={interest.Address_Street_1__c}
+                                                                        data-section="additionalInterests"
+                                                                        data-item-id={interest.recordIdForValidation}
+                                                                        data-field="Address_Street_1__c"
+                                                                        onchange={handleItemChange}>
+                                                                    </lightning-input>
+                                                                </div>
+                                                                
+                                                                <!-- Interest Address - City -->
+                                                                <div class="slds-col slds-size_6-of-12 slds-large-size_2-of-12">
+                                                                    <lightning-input 
+                                                                        label="Interest Address - City"
+                                                                        value={interest.City__c}
+                                                                        data-section="additionalInterests"
+                                                                        data-item-id={interest.recordIdForValidation}
+                                                                        data-field="City__c"
+                                                                        onchange={handleItemChange}>
+                                                                    </lightning-input>
+                                                                </div>
+                                                                
+                                                                <!-- Interest Address - State -->
+                                                                <div class="slds-col slds-size_6-of-12 slds-large-size_1-of-12">
+                                                                    <lightning-input 
+                                                                        label="Interest Address - State"
+                                                                        value={interest.State__c}
+                                                                        data-section="additionalInterests"
+                                                                        data-item-id={interest.recordIdForValidation}
+                                                                        data-field="State__c"
+                                                                        onchange={handleItemChange}>
+                                                                    </lightning-input>
+                                                                </div>
+                                                                
+                                                                <!-- Interest Address - Zip -->
+                                                                <div class="slds-col slds-size_6-of-12 slds-large-size_2-of-12">
+                                                                    <lightning-input 
+                                                                        label="Interest Address - Zip"
+                                                                        value={interest.Zip__c}
+                                                                        data-section="additionalInterests"
+                                                                        data-item-id={interest.recordIdForValidation}
+                                                                        data-field="Zip__c"
+                                                                        onchange={handleItemChange}>
+                                                                    </lightning-input>
+                                                                </div>
+                                                                
+                                                                <!-- Reference Number -->
+                                                                <div class="slds-col slds-size_6-of-12 slds-large-size_2-of-12">
+                                                                    <lightning-input 
+                                                                        label="Reference #"
+                                                                        value={interest.Ref_Number__c}
+                                                                        data-section="additionalInterests"
+                                                                        data-item-id={interest.recordIdForValidation}
+                                                                        data-field="Ref_Number__c"
+                                                                        onchange={handleItemChange}>
+                                                                    </lightning-input>
+                                                                </div>
+                                                                
+                                                                <!-- Active Toggle -->
+                                                                <div class="slds-col slds-size_6-of-12 slds-large-size_1-of-12">
+                                                                    <div class="toggle-with-label">
+                                                                        <label class="toggle-label-above">Active?</label>
+                                                                        <lightning-input 
+                                                                            label="Active?"
+                                                                            variant="label-hidden"
+                                                                            type="toggle"
+                                                                            checked={interest.Active__c}
+                                                                            data-section="additionalInterests"
+                                                                            data-item-id={interest.recordIdForValidation}
+                                                                            data-field="Active__c"
+                                                                            onchange={handleItemChange}>
+                                                                        </lightning-input>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </template>
+                                                </lightning-accordion-section>
+                                            </lightning-accordion>
+                                        </div>
+                                    </template>
+
+
+                                    <!-- Coverage Fields -->
+                                    <template if:true={section.isCoverages}>
+                                        <div class="slds-grid slds-wrap slds-gutters form-row">
+                                            <!-- Name Field -->
+                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                <lightning-input
+                                                    label="Name"
+                                                    value={item.Name}
+                                                    data-section="coverages"
+                                                    data-item-id={item.recordIdForValidation}
+                                                    data-field="Name"
+                                                    onchange={handleItemChange}
+                                                    required
+                                                ></lightning-input>
+                                            </div>
+
+                                            <!-- Liability CSL -->
+                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                <lightning-input
+                                                    label="Liability CSL"
+                                                    value={item.Liability_CSL__c}
+                                                    type="number"
+                                                    step="0.01"
+                                                    formatter="currency"
+                                                    data-section="coverages"
+                                                    data-item-id={item.recordIdForValidation}
+                                                    data-field="Liability_CSL__c"
+                                                    onchange={handleItemChange}
+                                                ></lightning-input>
+                                            </div>
+
+                                            <!-- Bodily Injury Each Person -->
+                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                <lightning-input
+                                                    label="Bodily Injury Each Person"
+                                                    value={item.Bodily_Injury_Each_Person__c}
+                                                    type="number"
+                                                    step="0.01"
+                                                    formatter="currency"
+                                                    data-section="coverages"
+                                                    data-item-id={item.recordIdForValidation}
+                                                    data-field="Bodily_Injury_Each_Person__c"
+                                                    onchange={handleItemChange}
+                                                ></lightning-input>
+                                            </div>
+
+                                            <!-- Bodily Injury Each Accident -->
+                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                <lightning-input
+                                                    label="Bodily Injury Each Accident"
+                                                    value={item.Bodily_Injury_Each_Accident__c}
+                                                    type="number"
+                                                    step="0.01"
+                                                    formatter="currency"
+                                                    data-section="coverages"
+                                                    data-item-id={item.recordIdForValidation}
+                                                    data-field="Bodily_Injury_Each_Accident__c"
+                                                    onchange={handleItemChange}
+                                                ></lightning-input>
+                                            </div>
+
+                                            <!-- Property Damage -->
+                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                <lightning-input
+                                                    label="Property Damage"
+                                                    value={item.Property_Damage__c}
+                                                    type="number"
+                                                    step="0.01"
+                                                    formatter="currency"
+                                                    data-section="coverages"
+                                                    data-item-id={item.recordIdForValidation}
+                                                    data-field="Property_Damage__c"
+                                                    onchange={handleItemChange}
+                                                ></lightning-input>
+                                            </div>
+
+                                            <!-- Medical Payments -->
+                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                <lightning-input
+                                                    label="Medical Payments"
+                                                    value={item.Medical_Payments__c}
+                                                    type="number"
+                                                    step="0.01"
+                                                    formatter="currency"
+                                                    data-section="coverages"
+                                                    data-item-id={item.recordIdForValidation}
+                                                    data-field="Medical_Payments__c"
+                                                    onchange={handleItemChange}
+                                                ></lightning-input>
+                                            </div>
+
+                                            <!-- Uninsured Boaters Liability CSL -->
+                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                <lightning-input
+                                                    label="Uninsured Boaters Liability CSL"
+                                                    value={item.Uninsured_Boaters_Liability_CSL__c}
+                                                    type="number"
+                                                    step="0.01"
+                                                    formatter="currency"
+                                                    data-section="coverages"
+                                                    data-item-id={item.recordIdForValidation}
+                                                    data-field="Uninsured_Boaters_Liability_CSL__c"
+                                                    onchange={handleItemChange}
+                                                ></lightning-input>
+                                            </div>
+
+                                            <!-- Uninsured Boaters BI Each Person -->
+                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                <lightning-input
+                                                    label="Uninsured Boaters BI Each Person"
+                                                    value={item.Uninsured_Boaters_BI_Each_Person__c}
+                                                    type="number"
+                                                    step="0.01"
+                                                    formatter="currency"
+                                                    data-section="coverages"
+                                                    data-item-id={item.recordIdForValidation}
+                                                    data-field="Uninsured_Boaters_BI_Each_Person__c"
+                                                    onchange={handleItemChange}
+                                                ></lightning-input>
+                                            </div>
+
+                                            <!-- Uninsured Boaters BI Each Accident -->
+                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                <lightning-input
+                                                    label="Uninsured Boaters BI Each Accident"
+                                                    value={item.Uninsured_Boaters_BI_Each_Accident__c}
+                                                    type="number"
+                                                    step="0.01"
+                                                    formatter="currency"
+                                                    data-section="coverages"
+                                                    data-item-id={item.recordIdForValidation}
+                                                    data-field="Uninsured_Boaters_BI_Each_Accident__c"
+                                                    onchange={handleItemChange}
+                                                ></lightning-input>
+                                            </div>
+
+                                            <!-- Uninsured Boaters Property Damage -->
+                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                <lightning-input
+                                                    label="Uninsured Boaters Property Damage"
+                                                    value={item.Uninsured_Boaters_Property_Damage__c}
+                                                    type="number"
+                                                    step="0.01"
+                                                    formatter="currency"
+                                                    data-section="coverages"
+                                                    data-item-id={item.recordIdForValidation}
+                                                    data-field="Uninsured_Boaters_Property_Damage__c"
+                                                    onchange={handleItemChange}
+                                                ></lightning-input>
+                                            </div>
+
+                                            <!-- PD Deductible -->
+                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                <lightning-input
+                                                    label="PD Deductible"
+                                                    value={item.PD_Deductible__c}
+                                                    type="number"
+                                                    step="0.01"
+                                                    formatter="currency"
+                                                    data-section="coverages"
+                                                    data-item-id={item.recordIdForValidation}
+                                                    data-field="PD_Deductible__c"
+                                                    onchange={handleItemChange}
+                                                ></lightning-input>
+                                            </div>
+
+                                            <!-- Underinsured Boaters Liability CSL -->
+                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                <lightning-input
+                                                    label="Underinsured Boaters Liability CSL"
+                                                    value={item.Underinsured_Boaters_Liability_CSL__c}
+                                                    type="number"
+                                                    step="0.01"
+                                                    formatter="currency"
+                                                    data-section="coverages"
+                                                    data-item-id={item.recordIdForValidation}
+                                                    data-field="Underinsured_Boaters_Liability_CSL__c"
+                                                    onchange={handleItemChange}
+                                                ></lightning-input>
+                                            </div>
+
+                                            <!-- Underinsured Boaters BI Each Person -->
+                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                <lightning-input
+                                                    label="Underinsured Boaters BI Each Person"
+                                                    value={item.Underinsured_Boaters_BI_Each_Person__c}
+                                                    type="number"
+                                                    step="0.01"
+                                                    formatter="currency"
+                                                    data-section="coverages"
+                                                    data-item-id={item.recordIdForValidation}
+                                                    data-field="Underinsured_Boaters_BI_Each_Person__c"
+                                                    onchange={handleItemChange}
+                                                ></lightning-input>
+                                            </div>
+
+                                            <!-- Underinsured Boaters BI Each Accident -->
+                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                <lightning-input
+                                                    label="Underinsured Boaters BI Each Accident"
+                                                    value={item.Underinsured_Boaters_BI_Each_Accident__c}
+                                                    type="number"
+                                                    step="0.01"
+                                                    formatter="currency"
+                                                    data-section="coverages"
+                                                    data-item-id={item.recordIdForValidation}
+                                                    data-field="Underinsured_Boaters_BI_Each_Accident__c"
+                                                    onchange={handleItemChange}
+                                                ></lightning-input>
+                                            </div>
+
+                                            <!-- Underinsured Boaters Property Damage -->
+                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                <lightning-input
+                                                    label="Underinsured Boaters Property Damage"
+                                                    value={item.Underinsured_Boaters_Property_Damage__c}
+                                                    type="number"
+                                                    step="0.01"
+                                                    formatter="currency"
+                                                    data-section="coverages"
+                                                    data-item-id={item.recordIdForValidation}
+                                                    data-field="Underinsured_Boaters_Property_Damage__c"
+                                                    onchange={handleItemChange}
+                                                ></lightning-input>
+                                            </div>
+                                        </div>
+                                    </template>
+
+
+        
+                                    <!-- Drivers Fields -->
+                                    <template if:true={section.isDrivers}>
+                <div class="slds-grid slds-wrap slds-gutters form-row">
+                    <!-- Name -->
+                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                        <lightning-input
+                            label="Name (First, Middle Initial, Last)"
+                            value={item.Name__c}
+                            data-section="drivers"
+                            data-item-id={item.recordIdForValidation}
+                            data-field="Name__c"
+                            onchange={handleItemChange}
+                            required={isDriverNameRequired}
+                        ></lightning-input>
+                    </div>
+                    
+                    <!-- Date of Birth -->
+                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                        <lightning-input
+                            label="Date of Birth"
+                            value={item.Birth_Date__c}
+                            type="date"
+                            data-section="drivers"
+                            data-item-id={item.recordIdForValidation}
+                            data-field="Birth_Date__c"
+                            onchange={handleItemChange}
+                            required={isDriverBirthDateRequired}
+                        ></lightning-input>
+                    </div>
+                    
+                    <!-- Drivers License # -->
+                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                        <lightning-input
+                            label="Drivers License #"
+                                                    value={item.License_Permit_Number__c}
+                            data-section="drivers"
+                                                    data-item-id={item.recordIdForValidation}
+                            data-field="License_Permit_Number__c"
+                            onchange={handleItemChange}
+                        ></lightning-input>
+                    </div>
+
+                                            <!-- Drivers License State -->
+                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                <lightning-combobox
+                                                    label="Drivers License State"
+                                                    value={item.Drivers_License_State__c}
+                                                    options={picklistOptions.driversLicenseStateOptions}
+                                                    data-section="drivers"
+                                                    data-item-id={item.recordIdForValidation}
+                                                    data-field="Drivers_License_State__c"
+                                                    onchange={handleItemChange}
+                                                ></lightning-combobox>
+                    </div>
+                    
+                    <!-- Sex -->
+                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                        <lightning-combobox
+                            label="Sex"
+                                                    value={item.Gender__c}
+                            options={picklistOptions.sexOptions}
+                            data-section="drivers"
+                                                    data-item-id={item.recordIdForValidation}
+                            data-field="Gender__c"
+                            onchange={handleItemChange}
+                        ></lightning-combobox>
+                    </div>
+                    
+                    <!-- Marital Status -->
+                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                        <lightning-combobox
+                            label="Marital Status"
+                                                    value={item.Marital_Status__c}
+                            options={picklistOptions.maritalStatusOptions}
+                            data-section="drivers"
+                                                    data-item-id={item.recordIdForValidation}
+                            data-field="Marital_Status__c"
+                            onchange={handleItemChange}
+                        ></lightning-combobox>
+                    </div>
+
+                                            <!-- Certification Date -->
+                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                <lightning-input
+                                                    label="Certification Date"
+                                                    value={item.Certification_Date__c}
+                                                    type="date"
+                                                    data-section="drivers"
+                                                    data-item-id={item.recordIdForValidation}
+                                                    data-field="Certification_Date__c"
+                                                    onchange={handleItemChange}
+                                                ></lightning-input>
+                                            </div>
+
+                                            <!-- Certification Expiration Date -->
+                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                <lightning-input
+                                                    label="Certification Expiration Date"
+                                                    value={item.Certification_Expiration_Date__c}
+                                                    type="date"
+                                                    data-section="drivers"
+                                                    data-item-id={item.recordIdForValidation}
+                                                    data-field="Certification_Expiration_Date__c"
+                                                    onchange={handleItemChange}
+                                                ></lightning-input>
+                    </div>
+                    
+                    <!-- Excluded -->
+                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                        <div class="toggle-with-label">
+                            <label class="toggle-label-above">Excluded</label>
+                            <lightning-input
+                                label="Excluded"
+                                variant="label-hidden"
+                                type="toggle"
+                                                        checked={item.Driver_Excluded__c}
+                                data-section="drivers"
+                                                        data-item-id={item.recordIdForValidation}
+                                data-field="Driver_Excluded__c"
+                                onchange={handleItemChange}
+                            ></lightning-input>
+                        </div>
+                    </div>
+                </div>
+            </template>
+                                </div>
+        </template>
+                        </template>
+                    </lightning-accordion-section>
+        </template>
+            </lightning-accordion>
+        </div>
+        
+        <!-- Action Buttons at Bottom -->
+        <div class="slds-card__footer">
+            <div class="slds-align_absolute-center">
+                <lightning-button 
+                    variant="neutral" 
+                    label="Cancel" 
+                    title="Cancel Changes"
+                    onclick={handleCancel}
+                    class="slds-m-right_small"
+                    disabled={isLoading}>
+                </lightning-button>
+                <lightning-button 
+                    variant="brand" 
+                    label="Save All Changes" 
+                    title="Save All Changes"
+                    onclick={handleSave}
+                    disabled={isLoading}>
+                </lightning-button>
+            </div>
+        </div>
+    </div>
+</template>

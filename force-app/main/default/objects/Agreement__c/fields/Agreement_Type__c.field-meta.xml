@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Agreement_Type__c</fullName>
+    <description>f-PBI46085-HIBLADO-140-HIBL-161-HIBL-691-Create_fields_on_Agreement_object</description>
+    <label>Agreement Type</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Account_Type__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Direct Consumer agreement</fullName>
+                <default>false</default>
+                <label>Direct Consumer Agreement</label>
+            </value>
+            <value>
+                <fullName>Direct commercial agreement</fullName>
+                <default>false</default>
+                <label>Direct Commercial Agreement</label>
+            </value>
+            <value>
+                <fullName>Direct procurement agreement</fullName>
+                <default>false</default>
+                <label>Direct Procurement Agreement</label>
+            </value>
+            <value>
+                <fullName>Surety agreement</fullName>
+                <default>false</default>
+                <label>Surety Agreement</label>
+            </value>
+            <value>
+                <fullName>Intermediary client agreement</fullName>
+                <default>false</default>
+                <label>Intermediary Client Agreement</label>
+            </value>
+            <value>
+                <fullName>Reinsurance client agreement</fullName>
+                <default>false</default>
+                <label>Reinsurance Client Agreement</label>
+            </value>
+            <value>
+                <fullName>Client money agreement</fullName>
+                <default>false</default>
+                <label>Client Money Agreement</label>
+            </value>
+            <value>
+                <fullName>Introducer agreement</fullName>
+                <default>false</default>
+                <label>Introducer Agreement</label>
+            </value>
+            <value>
+                <fullName>IAR agreement</fullName>
+                <default>false</default>
+                <label>IAR Agreement</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Direct Consumer</controllingFieldValue>
+            <valueName>Direct Consumer agreement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Direct Commercial</controllingFieldValue>
+            <valueName>Direct commercial agreement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Direct Commercial</controllingFieldValue>
+            <valueName>Direct procurement agreement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Direct Commercial</controllingFieldValue>
+            <valueName>Surety agreement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Producing Intermediary</controllingFieldValue>
+            <controllingFieldValue>TP Coverholder</controllingFieldValue>
+            <valueName>Intermediary client agreement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Direct Reinsured</controllingFieldValue>
+            <valueName>Reinsurance client agreement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Indirect Policyholder</controllingFieldValue>
+            <controllingFieldValue>Policy holder via Producing Intermediary</controllingFieldValue>
+            <controllingFieldValue>Premium Invoice Party</controllingFieldValue>
+            <valueName>Client money agreement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Introducer</controllingFieldValue>
+            <valueName>Introducer agreement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Introducer</controllingFieldValue>
+            <valueName>IAR agreement</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

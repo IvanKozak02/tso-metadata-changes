@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>62.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <description>UKD-189</description>
+    <environments>Default</environments>
+    <interviewLabel>Create QA Checker {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Create QA Checker</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordCreates>
+        <name>Create_QA_Checker</name>
+        <label>Create QA Checker</label>
+        <locationX>308</locationX>
+        <locationY>276</locationY>
+        <inputAssignments>
+            <field>Policy__c</field>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <object>QA_Checker__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordCreates>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <doesRequireRecordChangedToMeetCriteria>true</doesRequireRecordChangedToMeetCriteria>
+        <filterLogic>1 AND (2 OR 3)</filterLogic>
+        <filters>
+            <field>Novidea_HPC__Status__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Signed-down</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Policy_Record_Type__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Multi_Section</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Policy_Record_Type__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Declaration_Multi_Section</stringValue>
+            </value>
+        </filters>
+        <object>Novidea_HPC__Policy__c</object>
+        <recordTriggerType>Update</recordTriggerType>
+        <scheduledPaths>
+            <name>X1_min</name>
+            <connector>
+                <targetReference>Create_QA_Checker</targetReference>
+            </connector>
+            <label>1 min</label>
+            <offsetNumber>1</offsetNumber>
+            <offsetUnit>Minutes</offsetUnit>
+            <recordField>LastModifiedDate</recordField>
+            <timeSource>RecordField</timeSource>
+        </scheduledPaths>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

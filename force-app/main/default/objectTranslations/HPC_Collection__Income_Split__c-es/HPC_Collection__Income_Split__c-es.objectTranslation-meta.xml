@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value><!-- Income Split --></value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value><!-- Income Split --></value>
+    </caseValues>
+    <gender><!-- Feminine --></gender>
+    <layouts>
+        <layout>Account Level_Non_Package</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Income Transaction_Non_Package</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Policy Level Non_Package</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <nameFieldLabel><!-- Short Description --></nameFieldLabel>
+    <validationRules>
+        <errorMessage><!-- Involved Party must be an Account record whose Account Type is either Third Party, Brokerage or Client. In the case of the latter, that Client cannot hold client money --></errorMessage>
+        <name>Involved_Party_isnt_TP_Brokerage_Client</name>
+    </validationRules>
+    <webLinks>
+        <label><!-- New --></label>
+        <name>New</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- New_Income_Split_From_Policy --></label>
+        <name>New_Income_Split_From_Policy</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- New_Income_Split_From_Quotation --></label>
+        <name>New_Income_Split_From_Quotation</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- New_Income_Split_Local --></label>
+        <name>New_Income_Split_Local</name>
+    </webLinks>
+</CustomObjectTranslation>

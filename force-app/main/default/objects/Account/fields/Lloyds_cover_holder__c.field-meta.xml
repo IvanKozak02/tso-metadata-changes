@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Lloyds_cover_holder__c</fullName>
+    <description>f-PBI46085-HIBLADO-140-HIBL-161-HIBL-520-Create_new_fields_on_Account_object</description>
+    <label>Lloyds cover holder</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>TextArea</type>
+</CustomField>

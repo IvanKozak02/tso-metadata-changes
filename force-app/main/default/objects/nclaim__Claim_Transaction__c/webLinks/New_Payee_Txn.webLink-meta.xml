@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>New_Payee_Txn</fullName>
+    <availability>online</availability>
+    <description>UKP-5740</description>
+    <displayType>massActionButton</displayType>
+    <encodingKey>UTF-8</encodingKey>
+    <height>600</height>
+    <linkType>url</linkType>
+    <masterLabel>New Payee Transaction</masterLabel>
+    <openType>sidebar</openType>
+    <protected>false</protected>
+    <requireRowSelection>false</requireRowSelection>
+    <url>/lightning/o/nclaim__Claim_Transaction__c/new?
+{!nclaim__Claim_Transaction__c.RecordType}=&apos;Payee_Transaction&apos;&amp;backgroundContext=/lightning/r/nclaim__Claim_Statistics__c/{!nclaim__Claim_Statistics__c.Id}/view</url>
+</WebLink>

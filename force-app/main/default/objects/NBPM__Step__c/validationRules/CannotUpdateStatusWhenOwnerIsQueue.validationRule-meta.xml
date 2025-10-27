@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CannotUpdateStatusWhenOwnerIsQueue</fullName>
+    <active>true</active>
+    <description>HIBL-3032.</description>
+    <errorConditionFormula>AND (
+    $Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+    Owner:Queue.DeveloperName != &apos;&apos;,
+    ISCHANGED(Status__c)
+)</errorConditionFormula>
+    <errorDisplayField>Status__c</errorDisplayField>
+    <errorMessage>Please assign this step to a user before updating it&apos;s status.</errorMessage>
+</ValidationRule>

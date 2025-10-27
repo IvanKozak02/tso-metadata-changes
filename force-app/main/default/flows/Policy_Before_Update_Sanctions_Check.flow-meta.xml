@@ -1,0 +1,547 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>64.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <name>Add_Account_Ids_To_Collection</name>
+        <label>Add Account Ids To Collection</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>colAccountIds</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <elementReference>Loop_Over_Associated_Parties.Novidea_HPC__Account__r.Id</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Loop_Over_Associated_Parties</targetReference>
+        </connector>
+    </assignments>
+    <collectionProcessors>
+        <name>Filter_Legal_Entities</name>
+        <elementSubtype>FilterCollectionProcessor</elementSubtype>
+        <label>Filter Legal Entities</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNextValueToReference>currentItem_Filter_Legal_Entities</assignNextValueToReference>
+        <collectionProcessorType>FilterCollectionProcessor</collectionProcessorType>
+        <collectionReference>colActiveAccountLegalEntities</collectionReference>
+        <conditionLogic>and</conditionLogic>
+        <conditions>
+            <leftValueReference>currentItem_Filter_Legal_Entities.NBU__Account__c</leftValueReference>
+            <operator>EqualTo</operator>
+            <rightValue>
+                <elementReference>Loop_Over_Accounts.Id</elementReference>
+            </rightValue>
+        </conditions>
+        <connector>
+            <targetReference>Does_Account_Has_Legal_Entity</targetReference>
+        </connector>
+    </collectionProcessors>
+    <customErrors>
+        <name>Account_Has_No_Active_Legal_Entities_Validation_Error</name>
+        <label>Account Has No Active Legal Entities Validation Error</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <customErrorMessages>
+            <errorMessage>{!$Label.Account_Has_No_Active_Legal_Entities_Validation_Error} - Account - {!Loop_Over_Accounts.Name}</errorMessage>
+            <isFieldError>false</isFieldError>
+        </customErrorMessages>
+    </customErrors>
+    <customErrors>
+        <name>KYC_Validation_Error</name>
+        <label>KYC Validation Error</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <customErrorMessages>
+            <errorMessage>{!$Label.KYC_Validation_Error}</errorMessage>
+            <isFieldError>false</isFieldError>
+        </customErrorMessages>
+    </customErrors>
+    <customErrors>
+        <name>Onboarding_Validation_Error</name>
+        <label>Onboarding Validation Error</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <customErrorMessages>
+            <errorMessage>{!$Label.Onboarding_Fully_Completed_Error_Message} - Account - {!Loop_Over_Accounts.Name}</errorMessage>
+            <isFieldError>false</isFieldError>
+        </customErrorMessages>
+    </customErrors>
+    <customErrors>
+        <name>Sanction_Validation_Error</name>
+        <label>Sanction Validation Error</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <customErrorMessages>
+            <errorMessage>{!$Label.Sanction_Validation_Error_Message} - Account - {!Loop_Over_Accounts.Name}</errorMessage>
+            <isFieldError>false</isFieldError>
+        </customErrorMessages>
+    </customErrors>
+    <decisions>
+        <name>Does_Account_Has_Legal_Entity</name>
+        <label>Does Account Has Legal Entity?</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>Account_Has_No_Active_Legal_Entities_Validation_Error</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>No</defaultConnectorLabel>
+        <rules>
+            <name>Yes4</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Filter_Legal_Entities</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Is_Sanction_Status_of_Green_or_Compliance_Approved</targetReference>
+            </connector>
+            <label>Yes</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Is_Account_Fully_Onboarded</name>
+        <label>Is Account Fully Onboarded</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>Onboarding_Validation_Error</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>No</defaultConnectorLabel>
+        <rules>
+            <name>Yes5</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Loop_Over_Accounts.Novidea_HPC__Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Active</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Filter_Legal_Entities</targetReference>
+            </connector>
+            <label>Yes</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Is_Compliance_Policy_Review_Status_Approved</name>
+        <label>Is Compliance Policy Review Status Approved?</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>KYC_Validation_Error</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>No</defaultConnectorLabel>
+        <rules>
+            <name>Yes</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Compliance_Policy_Review_Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Compliance Approved</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Get_All_Associated_Parties</targetReference>
+            </connector>
+            <label>Yes</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Is_Sanction_Status_of_Green_or_Compliance_Approved</name>
+        <label>Is Sanction Status of Green or Compliance Approved?</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>Sanction_Validation_Error</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>No</defaultConnectorLabel>
+        <rules>
+            <name>Yes6</name>
+            <conditionLogic>or</conditionLogic>
+            <conditions>
+                <leftValueReference>Loop_Over_Accounts.Sanction_Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Green</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Loop_Over_Accounts.Sanction_Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Compliance Approved</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Loop_Over_Accounts</targetReference>
+            </connector>
+            <label>Yes</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Validate_Sanction_Status</name>
+        <label>Validate Sanction Status?</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnectorLabel>No</defaultConnectorLabel>
+        <rules>
+            <name>Yes2</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Setup.KAUF__c.Sanction_Process_Active__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Is_Compliance_Policy_Review_Status_Approved</targetReference>
+            </connector>
+            <label>Yes</label>
+        </rules>
+    </decisions>
+    <environments>Default</environments>
+    <formulas>
+        <name>fFinalLegalEntityErrorMessage</name>
+        <dataType>String</dataType>
+        <expression>IF(
+  {!varHasLegalEntityError},
+  BR() &amp; BR() &amp; &quot;• Accounts missing Active Legal Entity:&quot; &amp; BR() &amp; {!varFailingLegalEntityAccountsMessage},
+  &quot;&quot;
+)</expression>
+    </formulas>
+    <formulas>
+        <name>fFinalOnboardingErrorMessage</name>
+        <dataType>String</dataType>
+        <expression>IF(
+  NOT(ISBLANK({!varFailingOnboardingAccountsMessage})),
+  BR() &amp; BR() &amp; &quot;• Accounts failing Onboarding check:&quot; &amp; BR() &amp; {!varFailingOnboardingAccountsMessage},
+  &quot;&quot;
+)</expression>
+    </formulas>
+    <formulas>
+        <name>fFinalSanctionErrorMessage</name>
+        <dataType>String</dataType>
+        <expression>IF(
+  NOT(ISBLANK({!varFailingSanctionAccountsMessage})),
+  &quot;\n&quot; &amp; &quot;\n&quot; &amp; &quot;• Accounts failing Sanctions check:&quot; &amp; &quot;\n&quot; &amp; {!varFailingSanctionAccountsMessage},
+  &quot;&quot;
+)</expression>
+    </formulas>
+    <formulas>
+        <name>fLegalEntityErrorMessage</name>
+        <dataType>String</dataType>
+        <expression>IF(
+  {!varHasLegalEntityError},
+  BR() &amp; BR() &amp;
+  &quot;• Accounts missing Active Legal Entity:&quot; &amp; BR() &amp;
+  {!varFailingLegalEntityAccountsMessage},
+  &quot;&quot;
+)</expression>
+    </formulas>
+    <formulas>
+        <name>fLegalEntityFailingAccountLink</name>
+        <dataType>String</dataType>
+        <expression>{!varFailingLegalEntityAccountsMessage} &amp; 
+IF(
+  NOT({!varHasLegalEntityError}),
+  &quot;&quot;,
+  BR() &amp; &quot;/&quot; &amp; {!Loop_Over_Accounts.Id} &amp; &quot; - &quot; &amp; {!Loop_Over_Accounts.Name}
+)</expression>
+    </formulas>
+    <formulas>
+        <name>fOnboardingErrorMessage</name>
+        <dataType>String</dataType>
+        <expression>IF(
+  {!varHasOnboardingError},
+  BR() &amp; BR() &amp;
+  &quot;• Accounts failing Onboarding check:&quot; &amp; BR() &amp;
+  {!varFailingOnboardingAccountsMessage},
+  &quot;&quot;
+)</expression>
+    </formulas>
+    <formulas>
+        <name>fOnboardingFailingAccountLink</name>
+        <dataType>String</dataType>
+        <expression>{!varFailingOnboardingAccountsMessage} &amp;
+IF(
+  NOT(ISPICKVAL({!Loop_Over_Accounts.Novidea_HPC__Status__c}, &quot;Active&quot;)),
+  BR() &amp; &quot;/&quot; &amp; {!Loop_Over_Accounts.Id} &amp; &quot; - &quot; &amp; {!Loop_Over_Accounts.Name},
+  &quot;&quot;
+)</expression>
+    </formulas>
+    <formulas>
+        <name>fSanctionFailingAccountLink</name>
+        <dataType>String</dataType>
+        <expression>IF(
+  NOT(
+    OR(
+      ISPICKVAL({!Loop_Over_Accounts.Sanction_Status__c}, &quot;Green&quot;),
+      ISPICKVAL({!Loop_Over_Accounts.Sanction_Status__c}, &quot;Compliance Approved&quot;)
+    )
+  ),
+  BR() &amp;  LEFT({!$Api.Partner_Server_URL_260}, FIND(&apos;/services&apos;, {!$Api.Partner_Server_URL_260})) 
+,
+  &quot;&quot;
+)</expression>
+    </formulas>
+    <formulas>
+        <name>fSanctionsErrorMessage</name>
+        <dataType>String</dataType>
+        <expression>IF(
+  {!varHasSanctionError},
+  BR() &amp; BR() &amp;
+  &quot;• Accounts failing Sanctions check:&quot; &amp; BR() &amp;
+  {!varFailingSanctionAccountsMessage},
+  &quot;&quot;
+)</expression>
+    </formulas>
+    <interviewLabel>Policy - Before Update - Sanctions Check {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Policy - Before Update - Sanctions Check</label>
+    <loops>
+        <name>Loop_Over_Accounts</name>
+        <label>Loop Over Accounts</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <collectionReference>colAccounts</collectionReference>
+        <iterationOrder>Asc</iterationOrder>
+        <nextValueConnector>
+            <targetReference>Is_Account_Fully_Onboarded</targetReference>
+        </nextValueConnector>
+    </loops>
+    <loops>
+        <name>Loop_Over_Associated_Parties</name>
+        <label>Loop Over Associated Parties</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <collectionReference>colAssociatedParties</collectionReference>
+        <iterationOrder>Asc</iterationOrder>
+        <nextValueConnector>
+            <targetReference>Add_Account_Ids_To_Collection</targetReference>
+        </nextValueConnector>
+        <noMoreValuesConnector>
+            <targetReference>Get_All_Accounts</targetReference>
+        </noMoreValuesConnector>
+    </loops>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <name>Get_Active_Account_Legal_Entity</name>
+        <label>Get Active Account–Legal Entity</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Loop_Over_Accounts</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>NBU__Account__c</field>
+            <operator>In</operator>
+            <value>
+                <elementReference>colAccountIds</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>NBU__Is_Active__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </filters>
+        <object>NBU__Account_Legal_Entity__c</object>
+        <outputReference>colActiveAccountLegalEntities</outputReference>
+        <queriedFields>Id</queriedFields>
+        <queriedFields>NBU__Account__c</queriedFields>
+    </recordLookups>
+    <recordLookups>
+        <name>Get_All_Accounts</name>
+        <label>Get All Accounts</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Get_Active_Account_Legal_Entity</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>In</operator>
+            <value>
+                <elementReference>colAccountIds</elementReference>
+            </value>
+        </filters>
+        <object>Account</object>
+        <outputReference>colAccounts</outputReference>
+        <queriedFields>Id</queriedFields>
+        <queriedFields>Novidea_HPC__Status__c</queriedFields>
+        <queriedFields>Sanction_Status__c</queriedFields>
+        <queriedFields>Name</queriedFields>
+    </recordLookups>
+    <recordLookups>
+        <name>Get_All_Associated_Parties</name>
+        <label>Get All Associated Parties</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Loop_Over_Associated_Parties</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Novidea_HPC__Policy__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </filters>
+        <object>Novidea_HPC__Account_Risk__c</object>
+        <outputReference>colAssociatedParties</outputReference>
+        <queriedFields>Id</queriedFields>
+        <queriedFields>Novidea_HPC__Account__c</queriedFields>
+    </recordLookups>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Validate_Sanction_Status</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Novidea_HPC__Status__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Signed-down</stringValue>
+            </value>
+        </filters>
+        <object>Novidea_HPC__Policy__c</object>
+        <recordTriggerType>Update</recordTriggerType>
+        <triggerType>RecordBeforeSave</triggerType>
+    </start>
+    <status>Draft</status>
+    <variables>
+        <name>colAccountIds</name>
+        <dataType>String</dataType>
+        <isCollection>true</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <name>colAccounts</name>
+        <dataType>SObject</dataType>
+        <isCollection>true</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <objectType>Account</objectType>
+    </variables>
+    <variables>
+        <name>colActiveAccountLegalEntities</name>
+        <dataType>SObject</dataType>
+        <isCollection>true</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <objectType>NBU__Account_Legal_Entity__c</objectType>
+    </variables>
+    <variables>
+        <name>colAssociatedParties</name>
+        <dataType>SObject</dataType>
+        <isCollection>true</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <objectType>Novidea_HPC__Account_Risk__c</objectType>
+    </variables>
+    <variables>
+        <name>currentItem_Filter_Legal_Entities</name>
+        <dataType>SObject</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <objectType>NBU__Account_Legal_Entity__c</objectType>
+    </variables>
+    <variables>
+        <name>varFailingLegalEntityAccountsMessage</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <name>varFailingOnboardingAccountsMessage</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <name>varFailingSanctionAccountsMessage</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <name>varFinalErrorMessage</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <value>
+            <stringValue>Validation Failed: Please resolve the following issues before progressing:</stringValue>
+        </value>
+    </variables>
+    <variables>
+        <name>varHasLegalEntityError</name>
+        <dataType>Boolean</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <value>
+            <booleanValue>false</booleanValue>
+        </value>
+    </variables>
+    <variables>
+        <name>varHasOnboardingError</name>
+        <dataType>Boolean</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <value>
+            <booleanValue>false</booleanValue>
+        </value>
+    </variables>
+    <variables>
+        <name>varHasSanctionError</name>
+        <dataType>Boolean</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <value>
+            <booleanValue>false</booleanValue>
+        </value>
+    </variables>
+</Flow>

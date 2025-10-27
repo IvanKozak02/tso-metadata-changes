@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Type --></label>
+    <name>Type__c</name>
+    <picklistValues>
+        <masterLabel>Balcony</masterLabel>
+        <translation><!-- Balcony --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Deck</masterLabel>
+        <translation><!-- Deck --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Patio</masterLabel>
+        <translation><!-- Patio --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Porch</masterLabel>
+        <translation><!-- Porch --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

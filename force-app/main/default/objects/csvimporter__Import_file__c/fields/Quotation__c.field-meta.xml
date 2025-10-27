@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Quotation__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>TSO-2288</description>
+    <label>Quotation</label>
+    <referenceTo>Novidea_HPC__Application__c</referenceTo>
+    <relationshipLabel>Import files</relationshipLabel>
+    <relationshipName>Import_files</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

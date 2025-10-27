@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CheckLossNameForIsSCAP</fullName>
+    <active>true</active>
+    <description>f-PBI85593-HIBLADO-898-HIBL-2318_Ability_to_capture_SCAP_at_claim_level</description>
+    <errorConditionFormula>AND(
+$Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+Is_SCAP__c = TRUE,
+ISBLANK(Novidea_HPC__Loss_Name__c) 
+)</errorConditionFormula>
+    <errorMessage>(DEPRECATED) As SCAP is applicable, the Loss name should not be left blank</errorMessage>
+</ValidationRule>

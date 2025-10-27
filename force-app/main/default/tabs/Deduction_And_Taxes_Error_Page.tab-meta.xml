@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomTab xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Created by Lightning App Builder</description>
+    <flexiPage>Deduction_And_Taxes_Error_Page</flexiPage>
+    <label>Deduction And Taxes Error Page</label>
+    <motif>Custom49: CD/DVD</motif>
+</CustomTab>

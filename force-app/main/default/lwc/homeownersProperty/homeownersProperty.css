@@ -1,0 +1,267 @@
+.slds-box {
+    border: 1px solid #d8dde6;
+    border-radius: 0.25rem;
+    padding: 1rem;
+    background-color: #ffffff;
+}
+
+.slds-m-bottom_small {
+    margin-bottom: 0.75rem;
+}
+
+.slds-m-bottom_medium {
+    margin-bottom: 1rem;
+}
+
+.slds-m-top_medium {
+    margin-top: 1rem;
+}
+
+.slds-p-horizontal_medium {
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+/* Delete icon styling to match commercial property */
+.delete-icon {
+    background-color: white !important;
+    border-color: #dddbda !important;
+    color: #0070d2 !important;
+    --slds-c-button-color-background: white !important;
+    --slds-c-button-color-border: #dddbda !important;
+}
+
+.delete-icon:hover,
+.delete-icon:focus {
+    background-color: white !important;
+    border-color: #dddbda !important;
+    color: #0070d2 !important;
+    --slds-c-button-color-background: white !important;
+    --slds-c-button-color-border: #dddbda !important;
+}
+
+.delete-icon:focus {
+    box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px #0070d2 !important;
+}
+
+/* Force dark blue icon on white background */
+.delete-icon lightning-primitive-icon svg,
+.delete-icon lightning-icon svg,
+.delete-icon .slds-button__icon svg {
+    fill: #0070d2 !important;
+}
+
+.delete-icon:hover lightning-primitive-icon svg,
+.delete-icon:hover lightning-icon svg,
+.delete-icon:hover .slds-button__icon svg,
+.delete-icon:focus lightning-primitive-icon svg,
+.delete-icon:focus lightning-icon svg,
+.delete-icon:focus .slds-button__icon svg {
+    fill: #0070d2 !important;
+}
+
+/* Override SLDS icon color custom properties */
+.delete-icon {
+    --slds-c-icon-color-foreground: #0070d2 !important;
+    --slds-c-icon-color-foreground-default: #0070d2 !important;
+}
+
+.delete-icon:hover,
+.delete-icon:focus {
+    --slds-c-icon-color-foreground: #0070d2 !important;
+    --slds-c-icon-color-foreground-default: #0070d2 !important;
+}
+
+/* Record Header with inline delete button - match commercial property styling */
+.record-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    background-color: #f3f3f3;
+    border-left: 4px solid #0176d3;
+    padding: 0.75rem 1rem;
+    margin-bottom: 1rem;
+    font-weight: bold;
+    font-size: 1.125rem;
+    color: #080707;
+}
+
+.record-header span {
+    flex-grow: 1;
+}
+
+.record-header .delete-icon {
+    flex-shrink: 0;
+    margin-left: 0.5rem;
+}
+
+/* Custom accordion section styling */
+.custom-accordion-section {
+    margin-bottom: 1rem;
+}
+
+/* Add button container styling */
+.add-button-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 1rem;
+}
+
+.add-new-button {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+/* Validation error styling - match commercial property */
+/* Lightning Input error styling with proper SLDS tokens */
+/* Field error styling using SLDS classes (matching commercial property approach) */
+lightning-input.field-error,
+lightning-input.slds-has-error {
+    --slds-c-input-color-border: #c23934 !important;
+    --slds-c-input-color-border-focus: #c23934 !important;
+    --slds-c-input-sizing-border: 2px !important;
+    --slds-c-input-shadow-focus: 0 0 0 1px #c23934 inset, 0 0 0 4px rgba(194, 57, 52, 0.25) !important;
+    --slds-c-input-color-background: #ffffff !important;
+    --slds-c-input-radius-border: 0.25rem !important;
+}
+
+/* Lightning Combobox error styling with proper SLDS tokens */
+lightning-combobox.field-error,
+lightning-combobox.slds-has-error {
+    --slds-c-combobox-color-border: #c23934 !important;
+    --slds-c-combobox-color-border-focus: #c23934 !important;
+    --slds-c-combobox-sizing-border: 2px !important;
+    --slds-c-combobox-shadow-focus: 0 0 0 1px #c23934 inset, 0 0 0 4px rgba(194, 57, 52, 0.25) !important;
+    --slds-c-combobox-color-background: #ffffff !important;
+    --slds-c-combobox-radius-border: 0.25rem !important;
+}
+
+/* Direct element targeting with maximum specificity */
+:host .field-error input,
+:host .field-error .slds-input,
+:host .field-error .slds-combobox__input,
+:host .field-error .slds-select,
+c-homeowners-property .field-error input,
+c-homeowners-property .field-error .slds-input,
+c-homeowners-property .field-error .slds-combobox__input,
+c-homeowners-property .field-error .slds-select {
+    border: 3px solid #c23934 !important;
+    border-radius: 0.25rem !important;
+    box-shadow: 0 0 0 1px #c23934, 0 0 0 4px rgba(194, 57, 52, 0.25) !important;
+}
+
+/* Error message styling - comprehensive targeting */
+.error-message-field {
+    color: #c23934 !important;
+    background-color: #fef7f7 !important;
+    border-left: 4px solid #c23934 !important;
+    font-size: 0.75rem !important;
+    font-weight: 700 !important;
+    padding: 0.25rem 0.5rem !important;
+    display: block !important;
+    line-height: 1.25 !important;
+    border-radius: 0.25rem !important;
+}
+
+/* Standard Salesforce validation text styling using CSS custom properties */
+.error-message-field,
+div.error-message-field,
+:host .error-message-field,
+c-homeowners-property .error-message-field {
+    color: #c23934 !important;
+    font-size: 0.75rem !important;
+    display: block !important;
+}
+
+/* Card footer styling to match commercial property */
+.slds-card__footer {
+    background-color: #f3f3f3;
+    border-top: 1px solid #dddbda;
+    padding: 1rem;
+}
+
+/* Toggle Label Positioning - Centered */
+.toggle-with-label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.125rem;
+    margin-bottom: 0.75rem;
+    text-align: center;
+    min-width: 100px;
+    width: 100%;
+}
+
+.toggle-label-above {
+    font-size: 0.75rem;
+    font-weight: 400;
+    color: #3e3e3c;
+    margin: 0 0 0.125rem 0;
+    display: block;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Ensure toggle internal spacing remains unchanged */
+.toggle-with-label lightning-input[type="toggle"] {
+    margin-bottom: 0 !important;
+}
+
+/* Section styling with white background */
+.slds-section {
+    border: 1px solid #dddbda;
+    border-radius: 0.25rem;
+    margin-bottom: 0.75rem;
+    background-color: #ffffff;
+}
+
+.slds-section__title {
+    background-color: #f8f8f8;
+    padding: 0.75rem 1rem;
+    margin: 0;
+    border-bottom: 1px solid #dddbda;
+}
+
+.slds-section__content {
+    padding: 1rem;
+    background-color: #ffffff;
+}
+
+/* Accordion content white background */
+.slds-accordion__content {
+    padding: 1rem;
+    background-color: #ffffff;
+}
+
+/* Override any SLDS theme backgrounds for nested accordions */
+lightning-accordion {
+    --slds-c-accordion-color-background: #ffffff !important;
+    --slds-c-accordion-section-color-background: #ffffff !important;
+    --slds-c-accordion-summary-color-background: #ffffff !important;
+    --slds-c-accordion-content-color-background: #ffffff !important;
+}
+
+.slds-accordion__section {
+    background-color: #ffffff !important;
+}
+
+.slds-accordion__summary {
+    background-color: #ffffff !important;
+}
+
+.slds-accordion__content {
+    background-color: #ffffff !important;
+}
+
+/* Form row styling with white background */
+.form-row {
+    margin-bottom: 1rem;
+    padding: 1rem;
+    background-color: #ffffff;
+    border: 1px solid #dddbda;
+    border-radius: 0.25rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}

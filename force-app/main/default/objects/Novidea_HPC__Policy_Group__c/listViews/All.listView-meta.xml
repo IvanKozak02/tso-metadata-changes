@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All</fullName>
+    <columns>NAME</columns>
+    <columns>Novidea_HPC__Policy_Header__c</columns>
+    <columns>Novidea_HPC__Previous_Policy_Group__c</columns>
+    <columns>Novidea_HPC__Application__c</columns>
+    <columns>Novidea_HPC__Source__c</columns>
+    <filterScope>Everything</filterScope>
+    <label>All</label>
+</ListView>

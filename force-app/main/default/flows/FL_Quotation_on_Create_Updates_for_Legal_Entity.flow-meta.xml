@@ -1,0 +1,336 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>59.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <name>Assign_Curr_Legal_Entity</name>
+        <label>Assign Curr Legal Entity</label>
+        <locationX>842</locationX>
+        <locationY>1043</locationY>
+        <assignmentItems>
+            <assignToReference>var_Curr_Legal_Entity</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Get_Parent_Account</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <isGoTo>true</isGoTo>
+            <targetReference>Check_Legal_Entity_Type</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_Legal_Entity</name>
+        <label>Assign Legal Entity</label>
+        <locationX>710</locationX>
+        <locationY>611</locationY>
+        <assignmentItems>
+            <assignToReference>var_Curr_Legal_Entity</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Record.Novidea_HPC__Legal_Entity__r</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Check_Legal_Entity_Type</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_Params</name>
+        <label>Assign Params</label>
+        <locationX>578</locationX>
+        <locationY>1043</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.OwnerId</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Get_Legal_Entity_Queue.Id</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>$Record.Novidea_Vanilla_Division_Code__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Record.Novidea_HPC__Legal_Entity__r.Division_Code__c</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>$Record.Novidea_HPC__Broker_In_Carrier__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Get_Broker_Number.Id</elementReference>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <customErrors>
+        <description>Notify the user no Broker Number record was found for Legal Entity.</description>
+        <name>No_Broker_Number_for_Legal_Entity</name>
+        <label>No Broker Number for Legal Entity</label>
+        <locationX>314</locationX>
+        <locationY>1043</locationY>
+        <customErrorMessages>
+            <errorMessage>No relevant Broker Number was found for the Legal Entity.
+Please contact system admin.</errorMessage>
+            <isFieldError>false</isFieldError>
+        </customErrorMessages>
+    </customErrors>
+    <customErrors>
+        <description>Notify the user no Queue record was found for Legal Entity.</description>
+        <name>No_Queue_for_Legal_Entity</name>
+        <label>No Queue for Legal Entity</label>
+        <locationX>50</locationX>
+        <locationY>611</locationY>
+        <customErrorMessages>
+            <errorMessage>No relevant Queue was found for the Legal Entity.
+Please contact system admin.</errorMessage>
+            <isFieldError>false</isFieldError>
+        </customErrorMessages>
+    </customErrors>
+    <decisions>
+        <name>Check_Fetched_Broker_Number</name>
+        <label>Check Fetched Broker Number</label>
+        <locationX>446</locationX>
+        <locationY>935</locationY>
+        <defaultConnector>
+            <targetReference>Assign_Params</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>No_Broker_Number_Fetched</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Get_Broker_Number.Id</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>No_Broker_Number_for_Legal_Entity</targetReference>
+            </connector>
+            <label>No Broker Number Fetched</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Check_Fetched_Queue</name>
+        <label>Check Fetched Queue</label>
+        <locationX>380</locationX>
+        <locationY>503</locationY>
+        <defaultConnector>
+            <targetReference>Assign_Legal_Entity</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>No_Queue_Fetched</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Get_Legal_Entity_Queue.Id</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>No_Queue_for_Legal_Entity</targetReference>
+            </connector>
+            <label>No Queue Fetched</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Check_Legal_Entity_Exist</name>
+        <label>Check Legal Entity Exist</label>
+        <locationX>875</locationX>
+        <locationY>287</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Legal_Entity_NOT_Null</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Novidea_HPC__Legal_Entity__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Get_Legal_Entity_Queue</targetReference>
+            </connector>
+            <label>Legal Entity NOT Null</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Check_Legal_Entity_Type</name>
+        <label>Check Legal Entity Type</label>
+        <locationX>710</locationX>
+        <locationY>719</locationY>
+        <defaultConnector>
+            <targetReference>Check_Parent_Account</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>NOT Division</defaultConnectorLabel>
+        <rules>
+            <name>Division</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>var_Curr_Legal_Entity.Legal_Entity_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Level 4 - Division</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Get_Broker_Number</targetReference>
+            </connector>
+            <label>Division</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Check_Parent_Account</name>
+        <label>Check Parent Account</label>
+        <locationX>974</locationX>
+        <locationY>827</locationY>
+        <defaultConnector>
+            <isGoTo>true</isGoTo>
+            <targetReference>No_Broker_Number_for_Legal_Entity</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>NO Parent Account</defaultConnectorLabel>
+        <rules>
+            <name>Parent_Account_Exist</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>var_Curr_Legal_Entity.ParentId</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Get_Parent_Account</targetReference>
+            </connector>
+            <label>Parent Account Exist</label>
+        </rules>
+    </decisions>
+    <description>We use this to update values on a Quotation related to it&apos;s Legal Entity selected from a LWC on creation.
+[04/03/2024][LINDA]: Change config trigger to &apos;A record is created or updated
+[02/04/2024][LINDA]: Move entrance criteria condition to the canvan
+[06/06/2024][LINDA]: Assign Broker Number per Division
+[06/06/2024][LINDA]: Update Check for Legal Entity
+[16/06/2024][LINDA]: Get Broker Number following Legal Entity Name</description>
+    <environments>Default</environments>
+    <formulas>
+        <description>HIBL-2899. Transforms the name of the queue to the developer name.</description>
+        <name>f_text_queue_api_name</name>
+        <dataType>String</dataType>
+        <expression>SUBSTITUTE({!$Record.Novidea_HPC__Legal_Entity__r.Name},&apos; &apos;,&apos;_&apos;)</expression>
+    </formulas>
+    <interviewLabel>FL Quotation on Create - Updates for Legal Entity {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>FL Quotation on Create - Updates for Legal Entity</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <name>Get_Broker_Number</name>
+        <label>Get Broker Number</label>
+        <locationX>446</locationX>
+        <locationY>827</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Check_Fetched_Broker_Number</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Name</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>var_Curr_Legal_Entity.Name</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>Novidea_HPC__Broker_Number__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <description>Get the relevant Queue by Legal Entity Name.</description>
+        <name>Get_Legal_Entity_Queue</name>
+        <label>Get Legal Entity Queue</label>
+        <locationX>380</locationX>
+        <locationY>395</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Check_Fetched_Queue</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Type</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Queue</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>DeveloperName</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>f_text_queue_api_name</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>Group</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <name>Get_Parent_Account</name>
+        <label>Get Parent Account</label>
+        <locationX>842</locationX>
+        <locationY>935</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Assign_Curr_Legal_Entity</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>var_Curr_Legal_Entity.ParentId</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>Account</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <start>
+        <locationX>749</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Check_Legal_Entity_Exist</targetReference>
+        </connector>
+        <object>Novidea_HPC__Application__c</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordBeforeSave</triggerType>
+    </start>
+    <status>Obsolete</status>
+    <variables>
+        <name>var_Curr_Legal_Entity</name>
+        <dataType>SObject</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <objectType>Account</objectType>
+    </variables>
+</Flow>

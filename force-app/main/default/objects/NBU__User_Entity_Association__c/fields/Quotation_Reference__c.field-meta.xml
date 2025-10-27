@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Quotation_Reference__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>f-PBI90010-HIBLADO-1144-HIBL-2852-Adding_Howden_staff_to_a_Quote_Policy_and_defining_the_role_they_have_on_said_Quote_Policy</description>
+    <label>Quotation Reference</label>
+    <referenceTo>Novidea_HPC__Application__c</referenceTo>
+    <relationshipLabel>User Entity Associations</relationshipLabel>
+    <relationshipName>User_Associations</relationshipName>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

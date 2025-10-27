@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Primary Endorsement Reason --></label>
+    <name>Primary_Reason_InitiatedBy_Type_Based__c</name>
+    <picklistValues>
+        <masterLabel>Better Terms Elsewhere</masterLabel>
+        <translation><!-- Better Terms Elsewhere --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Carrier Unsuitable</masterLabel>
+        <translation><!-- Carrier Unsuitable --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ceased Trading</masterLabel>
+        <translation><!-- Ceased Trading --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Change of Appetite</masterLabel>
+        <translation><!-- Change of Appetite --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Claims Service</masterLabel>
+        <translation><!-- Claims Service --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Client Acquired / Merged</masterLabel>
+        <translation><!-- Client Acquired / Merged --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cover No Longer Required</masterLabel>
+        <translation><!-- Cover No Longer Required --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lack of Reinsurance Capacity</masterLabel>
+        <translation><!-- Lack of Reinsurance Capacity --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Non-Payment</masterLabel>
+        <translation><!-- Non-Payment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Outside of LTA Provisions</masterLabel>
+        <translation><!-- Outside of LTA Provisions --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Outside of Our Appetite</masterLabel>
+        <translation><!-- Outside of Our Appetite --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Poor Service / Complaint</masterLabel>
+        <translation><!-- Poor Service / Complaint --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Product Cancelled Within Cooling Off Period</masterLabel>
+        <translation><!-- Product Cancelled Within Cooling Off Period --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Product Unsuitable / Misunderstood</masterLabel>
+        <translation><!-- Product Unsuitable / Misunderstood --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Run Out of Capacity</masterLabel>
+        <translation><!-- Run Out of Capacity --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Subjectivities / Warranties</masterLabel>
+        <translation><!-- Subjectivities / Warranties --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

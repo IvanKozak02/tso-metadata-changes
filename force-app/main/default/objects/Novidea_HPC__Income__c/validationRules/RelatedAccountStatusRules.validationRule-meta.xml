@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>RelatedAccountStatusRules</fullName>
+    <active>true</active>
+    <description>HIBL-108|HIBL-735 requirement 9 prevents changing Is Approved to True based on related Accounts status</description>
+    <errorConditionFormula>AND(
+$Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+ISCHANGED(Related_Account_Status_Validation_Contrl__c),
+Related_Account_Status_Validation_Contrl__c = True
+)</errorConditionFormula>
+    <errorMessage>This action cannot be performed. Check the related Account’s Status.</errorMessage>
+</ValidationRule>

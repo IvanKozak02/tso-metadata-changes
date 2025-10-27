@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathAssistant xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <entityName>nclaim__Claim_Movement__c</entityName>
+    <fieldName>nclaim__Status__c</fieldName>
+    <masterLabel>Claim Movement Status</masterLabel>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;&lt;strong style=&quot;font-size: 13px;&quot;&gt;How to Handle Failed Messages?&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;For claim info errors:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Update claim info and generate a message from the original movement for failed bureaus.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;For financial/qualifier errors:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;If contra is needed:&lt;ul&gt;&lt;li&gt;Contra the statistic.&lt;/li&gt;&lt;li&gt;If all bureaus failed, create a new movement with correct data and generate a message.&lt;/li&gt;&lt;li&gt;If some bureaus failed, delete successful messages, create a new movement, and generate the message.&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;li&gt;If contra and replace is needed:&lt;ul&gt;&lt;li&gt;Contra and Replace the statistic.&lt;/li&gt;&lt;li&gt;If all bureaus failed, generate a message with replacement transactions for failed bureaus.&lt;/li&gt;&lt;li&gt;If some bureaus failed, replace successful messages and generate the message.&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;If some bureaus have signed messages, handle manually via CLASS/CASA.&lt;/p&gt;</info>
+        <picklistValueName>In Progress</picklistValueName>
+    </pathAssistantSteps>
+    <recordTypeName>__MASTER__</recordTypeName>
+</PathAssistant>

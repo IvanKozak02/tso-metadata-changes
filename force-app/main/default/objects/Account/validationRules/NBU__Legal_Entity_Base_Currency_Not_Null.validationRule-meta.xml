@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NBU__Legal_Entity_Base_Currency_Not_Null</fullName>
+    <active>false</active>
+    <description>Base currency should be populated on each account defined as legal entity.</description>
+    <errorConditionFormula>And($RecordType.Name = &quot;Legal Entity&quot;, ISBLANK(TEXT(NBU__Legal_Entity_Base_Currency__c)))</errorConditionFormula>
+    <errorMessage>NBU__Legal_Entity_Base_Currency__c field is required on Legal Entity account</errorMessage>
+</ValidationRule>

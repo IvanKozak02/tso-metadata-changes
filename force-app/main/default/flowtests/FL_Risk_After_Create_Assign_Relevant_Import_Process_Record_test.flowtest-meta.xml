@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FlowTest xmlns="http://soap.sforce.com/2006/04/metadata">
+    <flowApiName>FL_Risk_After_Create_Assign_Relevant_Import_Process_Record</flowApiName>
+    <label>New Risk from Quotaiton</label>
+    <testPoints>
+        <elementApiName>Start</elementApiName>
+        <parameters>
+            <leftValueReference>$Record</leftValueReference>
+            <type>InputTriggeringRecordInitial</type>
+            <value>
+                <sobjectValue>{&quot;CurrencyIsoCode&quot;:&quot;GBP&quot;,&quot;Novidea_HPC__Affects_Renewal__c&quot;:true,&quot;Novidea_HPC__Agency_Fee_Currency__c&quot;:&quot;GBP&quot;,&quot;Novidea_HPC__Application__c&quot;:&quot;a1YPu000001s3Q9MAI&quot;,&quot;Novidea_HPC__Apportionment__c&quot;:100,&quot;Novidea_HPC__Close_Probebility__c&quot;:&quot;None&quot;,&quot;Novidea_HPC__Commission_Amount__c&quot;:0,&quot;Novidea_HPC__Commission_Currency__c&quot;:&quot;GBP&quot;,&quot;Novidea_HPC__Commission_Targrt__c&quot;:&quot;Premium&quot;,&quot;Novidea_HPC__Coverages_Created__c&quot;:false,&quot;Novidea_HPC__Current_Agency_Fees__c&quot;:0,&quot;Novidea_HPC__Does_the_Driving_Licence_Revoked_for_Any__c&quot;:false,&quot;Novidea_HPC__Employers_Liability__c&quot;:false,&quot;Novidea_HPC__Expected_Commission_Amount__c&quot;:0,&quot;Novidea_HPC__Expected_Premium__c&quot;:0,&quot;Novidea_HPC__Fee_Amount__c&quot;:0,&quot;Novidea_HPC__Fee_Currency__c&quot;:&quot;GBP&quot;,&quot;Novidea_HPC__Have_Been_Convicted_or_Blaimed_on_Proper__c&quot;:false,&quot;Novidea_HPC__Is_Authorized_Business_Owner__c&quot;:false,&quot;Novidea_HPC__Is_Car_Alarm_Night_operated__c&quot;:false,&quot;Novidea_HPC__Is_Car_With_Cargo_Box__c&quot;:false,&quot;Novidea_HPC__Is_Dwelling_Detached__c&quot;:false,&quot;Novidea_HPC__Is_Electric_Accessories_Included__c&quot;:false,&quot;Novidea_HPC__Is_Lost__c&quot;:false,&quot;Novidea_HPC__Is_Part_Of_Combined__c&quot;:false,&quot;Novidea_HPC__Is_Property_Occupied__c&quot;:false,&quot;Novidea_HPC__Is_Special_Equipment_Includes_Disabeled__c&quot;:false,&quot;Novidea_HPC__Is_The_Youngest_Driver_The_Main_Driver__c&quot;:false,&quot;Novidea_HPC__Is_There_at_least_one_Airbag__c&quot;:false,&quot;Novidea_HPC__Is_Vehicle_Used_for_Owner_occupation__c&quot;:false,&quot;Novidea_HPC__Liability_Limit_Currency__c&quot;:&quot;GBP&quot;,&quot;Novidea_HPC__Lock_Flag__c&quot;:false,&quot;Novidea_HPC__Lower_Limit_of_Liability__c&quot;:0,&quot;Novidea_HPC__Optionality__c&quot;:&quot;Mandatory&quot;,&quot;Novidea_HPC__Order__c&quot;:&quot;100&quot;,&quot;Novidea_HPC__Premium_Currency__c&quot;:&quot;GBP&quot;,&quot;Novidea_HPC__Premium_Net__c&quot;:0,&quot;Novidea_HPC__Premium_Target__c&quot;:0,&quot;Novidea_HPC__Premium__c&quot;:&quot;22&quot;,&quot;Novidea_HPC__Product_Definition__c&quot;:&quot;a2nPv000000VHUPIA4&quot;,&quot;Novidea_HPC__Received_Copy__c&quot;:false,&quot;Novidea_HPC__Renewal__c&quot;:false,&quot;Novidea_HPC__Required_Policy_Type__c&quot;:&quot;New&quot;,&quot;Novidea_HPC__Risk_Location__c&quot;:&quot;UK&quot;,&quot;Novidea_HPC__Target_Agency_Fee__c&quot;:0,&quot;Novidea_HPC__Transaction_Type__c&quot;:&quot;New Business&quot;,&quot;Novidea_HPC__Use_Risk_Premiums__c&quot;:false,&quot;Novidea_HPC__Validation_Control__c&quot;:false,&quot;Novidea_HPC__interesting_In_All_Risks_on_Cameras__c&quot;:false,&quot;OwnerId&quot;:&quot;005Pu00000DIg9mIAD&quot;,&quot;Validation_Control_Delete__c&quot;:false}</sobjectValue>
+            </value>
+        </parameters>
+    </testPoints>
+    <testPoints>
+        <assertions>
+            <conditions>
+                <leftValueReference>var_ImportFile.Product__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <errorMessage>problem - no product</errorMessage>
+        </assertions>
+        <elementApiName>Finish</elementApiName>
+    </testPoints>
+</FlowTest>

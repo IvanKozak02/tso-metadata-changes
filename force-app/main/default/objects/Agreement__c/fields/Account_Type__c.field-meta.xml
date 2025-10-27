@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account_Type__c</fullName>
+    <description>f-PBI46878-HIBLADO-70-HIBL-136-Client_agreement_type_filter</description>
+    <label>Account Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Direct Consumer</fullName>
+                <default>false</default>
+                <label>Direct Consumer</label>
+            </value>
+            <value>
+                <fullName>Direct Commercial</fullName>
+                <default>false</default>
+                <label>Direct Commercial</label>
+            </value>
+            <value>
+                <fullName>Producing Intermediary</fullName>
+                <default>false</default>
+                <label>Producing Intermediary</label>
+            </value>
+            <value>
+                <fullName>Direct Reinsured</fullName>
+                <default>false</default>
+                <label>Direct Reinsured</label>
+            </value>
+            <value>
+                <fullName>TP Coverholder</fullName>
+                <default>false</default>
+                <label>TP Coverholder</label>
+            </value>
+            <value>
+                <fullName>Indirect Policyholder</fullName>
+                <default>false</default>
+                <label>Indirect Policyholder</label>
+            </value>
+            <value>
+                <fullName>Policy holder via Producing Intermediary</fullName>
+                <default>false</default>
+                <label>Policy holder via Producing Intermediary</label>
+            </value>
+            <value>
+                <fullName>Premium Invoice Party</fullName>
+                <default>false</default>
+                <label>Premium Invoice Party</label>
+            </value>
+            <value>
+                <fullName>Introducer</fullName>
+                <default>false</default>
+                <label>Introducer</label>
+            </value>
+            <value>
+                <fullName>Original Insured</fullName>
+                <default>false</default>
+                <label>Original Insured</label>
+            </value>
+            <value>
+                <fullName>First Party Coverholder</fullName>
+                <default>false</default>
+                <label>First Party Coverholder</label>
+            </value>
+            <value>
+                <fullName>Third Party Administrator</fullName>
+                <default>false</default>
+                <label>Third Party Administrator</label>
+            </value>
+            <value>
+                <fullName>TP Service Provider</fullName>
+                <default>false</default>
+                <label>TP Service Provider</label>
+            </value>
+            <value>
+                <fullName>Insurer Bureau</fullName>
+                <default>false</default>
+                <label>Insurer Bureau</label>
+            </value>
+            <value>
+                <fullName>Insurer Non Bureau</fullName>
+                <default>false</default>
+                <label>Insurer Non Bureau</label>
+            </value>
+            <value>
+                <fullName>Underwriting Agency Non Bureau</fullName>
+                <default>false</default>
+                <label>Underwriting Agency Non Bureau</label>
+            </value>
+            <value>
+                <fullName>Underwriting Agency Bureau</fullName>
+                <default>false</default>
+                <label>Underwriting Agency Bureau</label>
+            </value>
+            <value>
+                <fullName>Placing Broker</fullName>
+                <default>false</default>
+                <label>Placing Broker</label>
+            </value>
+            <value>
+                <fullName>Consortium</fullName>
+                <default>false</default>
+                <label>Consortium</label>
+            </value>
+            <value>
+                <fullName>Reinsurer Bureau</fullName>
+                <default>false</default>
+                <label>Reinsurer Bureau</label>
+            </value>
+            <value>
+                <fullName>Reinsurer Non Bureau</fullName>
+                <default>false</default>
+                <label>Reinsurer Non Bureau</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

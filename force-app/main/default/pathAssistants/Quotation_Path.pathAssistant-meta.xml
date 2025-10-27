@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathAssistant xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <entityName>Novidea_HPC__Application__c</entityName>
+    <fieldName>Novidea_HPC__Status__c</fieldName>
+    <masterLabel>Quotation Path</masterLabel>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;&lt;strong&gt;Congratulations!&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;A Policy record has been created. You should see it in the &amp;#39;Policies&amp;#39; tab.&lt;/p&gt;</info>
+        <picklistValueName>Accepted</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;In the case where the terms of the obtained quote(s) expired prior to being taken up, manually set the status of the Quotation record to ‘Quote Terms Expired’.&lt;/p&gt;</info>
+        <picklistValueName>Expired</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Novidea_Vanilla_Class_of_Business__c</fieldNames>
+        <fieldNames>Novidea_HPC__Effective_Date__c</fieldNames>
+        <fieldNames>Novidea_HPC__Expiration_Date__c</fieldNames>
+        <fieldNames>Novidea_HPC__Is_VRI__c</fieldNames>
+        <info>&lt;ol&gt;&lt;li&gt;Check the &lt;strong&gt;Is VRI&lt;/strong&gt; flag to verify whether the Quotation is a Non-Binding Indication or Very Rough Indication.&lt;/li&gt;&lt;li&gt;Enter Quotation and Required Policy Details information.&lt;/li&gt;&lt;li&gt;If the Quotation is part of a Policy Group select this from the &lt;strong&gt;Policy Group &lt;/strong&gt;field&lt;ol&gt;&lt;li&gt;Alternatively you can create a new Policy Group from the Action buttons&lt;/li&gt;&lt;/ol&gt;&lt;/li&gt;&lt;li&gt;Ensure that any relevant parties involved in the Quotation have been captured as Associated Parties (i.e. Additional Insureds etc.).&lt;/li&gt;&lt;li&gt;If Commission Sharing is needed, create a Commission Sharing record in the Quote-to-Bind tab&lt;/li&gt;&lt;li&gt;Capture Risk details and Subjectivities in the Risk Information tab&lt;/li&gt;&lt;li&gt;Capture Schedule information in the Schedules tab&lt;/li&gt;&lt;li&gt;Indicate where Quotes will be coming from by clicking &lt;strong&gt;Create RFQs&lt;/strong&gt; in the Quote to Bind tab&lt;/li&gt;&lt;/ol&gt;</info>
+        <picklistValueName>New</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;font-size: 13px;&quot;&gt;Enter Quote information against each Proposal record&lt;/span&gt;&lt;/li&gt;&lt;li&gt;Contact the Client to review the terms of each Proposal. This part of the process is carried out outside of the Novidea system. You can manually set the status of the Quotation record to ‘Issued to Prospect / Client’ to denote this step in the process.&lt;/li&gt;&lt;li&gt;Following the review of the received Proposals with the Client, it might be necessary to engage with Insurers again. Update the system accordingly.&lt;/li&gt;&lt;li&gt;Select relevant Proposal record(s) and click on the &amp;#39;Convert to Policy’ button.&lt;/li&gt;&lt;/ol&gt;</info>
+        <picklistValueName>Proposals evaluation</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;In the case where the obtained quote(s) were not accepted, manually set the status of the Quotation record to ‘NTU (Not Taken Up)’. Alternatively, the system will automatically update the status of any unconverted Quotation to ‘NTU (Not Taken Up)’ after 90 days from its Effective Date.&lt;/span&gt;&lt;/p&gt;</info>
+        <picklistValueName>Rejected</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;This Quotation has been referred. Please await approval before continuing with this Quotation record.&lt;/p&gt;</info>
+        <picklistValueName>Renewal</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>&lt;ol&gt;&lt;li&gt;Insurers have been contacted to request their quotes. Please note that this part of the process is carried out outside of the Novidea system.&lt;/li&gt;&lt;li&gt;Enter any additional information against each RFQ record.&lt;/li&gt;&lt;li&gt;Following the receipt of quotes from Insurers, select any relevant RFQ records to convert them into Proposals by clicking the &amp;#39;Proposal Received&amp;#39; button.&lt;/li&gt;&lt;li&gt;The selected RFQs have been converted into Proposals.&lt;/li&gt;&lt;li&gt;Following the conversion, the system will automatically update the Quotation status to &amp;#39;UW Responses Received’.&lt;/li&gt;&lt;li&gt;In the case where it was impossible to obtain quotes from Insurers, manually set the status of the Quotation record to ‘Unable to Provide Quote’.&lt;/li&gt;&lt;/ol&gt;</info>
+        <picklistValueName>Waiting Proposals</picklistValueName>
+    </pathAssistantSteps>
+    <recordTypeName>__MASTER__</recordTypeName>
+</PathAssistant>

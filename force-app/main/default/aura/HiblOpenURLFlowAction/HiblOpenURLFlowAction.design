@@ -1,0 +1,4 @@
+<design:component>
+	<design:attribute Description="Enter your URL address that you want open up" name="URL" label="Target URL" />
+    <design:attribute Description="Select the location of the redirect (e.g sametab/newwindow/newtab)" name="BrowserMode" label="Navigation option" />
+</design:component>

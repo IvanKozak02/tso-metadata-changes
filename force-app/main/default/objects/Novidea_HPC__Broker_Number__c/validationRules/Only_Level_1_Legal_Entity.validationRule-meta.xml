@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Only_Level_1_Legal_Entity</fullName>
+    <active>false</active>
+    <description>HIBL-4085</description>
+    <errorConditionFormula>AND($Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True ,
+NOT(ISBLANK(Novidea_HPC__Legal_Entity__c)),
+NOT(ISPICKVAL(Novidea_HPC__Legal_Entity__r.Legal_Entity_Type__c, &quot;Level 1 - Legal Entity&quot;))
+)</errorConditionFormula>
+    <errorDisplayField>Novidea_HPC__Legal_Entity__c</errorDisplayField>
+    <errorMessage>Only a Level 1 Legal Entity can be chosen</errorMessage>
+</ValidationRule>

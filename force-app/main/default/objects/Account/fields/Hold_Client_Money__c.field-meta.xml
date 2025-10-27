@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Hold_Client_Money__c</fullName>
+    <defaultValue>true</defaultValue>
+    <description>f-PBI64675-HIBLADO-1097-HIBL-2708-Flag_Permission_To_Hold_Client_Money</description>
+    <label>Hold Client Money</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

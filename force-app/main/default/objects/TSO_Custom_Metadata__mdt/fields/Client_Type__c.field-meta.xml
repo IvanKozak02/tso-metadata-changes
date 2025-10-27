@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Client_Type__c</fullName>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Client Type</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Direct Commercial</fullName>
+                <default>false</default>
+                <label>Direct Commercial</label>
+            </value>
+            <value>
+                <fullName>Direct Consumer</fullName>
+                <default>false</default>
+                <label>Direct Consumer</label>
+            </value>
+            <value>
+                <fullName>Direct Reinsured</fullName>
+                <default>false</default>
+                <label>Direct Reinsured</label>
+            </value>
+            <value>
+                <fullName>Indirect Policyholder</fullName>
+                <default>false</default>
+                <label>Indirect Policyholder</label>
+            </value>
+            <value>
+                <fullName>Original Insured</fullName>
+                <default>false</default>
+                <label>Original Insured</label>
+            </value>
+            <value>
+                <fullName>Policy holder via Producing Intermediary</fullName>
+                <default>false</default>
+                <label>Policy holder via Producing Intermediary</label>
+            </value>
+            <value>
+                <fullName>Premium Invoice Party</fullName>
+                <default>false</default>
+                <label>Premium Invoice Party</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

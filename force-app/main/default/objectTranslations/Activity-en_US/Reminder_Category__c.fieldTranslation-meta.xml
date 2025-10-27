@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Reminder Category --></label>
+    <name>Reminder_Category__c</name>
+    <picklistValues>
+        <masterLabel>Premium Adjustment</masterLabel>
+        <translation><!-- Premium Adjustment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Profit Commission</masterLabel>
+        <translation><!-- Profit Commission --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Subjectivity</masterLabel>
+        <translation><!-- Subjectivity --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Warranty</masterLabel>
+        <translation><!-- Warranty --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

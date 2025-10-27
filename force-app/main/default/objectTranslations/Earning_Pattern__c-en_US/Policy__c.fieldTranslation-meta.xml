@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Policy --></label>
+    <lookupFilter>
+        <errorMessage><!-- Only Binder Multi Section or Binder Section can be related to an Earning Pattern --></errorMessage>
+    </lookupFilter>
+    <name>Policy__c</name>
+    <relationshipLabel><!-- Earning Patterns --></relationshipLabel>
+</CustomFieldTranslation>

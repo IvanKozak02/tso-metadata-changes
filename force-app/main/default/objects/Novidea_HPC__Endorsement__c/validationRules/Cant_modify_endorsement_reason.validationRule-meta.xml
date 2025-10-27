@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cant_modify_endorsement_reason</fullName>
+    <active>true</active>
+    <description>f-PBI86959-HIBLADO-915-HIBL-2338-Create internal endorsement flag and generate unique reference number</description>
+    <errorConditionFormula>AND(
+$Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+  NOT(ISBLANK( PRIORVALUE(Novidea_HPC__Creation_Reason__c))),
+  ISCHANGED( Novidea_HPC__Creation_Reason__c )
+)</errorConditionFormula>
+    <errorDisplayField>Novidea_HPC__Creation_Reason__c</errorDisplayField>
+    <errorMessage>Endorsement Reason value can&apos;t be changed after record has been created.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Valuation 1 --></label>
+    <name>Valuation_1__c</name>
+    <picklistValues>
+        <masterLabel>Actual Cash Value</masterLabel>
+        <translation><!-- Actual Cash Value --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Agreed Amount</masterLabel>
+        <translation><!-- Agreed Amount --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Functional Replacement Cost</masterLabel>
+        <translation><!-- Functional Replacement Cost --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Guaranteed Replacement Cost</masterLabel>
+        <translation><!-- Guaranteed Replacement Cost --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Replacement Cost</masterLabel>
+        <translation><!-- Replacement Cost --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

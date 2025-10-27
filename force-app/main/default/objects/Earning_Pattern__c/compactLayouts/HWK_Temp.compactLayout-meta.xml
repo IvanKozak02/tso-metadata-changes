@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>HWK_Temp</fullName>
+    <fields>Name</fields>
+    <fields>Policy__c</fields>
+    <fields>Earning_Pattern_Type__c</fields>
+    <fields>OwnerId</fields>
+    <label>HWK_Temp</label>
+</CompactLayout>

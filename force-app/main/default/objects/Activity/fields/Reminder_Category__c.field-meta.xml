@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Reminder_Category__c</fullName>
+    <description>f-PBI76145-HIBLADO-1223-HIBL-3077-Reminder_Create_Tracking_Reminders_fields_and_initial_set_up</description>
+    <label>Reminder Category</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Subjectivity</fullName>
+                <default>false</default>
+                <label>Subjectivity</label>
+            </value>
+            <value>
+                <fullName>Warranty</fullName>
+                <default>false</default>
+                <label>Warranty</label>
+            </value>
+            <value>
+                <fullName>Profit Commission</fullName>
+                <default>false</default>
+                <label>Profit Commission</label>
+            </value>
+            <value>
+                <fullName>Premium Adjustment</fullName>
+                <default>false</default>
+                <label>Premium Adjustment</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

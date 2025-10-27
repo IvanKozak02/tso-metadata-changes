@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Multi_Section_Policy_Header_Risk</fullName>
+    <fields>Novidea_HPC__Product__c</fields>
+    <label>Multi Section Policy Header Risk</label>
+</CompactLayout>

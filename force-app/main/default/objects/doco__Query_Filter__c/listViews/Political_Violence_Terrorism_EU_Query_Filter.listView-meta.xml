@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Political_Violence_Terrorism_EU_Query_Filter</fullName>
+    <filterScope>Queue</filterScope>
+    <label>Political Violence / Terrorism (EU)</label>
+    <queue>Political_Violence_Terrorism_EU</queue>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

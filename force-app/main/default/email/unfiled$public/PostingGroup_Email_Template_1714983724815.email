@@ -1,0 +1,12 @@
+<html>
+<head>
+	<title></title>
+</head>
+<body style="height: auto; min-height: auto;"><span style="font-family:Arial,Helvetica,sans-serif;">Dear&nbsp;{{{NIBA__Posting_Group__c.IBA_Counterparty__c}}},<br />
+Re:&nbsp;{{{NIBA__Posting_Group__c.NIBA__Account__c}}}&nbsp;{{{NIBA__Posting_Group__c.Account_Ref__c}}}<br />
+<br />
+Please find attached our statement of account showing balances totalling&nbsp;{{{NIBA__Posting_Group__c.NIBA__Settlement_Currency__c}}}&nbsp;{{{NIBA__Posting_Group__c.Sum_of_Settlement_Amount__c}}}.<br />
+<br />
+Kind Regards,<br />
+IBA Team</span></body>
+</html>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CantSubmitWithoutUpdatingFields</fullName>
+    <active>true</active>
+    <description>HIBL-2345.</description>
+    <errorConditionFormula>AND (
+    $Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+    Business_Process_Name__c = &apos;Account Update Approval&apos;,
+    Record_Type_Name__c = &apos;Submit_Account_for_Update&apos;,
+    ISPICKVAL(NBPM__Status__c, &apos;Submitted for Approval&apos;),
+    Account_Update_Summary__c = &apos;&apos;
+)</errorConditionFormula>
+    <errorDisplayField>Status__c</errorDisplayField>
+    <errorMessage>Please update at least one field before submitting for approval.</errorMessage>
+</ValidationRule>

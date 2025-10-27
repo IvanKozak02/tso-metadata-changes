@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>BussinessEffectiveAndAgreedDateRules</fullName>
+    <active>false</active>
+    <description>HIBL-108|HIBL-735 Requirement 4 - Prevents adding Business Effective Date and Agreed Date based on Account Status</description>
+    <errorConditionFormula>AND(
+$Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+OR(
+$RecordType.DeveloperName = &quot;Business&quot;,
+$RecordType.DeveloperName = &quot;Third_Party&quot;,
+$RecordType.DeveloperName = &quot;Carrier&quot;
+),
+OR(
+TEXT(Novidea_HPC__Status__c) = &quot;Active&quot;,
+TEXT(Novidea_HPC__Status__c) = &quot;Qualified&quot;,
+TEXT(Novidea_HPC__Status__c) = &quot;Temporary approval&quot;,
+TEXT(Novidea_HPC__Status__c) = &quot;Temporary Qualified&quot;
+),
+OR(
+(ISBLANK(Novidea_HPC__Business_Effective_Date__c)),
+(ISBLANK(Novidea_HPC__Agreed_Date__c))
+)
+)</errorConditionFormula>
+    <errorMessage>This action cannot be performed as Business Effective Date and Agreed Date depends on the Account Status.</errorMessage>
+</ValidationRule>

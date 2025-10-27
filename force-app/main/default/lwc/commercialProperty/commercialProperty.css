@@ -1,0 +1,810 @@
+.custom-accordion-section {
+    margin-bottom: 1rem;
+}
+
+.sublocation-section {
+    background-color: #f3f3f3;
+    border: 1px solid #dddbda;
+    border-radius: 0.25rem;
+    margin-top: 1rem;
+}
+
+.sublocation-section .slds-accordion__summary {
+    background-color: #f8f8f8;
+    border-bottom: 1px solid #dddbda;
+}
+
+.slds-box_x-small {
+    padding: 0.75rem;
+    background-color: #fafaf9;
+    border: 1px solid #e5e5e5;
+}
+
+.slds-card__header .slds-media__figure {
+    margin-right: 0.75rem;
+}
+
+.slds-card__header .slds-card__header-title {
+    font-size: 1.125rem;
+    font-weight: 600;
+}
+
+/* Responsive grid adjustments */
+@media (max-width: 768px) {
+    .slds-col.slds-large-size_3-of-12,
+    .slds-col.slds-large-size_2-of-12,
+    .slds-col.slds-large-size_1-of-12 {
+        width: 100% !important;
+        flex: none;
+    }
+}
+
+/* Loading state overlay */
+.loading-overlay {
+    position: relative;
+}
+
+.loading-overlay lightning-spinner {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1000;
+}
+
+/* Error state styling */
+.error-message {
+    color: #c23934;
+    background-color: #fdf2f2;
+    border: 1px solid #fecaca;
+    border-radius: 0.375rem;
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+/* Add button container styling */
+.add-button-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 1rem;
+}
+
+/* Field styling */
+.field-container {
+    margin-bottom: 0.5rem;
+}
+
+/* Sublocation nested styling */
+.sublocation-container {
+    background-color: #f9f9f9;
+    border-left: 3px solid #1589ee;
+    padding-left: 1rem;
+    margin-top: 1rem;
+}
+
+/* Sublocation section styling */
+.slds-section {
+    border: 1px solid #dddbda;
+    border-radius: 0.25rem;
+    margin-bottom: 0.75rem;
+    background-color: #ffffff;
+}
+
+.slds-section__title {
+    background-color: #f8f8f8;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #dddbda;
+    font-weight: 600;
+    color: #3e3e3c;
+}
+
+.slds-section__content {
+    padding: 1rem;
+}
+
+.sublocation-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    padding: 0.5rem;
+    background-color: #f3f3f3;
+    border-radius: 0.25rem;
+}
+
+.sublocation-title {
+    font-weight: 600;
+    color: #3e3e3c;
+}
+
+/* Delete button positioning */
+.delete-button-container {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-top: 1.5rem;
+}
+
+/* Dark blue icon on white background delete button styling */
+.delete-icon {
+    background-color: white !important;
+    border-color: #dddbda !important;
+    color: #0070d2 !important;
+    --slds-c-button-color-background: white !important;
+    --slds-c-button-color-border: #dddbda !important;
+}
+
+.delete-icon:hover,
+.delete-icon:focus {
+    background-color: white !important;
+    border-color: #dddbda !important;
+    color: #0070d2 !important;
+    --slds-c-button-color-background: white !important;
+    --slds-c-button-color-border: #dddbda !important;
+}
+
+.delete-icon:focus {
+    box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px #0070d2 !important;
+}
+
+/* Force dark blue icon on white background - multiple selectors for better coverage */
+.delete-icon lightning-primitive-icon svg,
+.delete-icon lightning-icon svg,
+.delete-icon .slds-button__icon svg {
+    fill: #0070d2 !important;
+}
+
+.delete-icon:hover lightning-primitive-icon svg,
+.delete-icon:hover lightning-icon svg,
+.delete-icon:hover .slds-button__icon svg,
+.delete-icon:focus lightning-primitive-icon svg,
+.delete-icon:focus lightning-icon svg,
+.delete-icon:focus .slds-button__icon svg {
+    fill: #0070d2 !important;
+}
+
+/* Override SLDS icon color custom properties */
+.delete-icon {
+    --slds-c-icon-color-foreground: #0070d2 !important;
+    --slds-c-icon-color-foreground-default: #0070d2 !important;
+}
+
+.delete-icon:hover,
+.delete-icon:focus {
+    --slds-c-icon-color-foreground: #0070d2 !important;
+    --slds-c-icon-color-foreground-default: #0070d2 !important;
+}
+
+/* Add New button container spacing - removed duplicate rule, using main definition above */
+
+/* Add New button spacing */
+.add-new-button {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+/* Record header styling */
+.record-header {
+    background-color: #f3f3f3;
+    border-left: 4px solid #0176d3;
+    padding: 0.75rem 1rem;
+    margin-bottom: 1rem;
+    font-weight: bold;
+    font-size: 1.125rem;
+    color: #080707;
+}
+
+/* Toggle switch alignment fixes - label above toggle */
+/* Use CSS Grid to force vertical layout */
+:host lightning-input[type="toggle"],
+lightning-input[type="toggle"] {
+    display: grid !important;
+    grid-template-rows: auto auto !important;
+    grid-template-columns: 1fr !important;
+    gap: 0.5rem !important;
+    margin-bottom: 0.75rem !important;
+}
+
+/* Force the form element to use grid layout */
+lightning-input[type="toggle"] .slds-form-element {
+    display: grid !important;
+    grid-template-rows: auto auto !important;
+    grid-template-columns: 1fr !important;
+    gap: 0.5rem !important;
+}
+
+/* Toggle label positioned above toggle - Grid Row 1 */
+:host lightning-input[type="toggle"] .slds-form-element__label,
+lightning-input[type="toggle"] .slds-form-element__label {
+    grid-row: 1 !important;
+    grid-column: 1 !important;
+    display: block !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    font-weight: 400 !important;
+    font-size: 0.75rem !important;
+    line-height: 1.25 !important;
+    color: #3e3e3c !important;
+    text-align: left !important;
+    float: none !important;
+    position: static !important;
+}
+
+/* Toggle control positioned below the label - Grid Row 2 */
+:host lightning-input[type="toggle"] .slds-form-element__control,
+lightning-input[type="toggle"] .slds-form-element__control {
+    grid-row: 2 !important;
+    grid-column: 1 !important;
+    display: block !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    align-self: start !important;
+}
+
+/* Ensure consistent spacing for all form elements in grid */
+.slds-grid .slds-col lightning-input {
+    margin-bottom: 0.75rem;
+}
+
+/* Position the actual toggle switch */
+lightning-input[type="toggle"] .slds-checkbox_toggle {
+    margin: 0 !important;
+    display: flex !important;
+    justify-content: flex-start !important;
+}
+
+/* Remove any extra margins from toggle switch elements */
+lightning-input[type="toggle"] .slds-checkbox_toggle .slds-checkbox_faux {
+    margin: 0 !important;
+}
+
+/* Alternative selector in case the above doesn't work */
+c-commercial-property lightning-input[type="toggle"] {
+    margin-bottom: 0.75rem !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    text-align: left !important;
+}
+
+/* Additional targeting for toggle form structure */
+:host lightning-input[type="toggle"] .slds-form-element,
+lightning-input[type="toggle"] .slds-form-element {
+    display: block !important;
+}
+
+/* Force label to be on top */
+:host lightning-input[type="toggle"] .slds-form-element__label,
+lightning-input[type="toggle"] .slds-form-element__label {
+    display: block !important;
+    width: 100% !important;
+    margin-bottom: 0.5rem !important;
+}
+
+/* Force control to be below */
+:host lightning-input[type="toggle"] .slds-form-element__control,
+lightning-input[type="toggle"] .slds-form-element__control {
+    display: block !important;
+    width: 100% !important;
+}
+
+/* Override inline styles that might be applied */
+lightning-input[type="toggle"] {
+    --slds-c-checkbox-toggle-label-text-align: left !important;
+}
+
+/* Alternative approach - Force flexbox vertical layout */
+lightning-input[type="toggle"] .slds-form-element {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+}
+
+/* Ensure checkbox toggle uses vertical layout */
+lightning-input[type="toggle"] .slds-checkbox_toggle {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+}
+
+/* Force label to be first in flex order */
+lightning-input[type="toggle"] .slds-form-element__label {
+    order: 1 !important;
+    flex: 0 0 auto !important;
+}
+
+/* Force control to be second in flex order */
+lightning-input[type="toggle"] .slds-form-element__control {
+    order: 2 !important;
+    flex: 0 0 auto !important;
+}
+
+/* Override SLDS Grid system for toggles - Force vertical layout */
+.slds-grid .slds-col lightning-input[type="toggle"],
+.slds-grid lightning-input[type="toggle"],
+.slds-wrap lightning-input[type="toggle"] {
+    display: grid !important;
+    grid-template-rows: auto auto !important;
+    grid-template-columns: 1fr !important;
+    gap: 0.5rem !important;
+}
+
+/* Override SLDS grid flex behavior for toggle form elements */
+.slds-grid .slds-col lightning-input[type="toggle"] .slds-form-element,
+.slds-grid lightning-input[type="toggle"] .slds-form-element,
+.slds-wrap lightning-input[type="toggle"] .slds-form-element {
+    display: grid !important;
+    grid-template-rows: auto auto !important;
+    grid-template-columns: 1fr !important;
+    gap: 0.5rem !important;
+}
+
+/* Ensure SLDS grid doesn't interfere with toggle label positioning */
+.slds-grid .slds-col lightning-input[type="toggle"] .slds-form-element__label,
+.slds-grid lightning-input[type="toggle"] .slds-form-element__label {
+    grid-row: 1 !important;
+    grid-column: 1 !important;
+    width: 100% !important;
+    margin: 0 !important;
+    display: block !important;
+}
+
+/* Ensure SLDS grid doesn't interfere with toggle control positioning */
+.slds-grid .slds-col lightning-input[type="toggle"] .slds-form-element__control,
+.slds-grid lightning-input[type="toggle"] .slds-form-element__control {
+    grid-row: 2 !important;
+    grid-column: 1 !important;
+    width: 100% !important;
+    margin: 0 !important;
+    display: block !important;
+}
+
+/* Simple Toggle Label Positioning - Centered */
+.toggle-with-label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.125rem;
+    margin-bottom: 0.75rem;
+    text-align: center;
+}
+
+.toggle-label-above {
+    font-size: 0.75rem;
+    font-weight: 400;
+    color: #3e3e3c;
+    margin: 0 0 0.125rem 0;
+    display: block;
+    text-align: center;
+}
+
+/* Ensure toggle internal spacing remains unchanged */
+.toggle-with-label lightning-input[type="toggle"] {
+    margin-bottom: 0 !important;
+}
+
+/* Delete Button Positioning */
+.sublocation-delete-button {
+    margin-bottom: 1rem;
+    padding-top: 0.5rem;
+}
+
+.sublocation-delete-button .delete-icon {
+    margin-top: 0.25rem;
+}
+
+/* Record Header with inline delete button */
+.record-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.record-header span {
+    flex-grow: 1;
+}
+
+.record-header .delete-icon {
+    flex-shrink: 0;
+    margin-left: 0.5rem;
+}
+
+/* Validation error styling - Use proper SLDS CSS custom properties */
+
+/* Lightning Input error styling with proper SLDS tokens */
+lightning-input.field-error {
+    --slds-c-input-color-border: #c23934 !important;
+    --slds-c-input-color-border-focus: #c23934 !important;
+    --slds-c-input-sizing-border: 2px !important;
+    --slds-c-input-shadow-focus: 0 0 0 1px #c23934 inset, 0 0 0 4px rgba(194, 57, 52, 0.25) !important;
+    --slds-c-input-color-background: #ffffff !important;
+    --slds-c-input-radius-border: 0.25rem !important;
+}
+
+/* Lightning Combobox error styling with proper SLDS tokens */
+lightning-combobox.field-error {
+    --slds-c-combobox-color-border: #c23934 !important;
+    --slds-c-combobox-color-border-focus: #c23934 !important;
+    --slds-c-combobox-sizing-border: 2px !important;
+    --slds-c-combobox-shadow-focus: 0 0 0 1px #c23934 inset, 0 0 0 4px rgba(194, 57, 52, 0.25) !important;
+    --slds-c-combobox-color-background: #ffffff !important;
+    --slds-c-combobox-radius-border: 0.25rem !important;
+}
+
+/* Standard SLDS error styling */
+lightning-input.slds-has-error {
+    --slds-c-input-color-border: #c23934 !important;
+    --slds-c-input-color-border-focus: #c23934 !important;
+    --slds-c-input-sizing-border: 2px !important;
+    --slds-c-input-shadow-focus: 0 0 0 1px #c23934 inset, 0 0 0 4px rgba(194, 57, 52, 0.25) !important;
+}
+
+lightning-combobox.slds-has-error {
+    --slds-c-combobox-color-border: #c23934 !important;
+    --slds-c-combobox-color-border-focus: #c23934 !important;
+    --slds-c-combobox-sizing-border: 2px !important;
+    --slds-c-combobox-shadow-focus: 0 0 0 1px #c23934 inset, 0 0 0 4px rgba(194, 57, 52, 0.25) !important;
+}
+
+/* Form element error styling */
+.slds-form-element.slds-has-error {
+    --slds-c-input-color-border: #c23934 !important;
+    --slds-c-input-color-border-focus: #c23934 !important;
+    --slds-c-combobox-color-border: #c23934 !important;
+    --slds-c-combobox-color-border-focus: #c23934 !important;
+}
+
+/* Approach 2: Direct element targeting with maximum specificity */
+:host .field-error input,
+:host .field-error .slds-input,
+:host .field-error .slds-combobox__input,
+:host .field-error .slds-select,
+c-commercial-property .field-error input,
+c-commercial-property .field-error .slds-input,
+c-commercial-property .field-error .slds-combobox__input,
+c-commercial-property .field-error .slds-select {
+    border: 3px solid #c23934 !important;
+    border-radius: 0.25rem !important;
+    box-shadow: 0 0 0 1px #c23934, 0 0 0 4px rgba(194, 57, 52, 0.25) !important;
+}
+
+/* Approach 3: Container level styling */
+:host .field-error .slds-form-element__control,
+c-commercial-property .field-error .slds-form-element__control {
+    border: 3px solid #c23934 !important;
+    border-radius: 0.25rem !important;
+    box-shadow: 0 0 0 4px rgba(194, 57, 52, 0.25) !important;
+}
+
+/* Approach 4: Focus states */
+:host .field-error input:focus,
+:host .field-error .slds-input:focus,
+:host .field-error .slds-combobox__input:focus,
+c-commercial-property .field-error input:focus,
+c-commercial-property .field-error .slds-input:focus,
+c-commercial-property .field-error .slds-combobox__input:focus {
+    border: 3px solid #c23934 !important;
+    border-radius: 0.25rem !important;
+    box-shadow: 0 0 0 1px #c23934, 0 0 0 4px rgba(194, 57, 52, 0.4) !important;
+    outline: none !important;
+}
+
+/* Approach 5: Combobox specific */
+:host .field-error .slds-combobox,
+:host .field-error .slds-combobox__form-element,
+c-commercial-property .field-error .slds-combobox,
+c-commercial-property .field-error .slds-combobox__form-element {
+    border: 3px solid #c23934 !important;
+    border-radius: 0.25rem !important;
+    box-shadow: 0 0 0 4px rgba(194, 57, 52, 0.25) !important;
+}
+
+/* Container level error styling */
+.field-error-container lightning-input,
+.field-error-container lightning-combobox {
+    --slds-c-input-color-border: #c23934;
+    --slds-c-input-color-border-focus: #c23934;
+    --slds-c-input-sizing-border: 3px;
+    --slds-c-input-shadow-focus: 0 0 0 4px rgba(194, 57, 52, 0.25);
+    --slds-c-combobox-color-border: #c23934;
+    --slds-c-combobox-color-border-focus: #c23934;
+    --slds-c-combobox-sizing-border: 3px;
+    --slds-c-combobox-shadow-focus: 0 0 0 4px rgba(194, 57, 52, 0.25);
+}
+
+.field-error-container input,
+.field-error-container .slds-input,
+.field-error-container .slds-combobox__input,
+.field-error-container .slds-select {
+    border: 3px solid #c23934 !important;
+    border-radius: 0.25rem !important;
+    box-shadow: 0 0 0 1px #c23934, 0 0 0 4px rgba(194, 57, 52, 0.25) !important;
+}
+
+/* Error message styling - comprehensive targeting */
+.error-message-field {
+    color: #c23934 !important;
+    background-color: #fef7f7 !important;
+    border-left: 4px solid #c23934 !important;
+    font-size: 0.75rem !important;
+    font-weight: 700 !important;
+    margin-top: -0.125rem !important;
+    padding: 0.25rem 0.5rem !important;
+    display: block !important;
+    line-height: 1.25 !important;
+    border-radius: 0.25rem !important;
+    position: relative !important;
+    top: -0.25rem !important;
+}
+
+/* SLDS help text override */
+.slds-form-element__help.error-message-field {
+    color: #c23934 !important;
+    background-color: #fef7f7 !important;
+    border-left: 4px solid #c23934 !important;
+    font-size: 0.75rem !important;
+    font-weight: 700 !important;
+    margin-top: -0.125rem !important;
+    padding: 0.25rem 0.5rem !important;
+    display: block !important;
+    line-height: 1.25 !important;
+    border-radius: 0.25rem !important;
+    position: relative !important;
+    top: -0.25rem !important;
+}
+
+/* Standard Salesforce validation text styling using CSS custom properties */
+.error-message-field,
+div.error-message-field,
+:host .error-message-field,
+c-commercial-property .error-message-field {
+    color: #c23934 !important;
+    font-size: 0.75rem !important;
+    display: block !important;
+    margin-top: var(--error-margin-top, 0) !important;
+}
+
+
+/* Card styling improvements */
+.slds-card {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border: 1px solid #dddbda;
+}
+
+.slds-card__body {
+    padding: 1.5rem;
+}
+
+/* Form row styling */
+.form-row {
+    margin-bottom: 1rem;
+    padding: 1rem;
+    background-color: #ffffff;
+    border: 1px solid #dddbda;
+    border-radius: 0.25rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.form-row:hover {
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* Section headers */
+.section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #1589ee;
+}
+
+.section-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #3e3e3c;
+}
+
+/* Accordion customization */
+.slds-accordion__section {
+    border: 1px solid #dddbda;
+    border-radius: 0.25rem;
+    margin-bottom: 0.5rem;
+}
+
+.slds-accordion__summary {
+    background-color: #f8f8f8;
+    padding: 1rem;
+}
+
+.slds-accordion__content {
+    padding: 1rem;
+    background-color: #ffffff;
+}
+
+/* Sublocation field groups accordion white background */
+.sublocation-sections-accordion {
+    background-color: #ffffff !important;
+    width: 100% !important;
+}
+
+.sublocation-sections-accordion .slds-accordion__section {
+    background-color: #ffffff !important;
+    border: 1px solid #dddbda;
+    border-radius: 0.25rem;
+    margin-bottom: 0.5rem;
+    width: 100% !important;
+}
+
+.sublocation-sections-accordion .slds-accordion__summary {
+    background-color: #ffffff !important;
+    padding: 1rem;
+    border-bottom: 1px solid #dddbda;
+    width: 100% !important;
+}
+
+.sublocation-sections-accordion .slds-accordion__content {
+    padding: 1rem;
+    background-color: #ffffff !important;
+    width: 100% !important;
+}
+
+/* Override any SLDS theme backgrounds for nested accordions */
+lightning-accordion.sublocation-sections-accordion {
+    --slds-c-accordion-color-background: #ffffff !important;
+    --slds-c-accordion-section-color-background: #ffffff !important;
+    --slds-c-accordion-summary-color-background: #ffffff !important;
+    --slds-c-accordion-content-color-background: #ffffff !important;
+    --slds-c-accordion-sizing-width: 100% !important;
+    --slds-c-accordion-sizing-max-width: none !important;
+    --slds-c-accordion-section-sizing-width: 100% !important;
+    --slds-c-accordion-summary-sizing-width: 100% !important;
+    --slds-c-accordion-content-sizing-width: 100% !important;
+    width: 100% !important;
+    max-width: none !important;
+    display: block !important;
+}
+
+/* Ensure all lightning-accordion components within sublocations take full width */
+.sublocation-accordion lightning-accordion,
+lightning-accordion.sublocation-sections-accordion,
+lightning-accordion-section[name="additional-building-details"] lightning-accordion {
+    width: 100% !important;
+    max-width: none !important;
+    display: block !important;
+    box-sizing: border-box !important;
+}
+
+/* Force full width on all parent containers */
+.sublocation-accordion,
+.sublocation-accordion > div,
+.sublocation-accordion lightning-accordion-section,
+lightning-accordion-section[name="additional-building-details"] {
+    width: 100% !important;
+    max-width: none !important;
+    display: block !important;
+    box-sizing: border-box !important;
+}
+
+/* Override any SLDS container width restrictions */
+:host .sublocation-accordion,
+:host .sublocation-sections-accordion,
+:host lightning-accordion.sublocation-sections-accordion,
+c-commercial-property .sublocation-accordion,
+c-commercial-property .sublocation-sections-accordion,
+c-commercial-property lightning-accordion.sublocation-sections-accordion {
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 100% !important;
+    flex: 1 1 100% !important;
+    display: block !important;
+}
+
+/* Additional Building Details nested accordions white background */
+lightning-accordion-section[name="additional-building-details"] lightning-accordion {
+    background-color: #ffffff !important;
+    width: 100% !important;
+    --slds-c-accordion-color-background: #ffffff !important;
+    --slds-c-accordion-section-color-background: #ffffff !important;
+    --slds-c-accordion-summary-color-background: #ffffff !important;
+    --slds-c-accordion-content-color-background: #ffffff !important;
+}
+
+lightning-accordion-section[name="additional-building-details"] .slds-accordion__section {
+    background-color: #ffffff !important;
+    width: 100% !important;
+}
+
+lightning-accordion-section[name="additional-building-details"] .slds-accordion__summary {
+    background-color: #ffffff !important;
+    width: 100% !important;
+}
+
+lightning-accordion-section[name="additional-building-details"] .slds-accordion__content {
+    background-color: #ffffff !important;
+    width: 100% !important;
+}
+
+/* Global override for all nested accordions within sublocations */
+.sublocation-accordion lightning-accordion {
+    background-color: #ffffff !important;
+    width: 100% !important;
+    --slds-c-accordion-color-background: #ffffff !important;
+    --slds-c-accordion-section-color-background: #ffffff !important;
+    --slds-c-accordion-summary-color-background: #ffffff !important;
+    --slds-c-accordion-content-color-background: #ffffff !important;
+}
+
+.sublocation-accordion .slds-accordion__section {
+    background-color: #ffffff !important;
+    width: 100% !important;
+}
+
+.sublocation-accordion .slds-accordion__summary {
+    background-color: #ffffff !important;
+    width: 100% !important;
+}
+
+.sublocation-accordion .slds-accordion__content {
+    background-color: #ffffff !important;
+    width: 100% !important;
+}
+
+/* Aggressive width enforcement for all accordion-related elements */
+lightning-accordion,
+lightning-accordion-section,
+.slds-accordion,
+.slds-accordion__section,
+.slds-accordion__summary,
+.slds-accordion__content {
+    width: 100% !important;
+    max-width: none !important;
+    box-sizing: border-box !important;
+}
+
+/* Target specific sublocation accordion structures */
+.sublocation-accordion lightning-accordion *,
+.sublocation-sections-accordion *,
+lightning-accordion-section[name="additional-building-details"] * {
+    max-width: none !important;
+    box-sizing: border-box !important;
+}
+
+/* Force width on lightning web component shadow DOM elements */
+lightning-accordion::part(accordion),
+lightning-accordion-section::part(section),
+lightning-accordion-section::part(summary),
+lightning-accordion-section::part(content) {
+    width: 100% !important;
+    max-width: none !important;
+}
+
+/* Responsive design improvements */
+@media (max-width: 1024px) {
+    .slds-large-size_3-of-12 {
+        width: 50% !important;
+    }
+    
+    .slds-large-size_2-of-12 {
+        width: 50% !important;
+    }
+    
+    .slds-large-size_1-of-12 {
+        width: 50% !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .slds-col {
+        width: 100% !important;
+        margin-bottom: 0.5rem;
+    }
+    
+    .delete-button-container {
+        padding-top: 0.5rem;
+        justify-content: flex-end;
+    }
+}

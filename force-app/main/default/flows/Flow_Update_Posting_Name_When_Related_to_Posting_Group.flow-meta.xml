@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>60.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <description>whenever a &quot;Posting Related to Posting Group&quot; record is created, the posting related to it will get a new name combining the the account and the original name
+TSO-1804</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>f_Posting_Name</name>
+        <dataType>String</dataType>
+        <expression>LEFT(Left({!$Record.NIBA__Posting_Group__r.NIBA__Account__r.Name},15) + &quot;/&quot; + {!$Record.NIBA__Posting__r.Name}, 80)</expression>
+    </formulas>
+    <interviewLabel>Flow - Update Posting Name When Related to Posting Group {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Flow - Update Posting Name When Related to Posting Group</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>Update_Posting_Name</name>
+        <label>Update Posting Name</label>
+        <locationX>176</locationX>
+        <locationY>323</locationY>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.NIBA__Posting__c</elementReference>
+            </value>
+        </filters>
+        <inputAssignments>
+            <field>Name</field>
+            <value>
+                <elementReference>f_Posting_Name</elementReference>
+            </value>
+        </inputAssignments>
+        <object>NIBA__Posting__c</object>
+    </recordUpdates>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Update_Posting_Name</targetReference>
+        </connector>
+        <object>NIBA__Posting_Related_To_Posting_Group__c</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Obsolete</status>
+</Flow>

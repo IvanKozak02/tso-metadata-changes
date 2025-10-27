@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>63.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <name>Assign_Commission_Amount</name>
+        <label>Assign Commission Amount</label>
+        <locationX>176</locationX>
+        <locationY>323</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.Novidea_HPC__Settlement_Commission_Amount__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Record.Novidea_HPC__Settlement_Commission_Amount_Formula__c</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Update_Transaction</targetReference>
+        </connector>
+    </assignments>
+    <description>TSO-2521</description>
+    <environments>Default</environments>
+    <interviewLabel>FL - Transaction created or updated - After Save {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>FL - Transaction created or updated - After Save</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>Update_Transaction</name>
+        <label>Update Transaction</label>
+        <locationX>176</locationX>
+        <locationY>431</locationY>
+        <inputAssignments>
+            <field>Novidea_HPC__Settlement_Commission_Amount__c</field>
+            <value>
+                <elementReference>$Record.Novidea_HPC__Settlement_Commission_Amount_Formula__c</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Assign_Commission_Amount</targetReference>
+        </connector>
+        <filterFormula>OR(
+  NOT(ISBLANK({!$Record.Novidea_HPC__Settlement_Commission_Amount_Formula__c})),
+  AND(
+    ISCHANGED({!$Record.Novidea_HPC__Settlement_Commission_Amount_Formula__c}),
+    {!$Record.RecordType.DeveloperName} = &quot;Brokerage_Only&quot;
+  )
+)</filterFormula>
+        <object>Novidea_HPC__Income__c</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

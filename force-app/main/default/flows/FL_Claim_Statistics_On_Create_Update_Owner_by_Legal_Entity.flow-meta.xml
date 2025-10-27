@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>59.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <description>HIBL-3129. Assign value of the Legal Entity Queue to the owner.</description>
+        <name>as_Update_Record_Owner_Claim</name>
+        <label>Update Record Owner - Claim</label>
+        <locationX>578</locationX>
+        <locationY>503</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.OwnerId</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Record.Novidea_HPC__Claim_Reference_No__r.OwnerId</elementReference>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <assignments>
+        <description>HIBL-3129. Assign value of the Legal Entity Queue to the owner.</description>
+        <name>as_Update_Record_Owner_Policy</name>
+        <label>Update Record Owner - Policy</label>
+        <locationX>50</locationX>
+        <locationY>503</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.OwnerId</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Record.Novidea_HPC__Policy__r.OwnerId</elementReference>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <decisions>
+        <description>HIBL-3129. Check if we can take the legal entity from a related record.</description>
+        <name>ch_Get_Legal_Entity_from_related_record</name>
+        <label>Get Legal Entity from related record</label>
+        <locationX>644</locationX>
+        <locationY>287</locationY>
+        <defaultConnectorLabel>Don&apos;t get</defaultConnectorLabel>
+        <rules>
+            <name>yes_get_legal_entity_from_policy</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Novidea_HPC__Policy__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>ch_Update_Record_Owner_from_Policy</targetReference>
+            </connector>
+            <label>Get from Policy</label>
+        </rules>
+        <rules>
+            <name>yes_get_legal_entity_from_claim</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Novidea_HPC__Claim_Reference_No__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>ch_Update_Record_Owner_from_Claim</targetReference>
+            </connector>
+            <label>Get from Claim</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <description>HIBL-3129. Check if we need to update the triggering record Owner from the Claim.</description>
+        <name>ch_Update_Record_Owner_from_Claim</name>
+        <label>Update Record Owner from Claim</label>
+        <locationX>710</locationX>
+        <locationY>395</locationY>
+        <defaultConnectorLabel>No</defaultConnectorLabel>
+        <rules>
+            <name>yes_update_owner_from_claim</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.OwnerId</leftValueReference>
+                <operator>NotEqualTo</operator>
+                <rightValue>
+                    <elementReference>$Record.Novidea_HPC__Claim_Reference_No__r.OwnerId</elementReference>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Owner:Group.Type</leftValueReference>
+                <operator>NotEqualTo</operator>
+                <rightValue>
+                    <stringValue>Queue</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Novidea_HPC__Claim_Reference_No__r.Owner:Group.Type</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Queue</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>as_Update_Record_Owner_Claim</targetReference>
+            </connector>
+            <label>Yes</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <description>HIBL-3129. Check if we need to update the triggering record Owner from the Policy.</description>
+        <name>ch_Update_Record_Owner_from_Policy</name>
+        <label>Update Record Owner from Policy</label>
+        <locationX>182</locationX>
+        <locationY>395</locationY>
+        <defaultConnectorLabel>No</defaultConnectorLabel>
+        <rules>
+            <name>yes_update_owner_from_policy</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.OwnerId</leftValueReference>
+                <operator>NotEqualTo</operator>
+                <rightValue>
+                    <elementReference>$Record.Novidea_HPC__Policy__r.OwnerId</elementReference>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Owner:Group.Type</leftValueReference>
+                <operator>NotEqualTo</operator>
+                <rightValue>
+                    <stringValue>Queue</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Novidea_HPC__Policy__r.Owner:Group.Type</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Queue</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>as_Update_Record_Owner_Policy</targetReference>
+            </connector>
+            <label>Yes</label>
+        </rules>
+    </decisions>
+    <description>Update triggering record Owner on creation, to the Legal Entity Queue.</description>
+    <environments>Default</environments>
+    <interviewLabel>FL Claim Statistics On Create - Update Owner by Legal Entity {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>(DEPRECATED) FL Claim Statistics On Create - Update Owner by Legal Entity</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>518</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>ch_Get_Legal_Entity_from_related_record</targetReference>
+        </connector>
+        <object>Novidea_HPC__Claim_Statistics__c</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordBeforeSave</triggerType>
+    </start>
+    <status>Draft</status>
+</Flow>

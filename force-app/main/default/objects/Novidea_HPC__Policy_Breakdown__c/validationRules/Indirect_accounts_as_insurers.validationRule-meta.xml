@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Indirect_accounts_as_insurers</fullName>
+    <active>true</active>
+    <description>f-PBI59456-HIBLADO-355-HIBL-1129-Sub Placing Broker - Indirect/Unqualified status for markets accessed by sub-placing broker</description>
+    <errorConditionFormula>AND(
+Novidea_HPC__Carrier__r.Indirect_Market__c = TRUE,
+ISBLANK(Novidea_HPC__Policy_Breakdown_Group__c )
+)</errorConditionFormula>
+    <errorMessage>Indirect/Unqualified Accounts cannot be used as a (Re)Insurer</errorMessage>
+</ValidationRule>

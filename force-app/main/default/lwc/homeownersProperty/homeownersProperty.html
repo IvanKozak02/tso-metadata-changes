@@ -1,0 +1,1567 @@
+<template>
+    <div class="slds-card">
+        <div class="slds-card__header slds-grid">
+            <header class="slds-media slds-media_center slds-has-flexi-truncate">
+                <div class="slds-media__figure">
+                    <lightning-icon icon-name="standard:home" alternative-text="Homeowners Property" title="Homeowners Property"></lightning-icon>
+                </div>
+                <div class="slds-media__body">
+                    <h2 class="slds-card__header-title">
+                        <span>Homeowners Property Management</span>
+                    </h2>
+                </div>
+            </header>
+        </div>
+
+        <div class="slds-card__body slds-card__body_inner">
+            <template if:true={isLoading}>
+                <lightning-spinner alternative-text="Loading" size="medium"></lightning-spinner>
+            </template>
+
+            <template if:true={error}>
+                <div class="slds-notify slds-notify_toast slds-theme_error" role="alert">
+                    <span class="slds-assistive-text">Error</span>
+                    <div class="slds-notify__content">
+                        <h2 class="slds-text-heading_small">Error loading data: {error.body.message}</h2>
+                    </div>
+                </div>
+            </template>
+
+            <template if:true={hasValidationErrors}>
+                <div class="slds-notify slds-notify_alert slds-theme_warning" role="alert">
+                    <span class="slds-assistive-text">Warning</span>
+                    <div class="slds-notify__content">
+                        <h2 class="slds-text-heading_small">Please complete all required fields before saving.</h2>
+                    </div>
+                </div>
+            </template>
+
+            <!-- Main Accordion Container -->
+            <lightning-accordion allow-multiple-sections-open>
+                
+                <!-- Location Addresses Section -->
+                <lightning-accordion-section 
+                    name="locationAddresses" 
+                    label={locationAddressesLabel}
+                    class="custom-accordion-section">
+                    
+                    <div class="slds-grid slds-wrap slds-gutters">
+                        <div class="slds-col slds-size_12-of-12">
+                            <div class="slds-m-bottom_small add-button-container">
+                                <lightning-button 
+                                    variant="neutral" 
+                                    label="Add Location Address" 
+                                    icon-name="utility:add"
+                                    onclick={handleAddLocationAddress}
+                                    class="add-new-button">
+                                </lightning-button>
+                            </div>
+                        </div>
+                        
+                        <template if:true={data.locationAddresses}>
+                            <template for:each={data.locationAddresses} for:item="location" for:index="locationIndex">
+                                <div key={location.Id} class="slds-col slds-size_12-of-12 slds-box slds-m-bottom_small">
+                                    <!-- Record Header with Delete Button -->
+                                    <div class="record-header">
+                                        <span>{location.displayName}</span>
+                                        <lightning-button-icon 
+                                            icon-name="utility:delete"
+                                            variant="destructive"
+                                            alternative-text="Delete"
+                                            title="Delete Location"
+                                            class="delete-icon"
+                                            data-location-index={locationIndex}
+                                            onclick={handleDeleteLocationAddress}>
+                                        </lightning-button-icon>
+                                    </div>
+                                    <div class="slds-grid slds-wrap slds-gutters">
+                                        <div class="slds-col slds-size_11-of-12">
+                                                <div class="slds-grid slds-wrap slds-gutters">
+                                                <!-- Name -->
+                                                <div class="slds-col slds-size_6-of-12 slds-large-size_3-of-12">
+                                                    <lightning-input 
+                                                        label="Name"
+                                                        value={location.Name}
+                                                        required
+                                                        data-location-index={locationIndex}
+                                                        data-field-name="Name"
+                                                        data-field="Name"
+                                                        data-record-id={location.recordIdForValidation}
+                                                        data-object-type="Location_Address__c"
+                                                        onchange={handleLocationAddressChange}>
+                                                    </lightning-input>
+                                                </div>
+                                                <!-- Location Number -->
+                                                <div class="slds-col slds-size_6-of-12 slds-large-size_2-of-12">
+                                                    <lightning-input 
+                                                        label="Location Number"
+                                                        value={location.Location_Number__c}
+                                                        required
+                                                        data-location-index={locationIndex}
+                                                        data-field-name="Location_Number__c"
+                                                        data-field="Location_Number__c"
+                                                        data-record-id={location.recordIdForValidation}
+                                                        data-object-type="Location_Address__c"
+                                                        onchange={handleLocationAddressChange}>
+                                                    </lightning-input>
+                                                </div>
+                                                <!-- Address Line 1 -->
+                                                <div class="slds-col slds-size_6-of-12 slds-large-size_3-of-12">
+                                                    <lightning-input 
+                                                        label="Address Line 1" 
+                                                        value={location.Address_Line_1__c}
+                                                        required
+                                                        data-location-index={locationIndex}
+                                                        data-field-name="Address_Line_1__c"
+                                                        data-field="Address_Line_1__c"
+                                                        data-record-id={location.recordIdForValidation}
+                                                        data-object-type="Location_Address__c"
+                                                        onchange={handleLocationAddressChange}>
+                                                    </lightning-input>
+                                                </div>
+                                                <!-- Address Line 2 -->
+                                                <div class="slds-col slds-size_6-of-12 slds-large-size_3-of-12">
+                                                    <lightning-input 
+                                                        label="Address Line 2" 
+                                                        value={location.Address_Line_2__c}
+                                                        data-location-index={locationIndex}
+                                                        data-field-name="Address_Line_2__c"
+                                                        data-field="Address_Line_2__c"
+                                                        data-record-id={location.recordIdForValidation}
+                                                        data-object-type="Location_Address__c"
+                                                        onchange={handleLocationAddressChange}>
+                                                    </lightning-input>
+                                                </div>
+                                                <!-- City -->
+                                                <div class="slds-col slds-size_6-of-12 slds-large-size_2-of-12">
+                                                    <lightning-input 
+                                                        label="City" 
+                                                        value={location.City__c}
+                                                        required
+                                                        data-location-index={locationIndex}
+                                                        data-field-name="City__c"
+                                                        data-field="City__c"
+                                                        data-record-id={location.recordIdForValidation}
+                                                        data-object-type="Location_Address__c"
+                                                        onchange={handleLocationAddressChange}>
+                                                    </lightning-input>
+                                                </div>
+                                                <!-- State -->
+                                                <div class="slds-col slds-size_6-of-12 slds-large-size_1-of-12">
+                                                    <lightning-input 
+                                                        label="State" 
+                                                        value={location.State__c}
+                                                        required
+                                                        data-location-index={locationIndex}
+                                                        data-field-name="State__c"
+                                                        data-field="State__c"
+                                                        data-record-id={location.recordIdForValidation}
+                                                        data-object-type="Location_Address__c"
+                                                        onchange={handleLocationAddressChange}>
+                                                    </lightning-input>
+                                                </div>
+                                                <!-- Zip -->
+                                                <div class="slds-col slds-size_6-of-12 slds-large-size_1-of-12">
+                                                    <lightning-input 
+                                                        label="Zip" 
+                                                        value={location.Zip__c}
+                                                        required
+                                                        data-location-index={locationIndex}
+                                                        data-field-name="Zip__c"
+                                                        data-field="Zip__c"
+                                                        data-record-id={location.recordIdForValidation}
+                                                        data-object-type="Location_Address__c"
+                                                        onchange={handleLocationAddressChange}>
+                                                    </lightning-input>
+                                                </div>
+                                                <!-- County -->
+                                                <div class="slds-col slds-size_6-of-12 slds-large-size_2-of-12">
+                                                    <lightning-input 
+                                                        label="County" 
+                                                        value={location.County__c}
+                                                        data-location-index={locationIndex}
+                                                        data-field-name="County__c"
+                                                        data-field="County__c"
+                                                        data-record-id={location.recordIdForValidation}
+                                                        data-object-type="Location_Address__c"
+                                                        onchange={handleLocationAddressChange}>
+                                                    </lightning-input>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- Underwriting Information Section for this Location -->
+                                    <div class="slds-m-top_medium">
+                                        <!-- Add Underwriting Information Button (always on top) -->
+                                        <div class="slds-m-bottom_small add-button-container">
+                                            <lightning-button 
+                                                variant="neutral" 
+                                                label="Add Underwriting Information" 
+                                                icon-name="utility:add"
+                                                data-location-index={locationIndex}
+                                                onclick={handleAddUnderwritingInfo}
+                                                class="add-new-button">
+                                            </lightning-button>
+                                        </div>
+                                        
+                                        <template if:true={location.underwritingInformation}>
+                                            <lightning-accordion allow-multiple-sections-open active-section-name="coverage,windMitigation,reconstructionCost">
+                                                <template for:each={location.underwritingInformation} for:item="underwriting" for:index="underwritingIndex">
+                                                    <lightning-accordion-section 
+                                                        key={underwriting.Id}
+                                                        name={underwriting.tempId}
+                                                        label={underwriting.displayName}
+                                                        class="custom-accordion-section">
+                                                        
+                                                        <!-- Delete button in accordion header -->
+                                                        <div slot="actions">
+                                                            <lightning-button-icon 
+                                                                icon-name="utility:delete"
+                                                                variant="destructive"
+                                                                alternative-text="Delete"
+                                                                title="Delete Underwriting Information"
+                                                                class="delete-icon"
+                                                                data-location-index={locationIndex}
+                                                                data-underwriting-index={underwritingIndex}
+                                                                onclick={handleDeleteUnderwritingInfo}>
+                                                            </lightning-button-icon>
+                                                        </div>
+                                                
+                                                <div class="slds-grid slds-wrap slds-gutters">
+                                                    <!-- Name -->
+                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_3-of-12">
+                                                        <lightning-input 
+                                                            label="Name"
+                                                            value={underwriting.Name}
+                                                            required
+                                                            data-location-index={locationIndex}
+                                                            data-underwriting-index={underwritingIndex}
+                                                            data-field-name="Name"
+                                                            data-field="Name"
+                                                            data-record-id={underwriting.recordIdForValidation}
+                                                            data-object-type="Underwriting_Information__c"
+                                                            onchange={handleUnderwritingInfoChange}>
+                                                        </lightning-input>
+                                                    </div>
+                                                    <!-- Occupancy -->
+                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_3-of-12">
+                                                        <lightning-combobox 
+                                                            label="Occupancy" 
+                                                            value={underwriting.Occupancy__c}
+                                                            options={occupancyOptions}
+                                                            data-location-index={locationIndex}
+                                                            data-underwriting-index={underwritingIndex}
+                                                            data-field-name="Occupancy__c"
+                                                            data-field="Occupancy__c"
+                                                            data-record-id={underwriting.recordIdForValidation}
+                                                            data-object-type="Underwriting_Information__c"
+                                                            onchange={handleUnderwritingInfoChange}>
+                                                        </lightning-combobox>
+                                                    </div>
+                                                    <!-- Roof Type -->
+                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_3-of-12">
+                                                        <lightning-combobox 
+                                                            label="Roof Type" 
+                                                            value={underwriting.Roof_Type__c}
+                                                            options={roofTypeOptions}
+                                                            data-location-index={locationIndex}
+                                                            data-underwriting-index={underwritingIndex}
+                                                            data-field-name="Roof_Type__c"
+                                                            data-field="Roof_Type__c"
+                                                            data-record-id={underwriting.recordIdForValidation}
+                                                            data-object-type="Underwriting_Information__c"
+                                                            onchange={handleUnderwritingInfoChange}>
+                                                        </lightning-combobox>
+                                                    </div>
+                                                    <!-- Square Footage -->
+                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_2-of-12">
+                                                        <lightning-input 
+                                                            label="Square Footage" 
+                                                            value={underwriting.Square_Footage__c}
+                                                            type="number"
+                                                            data-location-index={locationIndex}
+                                                            data-underwriting-index={underwritingIndex}
+                                                            data-field-name="Square_Footage__c"
+                                                            data-field="Square_Footage__c"
+                                                            data-record-id={underwriting.recordIdForValidation}
+                                                            data-object-type="Underwriting_Information__c"
+                                                            onchange={handleUnderwritingInfoChange}>
+                                                        </lightning-input>
+                                                    </div>
+                                                    <!-- Year Built -->
+                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_2-of-12">
+                                                        <lightning-input 
+                                                            label="Year Built" 
+                                                            value={underwriting.Year_Built__c}
+                                                            type="number"
+                                                            data-location-index={locationIndex}
+                                                            data-underwriting-index={underwritingIndex}
+                                                            data-field-name="Year_Built__c"
+                                                            data-field="Year_Built__c"
+                                                            data-record-id={underwriting.recordIdForValidation}
+                                                            data-object-type="Underwriting_Information__c"
+                                                            onchange={handleUnderwritingInfoChange}>
+                                                        </lightning-input>
+                                                    </div>
+                                                    <!-- Swimming Pool -->
+                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_1-of-12">
+                                                        <div class="toggle-with-label">
+                                                            <label class="toggle-label-above">Swimming Pool</label>
+                                                            <lightning-input 
+                                                                label="Swimming Pool"
+                                                                variant="label-hidden"
+                                                                type="toggle"
+                                                                checked={underwriting.Swimming_Pool__c}
+                                                                data-location-index={locationIndex}
+                                                                data-underwriting-index={underwritingIndex}
+                                                                data-field-name="Swimming_Pool__c"
+                                                                data-field="Swimming_Pool__c"
+                                                                data-record-id={underwriting.recordIdForValidation}
+                                                                data-object-type="Underwriting_Information__c"
+                                                                onchange={handleUnderwritingInfoChange}>
+                                                            </lightning-input>
+                                                        </div>
+                                                    </div>
+                                                    <!-- Dogs -->
+                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_1-of-12">
+                                                        <div class="toggle-with-label">
+                                                            <label class="toggle-label-above">Dogs</label>
+                                                            <lightning-input 
+                                                                label="Dogs"
+                                                                variant="label-hidden"
+                                                                type="toggle"
+                                                                checked={underwriting.Dogs__c}
+                                                                data-location-index={locationIndex}
+                                                                data-underwriting-index={underwritingIndex}
+                                                                data-field-name="Dogs__c"
+                                                                data-field="Dogs__c"
+                                                                data-record-id={underwriting.recordIdForValidation}
+                                                                data-object-type="Underwriting_Information__c"
+                                                                onchange={handleUnderwritingInfoChange}>
+                                                            </lightning-input>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                
+                                                
+                                                <!-- Nested accordion for child objects -->
+                                                <div class="slds-m-top_medium">
+                                                    <lightning-accordion allow-multiple-sections-open active-section-name="coverage,windMitigation,reconstructionCost">
+                                                        
+                                                        <!-- Coverage Accordion Section -->
+                                                        <lightning-accordion-section 
+                                                            name="coverage"
+                                                            label={coveragesLabel}
+                                                            class="custom-accordion-section">
+                                                            
+                                                            <div class="slds-m-bottom_small add-button-container">
+                                                                <lightning-button 
+                                                                    variant="neutral" 
+                                                                    label="Add Coverage" 
+                                                                    icon-name="utility:add"
+                                                                    data-location-index={locationIndex}
+                                                                    data-underwriting-index={underwritingIndex}
+                                                                    onclick={handleAddCoverage}
+                                                                    class="add-new-button">
+                                                                </lightning-button>
+                                                            </div>
+                                                            
+                                                            <template if:true={underwriting.coverages}>
+                                                                <template for:each={underwriting.coverages} for:item="coverage" for:index="coverageIndex">
+                                                                    <div key={coverage.Id} class="slds-m-bottom_small">
+                                                                        <div class="record-header">
+                                                                            <span>{coverage.displayName}</span>
+                                                                            <lightning-button-icon 
+                                                                                icon-name="utility:delete"
+                                                                                variant="destructive"
+                                                                                alternative-text="Delete"
+                                                                                title="Delete Coverage"
+                                                                                class="delete-icon"
+                                                                                data-location-index={locationIndex}
+                                                                                data-underwriting-index={underwritingIndex}
+                                                                                data-coverage-index={coverageIndex}
+                                                                                onclick={handleDeleteCoverage}>
+                                                                            </lightning-button-icon>
+                                                                        </div>
+                                                                        <!-- Basic Coverage Information -->
+                                                                        <div class="slds-section slds-is-open">
+                                                                            <h3 class="slds-section__title slds-theme_shade">
+                                                                                <span class="slds-text-heading_small slds-p-horizontal_small">Basic Coverage Information</span>
+                                                                            </h3>
+                                                                            <div class="slds-section__content slds-p-around_small">
+                                                                                <div class="slds-grid slds-wrap slds-gutters">
+                                                                                    <!-- Name -->
+                                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                                        <lightning-input 
+                                                                                            label="Name" 
+                                                                                            value={coverage.Name}
+                                                                                            required
+                                                                                            data-location-index={locationIndex}
+                                                                                            data-underwriting-index={underwritingIndex}
+                                                                                            data-coverage-index={coverageIndex}
+                                                                                            data-field-name="Name"
+                                                                                            data-field="Name"
+                                                                                            data-record-id={coverage.recordIdForValidation}
+                                                                                            data-object-type="Coverage__c"
+                                                                                            onchange={handleCoverageChange}>
+                                                                                        </lightning-input>
+                                                                                    </div>
+                                                                                    <!-- Limit 1 -->
+                                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                                        <lightning-input 
+                                                                                            label="Limit 1" 
+                                                                                            value={coverage.Limit_1__c}
+                                                                                            type="number"
+                                                                                            data-location-index={locationIndex}
+                                                                                            data-underwriting-index={underwritingIndex}
+                                                                                            data-coverage-index={coverageIndex}
+                                                                                            data-field-name="Limit_1__c"
+                                                                                            data-field="Limit_1__c"
+                                                                                            data-record-id={coverage.recordIdForValidation}
+                                                                                            data-object-type="Coverage__c"
+                                                                                            onchange={handleCoverageChange}>
+                                                                                        </lightning-input>
+                                                                                    </div>
+                                                                                    <!-- Limit 2 -->
+                                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                        <lightning-input
+                                            label="Limit 2"
+                                            value={coverage.Limit_2__c}
+                                            type="number"
+                                            data-location-index={locationIndex}
+                                            data-underwriting-index={underwritingIndex}
+                                            data-coverage-index={coverageIndex}
+                                            data-field-name="Limit_2__c"
+                                            data-field="Limit_2__c"
+                                            data-record-id={coverage.recordIdForValidation}
+                                            data-object-type="Coverage__c"
+                                            onchange={handleCoverageChange}>
+                                        </lightning-input>
+                                                                                    </div>
+                                                                                    <!-- Valuation -->
+                                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                                        <lightning-combobox 
+                                                                                            label="Valuation" 
+                                                                                            value={coverage.Valuation__c}
+                                                                                            options={valuationOptions}
+                                                                                            data-location-index={locationIndex}
+                                                                                            data-underwriting-index={underwritingIndex}
+                                                                                            data-coverage-index={coverageIndex}
+                                                                                            data-field-name="Valuation__c"
+                                                                                            data-field="Valuation__c"
+                                                                                            data-record-id={coverage.recordIdForValidation}
+                                                                                            data-object-type="Coverage__c"
+                                                                                            onchange={handleCoverageChange}>
+                                                                                        </lightning-combobox>
+                                                                                    </div>
+                                                                                    <!-- Coverage Picklist Value -->
+                                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                                        <lightning-input 
+                                                                                            label="Coverage Picklist Value" 
+                                                                                            value={coverage.Coverage_Picklist_Value__c}
+                                                                                            data-location-index={locationIndex}
+                                                                                            data-underwriting-index={underwritingIndex}
+                                                                                            data-coverage-index={coverageIndex}
+                                                                                            data-field-name="Coverage_Picklist_Value__c"
+                                                                                            data-field="Coverage_Picklist_Value__c"
+                                                                                            data-record-id={coverage.recordIdForValidation}
+                                                                                            data-object-type="Coverage__c"
+                                                                                            onchange={handleCoverageChange}>
+                                                                                        </lightning-input>
+                                                                                    </div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+
+                                                                        <!-- Deductible 1 -->
+                                                                        <div class="slds-section slds-is-open">
+                                                                            <h3 class="slds-section__title slds-theme_shade">
+                                                                                <span class="slds-text-heading_small slds-p-horizontal_small">Deductible 1</span>
+                                                                            </h3>
+                                                                            <div class="slds-section__content slds-p-around_small">
+                                                                                <div class="slds-grid slds-wrap slds-gutters">
+                                                                                    <!-- First Deductible -->
+                                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_6-of-12">
+                                                                                        <lightning-input 
+                                                                                            label="Deductible Amount" 
+                                                                                            value={coverage.First_Deductible__c}
+                                                                                            type="number"
+                                                                                            min="0"
+                                                                                            max="999999999"
+                                                                                            data-location-index={locationIndex}
+                                                                                            data-underwriting-index={underwritingIndex}
+                                                                                            data-coverage-index={coverageIndex}
+                                                                                            data-field-name="First_Deductible__c"
+                                                                                            data-field="First_Deductible__c"
+                                                                                            data-record-id={coverage.recordIdForValidation}
+                                                                                            data-object-type="Coverage__c"
+                                                                                            onchange={handleCoverageChange}>
+                                                                                        </lightning-input>
+                                                                                    </div>
+                                                                                    <!-- Deductible 1 Type -->
+                                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_6-of-12">
+                                                                                        <lightning-input 
+                                                                                            label="Deductible Type" 
+                                                                                            value={coverage.Deductible_1_Type__c}
+                                                                                            data-location-index={locationIndex}
+                                                                                            data-underwriting-index={underwritingIndex}
+                                                                                            data-coverage-index={coverageIndex}
+                                                                                            data-field-name="Deductible_1_Type__c"
+                                                                                            data-field="Deductible_1_Type__c"
+                                                                                            data-record-id={coverage.recordIdForValidation}
+                                                                                            data-object-type="Coverage__c"
+                                                                                            onchange={handleCoverageChange}>
+                                                                                        </lightning-input>
+                                                                                    </div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+
+                                                                        <!-- Deductible 2 -->
+                                                                        <div class="slds-section slds-is-open">
+                                                                            <h3 class="slds-section__title slds-theme_shade">
+                                                                                <span class="slds-text-heading_small slds-p-horizontal_small">Deductible 2</span>
+                                                                            </h3>
+                                                                            <div class="slds-section__content slds-p-around_small">
+                                                                                <div class="slds-grid slds-wrap slds-gutters">
+                                                                                    <!-- Second Deductible -->
+                                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_6-of-12">
+                                                                                        <lightning-input 
+                                                                                            label="Deductible Amount" 
+                                                                                            value={coverage.Second_Deductible__c}
+                                                                                            type="number"
+                                                                                            min="0"
+                                                                                            max="999999999"
+                                                                                            data-location-index={locationIndex}
+                                                                                            data-underwriting-index={underwritingIndex}
+                                                                                            data-coverage-index={coverageIndex}
+                                                                                            data-field-name="Second_Deductible__c"
+                                                                                            data-field="Second_Deductible__c"
+                                                                                            data-record-id={coverage.recordIdForValidation}
+                                                                                            data-object-type="Coverage__c"
+                                                                                            onchange={handleCoverageChange}>
+                                                                                        </lightning-input>
+                                                                                    </div>
+                                                                                    <!-- Deductible 2 Type -->
+                                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_6-of-12">
+                                                                                        <lightning-input 
+                                                                                            label="Deductible Type" 
+                                                                                            value={coverage.Deductible_2_Type__c}
+                                                                                            data-location-index={locationIndex}
+                                                                                            data-underwriting-index={underwritingIndex}
+                                                                                            data-coverage-index={coverageIndex}
+                                                                                            data-field-name="Deductible_2_Type__c"
+                                                                                            data-field="Deductible_2_Type__c"
+                                                                                            data-record-id={coverage.recordIdForValidation}
+                                                                                            data-object-type="Coverage__c"
+                                                                                            onchange={handleCoverageChange}>
+                                                                                        </lightning-input>
+                                                                                    </div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+
+                                                                        <!-- Deductible 3 -->
+                                                                        <div class="slds-section slds-is-open">
+                                                                            <h3 class="slds-section__title slds-theme_shade">
+                                                                                <span class="slds-text-heading_small slds-p-horizontal_small">Deductible 3</span>
+                                                                            </h3>
+                                                                            <div class="slds-section__content slds-p-around_small">
+                                                                                <div class="slds-grid slds-wrap slds-gutters">
+                                                                                    <!-- Third Deductible -->
+                                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_6-of-12">
+                                                                                        <lightning-input 
+                                                                                            label="Deductible Amount" 
+                                                                                            value={coverage.Third_Deductible__c}
+                                                                                            type="number"
+                                                                                            min="0"
+                                                                                            max="999999999"
+                                                                                            data-location-index={locationIndex}
+                                                                                            data-underwriting-index={underwritingIndex}
+                                                                                            data-coverage-index={coverageIndex}
+                                                                                            data-field-name="Third_Deductible__c"
+                                                                                            data-field="Third_Deductible__c"
+                                                                                            data-record-id={coverage.recordIdForValidation}
+                                                                                            data-object-type="Coverage__c"
+                                                                                            onchange={handleCoverageChange}>
+                                                                                        </lightning-input>
+                                                                                    </div>
+                                                                                    <!-- Deductible 3 Type -->
+                                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_6-of-12">
+                                                                                        <lightning-input 
+                                                                                            label="Deductible Type" 
+                                                                                            value={coverage.Deductible_3_Type__c}
+                                                                                            data-location-index={locationIndex}
+                                                                                            data-underwriting-index={underwritingIndex}
+                                                                                            data-coverage-index={coverageIndex}
+                                                                                            data-field-name="Deductible_3_Type__c"
+                                                                                            data-field="Deductible_3_Type__c"
+                                                                                            data-record-id={coverage.recordIdForValidation}
+                                                                                            data-object-type="Coverage__c"
+                                                                                            onchange={handleCoverageChange}>
+                                                                                        </lightning-input>
+                                                                                    </div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+
+                                                                        <!-- Deductible Calculation -->
+                                                                        <div class="slds-section slds-is-open">
+                                                                            <h3 class="slds-section__title slds-theme_shade">
+                                                                                <span class="slds-text-heading_small slds-p-horizontal_small">Deductible Calculation</span>
+                                                                            </h3>
+                                                                            <div class="slds-section__content slds-p-around_small">
+                                                                                <div class="slds-grid slds-wrap slds-gutters">
+                                                                                    <!-- Conditional Deductible Fields -->
+                                                                                    <template if:true={coverage.Calculate_In_Percentage__c}>
+                                                                                        <!-- Deductible Percentage (shown when toggle is ON) -->
+                                                                                        <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                                            <lightning-input 
+                                                                                                label="Deductible Percentage (%)" 
+                                                                                                value={coverage.Deductible_Percentage__c}
+                                                                                                type="number"
+                                                                                                step="0.01"
+                                                                                                min="0"
+                                                                                                max="100"
+                                                                                                data-location-index={locationIndex}
+                                                                                                data-underwriting-index={underwritingIndex}
+                                                                                                data-coverage-index={coverageIndex}
+                                                                                                data-field-name="Deductible_Percentage__c"
+                                                                                                data-field="Deductible_Percentage__c"
+                                                                                                data-record-id={coverage.recordIdForValidation}
+                                                                                                data-object-type="Coverage__c"
+                                                                                                onchange={handleCoverageChange}>
+                                                                                            </lightning-input>
+                                                                                        </div>
+                                                                                    </template>
+                                                                                    <template if:false={coverage.Calculate_In_Percentage__c}>
+                                                                                        <!-- Deductible Value (shown when toggle is OFF) -->
+                                                                                        <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                                            <lightning-input 
+                                                                                                label="Deductible Value ($)" 
+                                                                                                value={coverage.Deductible_Value__c}
+                                                                                                type="number"
+                                                                                                min="0"
+                                                                                                max="99999"
+                                                                                                data-location-index={locationIndex}
+                                                                                                data-underwriting-index={underwritingIndex}
+                                                                                                data-coverage-index={coverageIndex}
+                                                                                                data-field-name="Deductible_Value__c"
+                                                                                                data-field="Deductible_Value__c"
+                                                                                                data-record-id={coverage.recordIdForValidation}
+                                                                                                data-object-type="Coverage__c"
+                                                                                                onchange={handleCoverageChange}>
+                                                                                            </lightning-input>
+                                                                                        </div>
+                                                                                    </template>
+                                                                                    <!-- Calculate In Percentage Toggle -->
+                                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                                        <div class="toggle-with-label">
+                                                                                            <label class="toggle-label-above">Calculate In Percentage</label>
+                                                                                            <lightning-input 
+                                                                                                label="Calculate In Percentage"
+                                                                                                variant="label-hidden"
+                                                                                                type="toggle"
+                                                                                                checked={coverage.Calculate_In_Percentage__c}
+                                                                                                data-location-index={locationIndex}
+                                                                                                data-underwriting-index={underwritingIndex}
+                                                                                                data-coverage-index={coverageIndex}
+                                                                                                data-field-name="Calculate_In_Percentage__c"
+                                                                                                data-field="Calculate_In_Percentage__c"
+                                                                                                data-record-id={coverage.recordIdForValidation}
+                                                                                                data-object-type="Coverage__c"
+                                                                                                onchange={handleCoverageChange}>
+                                                                                            </lightning-input>
+                                                                                        </div>
+                                                                                    </div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+
+                                                                        <!-- Coverage Types -->
+                                                                        <div class="slds-section slds-is-open">
+                                                                            <h3 class="slds-section__title slds-theme_shade">
+                                                                                <span class="slds-text-heading_small slds-p-horizontal_small">Coverage Types</span>
+                                                                            </h3>
+                                                                            <div class="slds-section__content slds-p-around_small">
+                                                                                <div class="slds-grid slds-wrap slds-gutters">
+                                                                                    <!-- Wind Or Hail -->
+                                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_3-of-12">
+                                                                                        <div class="toggle-with-label">
+                                                                                            <label class="toggle-label-above">Wind Or Hail</label>
+                                                                                            <lightning-input 
+                                                                                                label="Wind Or Hail"
+                                                                                                variant="label-hidden"
+                                                                                                type="toggle"
+                                                                                                checked={coverage.Wind_Or_Hail__c}
+                                                                                                data-location-index={locationIndex}
+                                                                                                data-underwriting-index={underwritingIndex}
+                                                                                                data-coverage-index={coverageIndex}
+                                                                                                data-field-name="Wind_Or_Hail__c"
+                                                                                                data-field="Wind_Or_Hail__c"
+                                                                                                data-record-id={coverage.recordIdForValidation}
+                                                                                                data-object-type="Coverage__c"
+                                                                                                onchange={handleCoverageChange}>
+                                                                                            </lightning-input>
+                                                                                        </div>
+                                                                                    </div>
+                                                                                    <!-- Theft -->
+                                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_3-of-12">
+                                                                                        <div class="toggle-with-label">
+                                                                                            <label class="toggle-label-above">Theft</label>
+                                                                                            <lightning-input 
+                                                                                                label="Theft"
+                                                                                                variant="label-hidden"
+                                                                                                type="toggle"
+                                                                                                checked={coverage.Theft__c}
+                                                                                                data-location-index={locationIndex}
+                                                                                                data-underwriting-index={underwritingIndex}
+                                                                                                data-coverage-index={coverageIndex}
+                                                                                                data-field-name="Theft__c"
+                                                                                                data-field="Theft__c"
+                                                                                                data-record-id={coverage.recordIdForValidation}
+                                                                                                data-object-type="Coverage__c"
+                                                                                                onchange={handleCoverageChange}>
+                                                                                            </lightning-input>
+                                                                                        </div>
+                                                                                    </div>
+                                                                                    <!-- Hurricane -->
+                                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_3-of-12">
+                                                                                        <div class="toggle-with-label">
+                                                                                            <label class="toggle-label-above">Hurricane</label>
+                                                                                            <lightning-input 
+                                                                                                label="Hurricane"
+                                                                                                variant="label-hidden"
+                                                                                                type="toggle"
+                                                                                                checked={coverage.Hurricane__c}
+                                                                                                data-location-index={locationIndex}
+                                                                                                data-underwriting-index={underwritingIndex}
+                                                                                                data-coverage-index={coverageIndex}
+                                                                                                data-field-name="Hurricane__c"
+                                                                                                data-field="Hurricane__c"
+                                                                                                data-record-id={coverage.recordIdForValidation}
+                                                                                                data-object-type="Coverage__c"
+                                                                                                onchange={handleCoverageChange}>
+                                                                                            </lightning-input>
+                                                                                        </div>
+                                                                                    </div>
+                                                                                    <!-- Earthquake -->
+                                                                                    <div class="slds-col slds-size_6-of-12 slds-large-size_3-of-12">
+                                                                                        <div class="toggle-with-label">
+                                                                                            <label class="toggle-label-above">Earthquake</label>
+                                                                                            <lightning-input 
+                                                                                                label="Earthquake"
+                                                                                                variant="label-hidden"
+                                                                                                type="toggle"
+                                                                                                checked={coverage.Earthquake__c}
+                                                                                                data-location-index={locationIndex}
+                                                                                                data-underwriting-index={underwritingIndex}
+                                                                                                data-coverage-index={coverageIndex}
+                                                                                                data-field-name="Earthquake__c"
+                                                                                                data-field="Earthquake__c"
+                                                                                                data-record-id={coverage.recordIdForValidation}
+                                                                                                data-object-type="Coverage__c"
+                                                                                                onchange={handleCoverageChange}>
+                                                                                            </lightning-input>
+                                                                                        </div>
+                                                                                    </div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </template>
+                                                            </template>
+                                                            
+                                                        </lightning-accordion-section>
+                                                        
+                                                        <!-- Wind Mitigation Accordion Section -->
+                                                        <lightning-accordion-section 
+                                                            name="windMitigation"
+                                                            label={windMitigationLabel}
+                                                            class="custom-accordion-section">
+                                                            
+                                                            <div class="slds-m-bottom_small add-button-container">
+                                                                <lightning-button 
+                                                                    variant="neutral" 
+                                                                    label="Add Wind Mitigation" 
+                                                                    icon-name="utility:add"
+                                                                    data-location-index={locationIndex}
+                                                                    data-underwriting-index={underwritingIndex}
+                                                                    onclick={handleAddWindMitigation}
+                                                                    class="add-new-button">
+                                                                </lightning-button>
+                                                            </div>
+                                                            
+                                                            <template if:true={underwriting.windMitigationDetails}>
+                                                                <template for:each={underwriting.windMitigationDetails} for:item="windMitigation" for:index="windMitigationIndex">
+                                                                    <div key={windMitigation.Id} class="slds-m-bottom_small">
+                                                                        <div class="record-header">
+                                                                            <span>{windMitigation.displayName}</span>
+                                                                            <lightning-button-icon 
+                                                                                icon-name="utility:delete"
+                                                                                variant="destructive"
+                                                                                alternative-text="Delete"
+                                                                                title="Delete Wind Mitigation"
+                                                                                class="delete-icon"
+                                                                                data-location-index={locationIndex}
+                                                                                data-underwriting-index={underwritingIndex}
+                                                                                data-wind-mitigation-index={windMitigationIndex}
+                                                                                onclick={handleDeleteWindMitigation}>
+                                                                            </lightning-button-icon>
+                                                                        </div>
+                                                                        <div class="slds-grid slds-wrap slds-gutters">
+                                                                            <!-- Name -->
+                                                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                                <lightning-input 
+                                                                                    label="Name" 
+                                                                                    value={windMitigation.Name}
+                                                                                    required
+                                                                                    data-location-index={locationIndex}
+                                                                                    data-underwriting-index={underwritingIndex}
+                                                                                    data-wind-mitigation-index={windMitigationIndex}
+                                                                                    data-field-name="Name"
+                                                                                    data-field="Name"
+                                                                                    data-record-id={windMitigation.recordIdForValidation}
+                                                                                    data-object-type="Wind_Mitigation_Detail__c"
+                                                                                    onchange={handleWindMitigationChange}>
+                                                                                </lightning-input>
+                                                                            </div>
+                                                                            <!-- Building Code -->
+                                                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                                <lightning-input 
+                                                                                    label="Building Code" 
+                                                                                    value={windMitigation.Building_Code__c}
+                                                                                    data-location-index={locationIndex}
+                                                                                    data-underwriting-index={underwritingIndex}
+                                                                                    data-wind-mitigation-index={windMitigationIndex}
+                                                                                    data-field-name="Building_Code__c"
+                                                                                    data-field="Building_Code__c"
+                                                                                    data-record-id={windMitigation.recordIdForValidation}
+                                                                                    data-object-type="Wind_Mitigation_Detail__c"
+                                                                                    onchange={handleWindMitigationChange}>
+                                                                                </lightning-input>
+                                                                            </div>
+                                                                            <!-- Roof Deck Attachment -->
+                                                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                                <lightning-input 
+                                                                                    label="Roof Deck Attachment" 
+                                                                                    value={windMitigation.Roof_Deck_Attachment__c}
+                                                                                    data-location-index={locationIndex}
+                                                                                    data-underwriting-index={underwritingIndex}
+                                                                                    data-wind-mitigation-index={windMitigationIndex}
+                                                                                    data-field-name="Roof_Deck_Attachment__c"
+                                                                                    data-field="Roof_Deck_Attachment__c"
+                                                                                    data-record-id={windMitigation.recordIdForValidation}
+                                                                                    data-object-type="Wind_Mitigation_Detail__c"
+                                                                                    onchange={handleWindMitigationChange}>
+                                                                                </lightning-input>
+                                                                            </div>
+                                                                            <!-- Roof Wall Connection -->
+                                                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                                <lightning-input 
+                                                                                    label="Roof Wall Connection" 
+                                                                                    value={windMitigation.Roof_Wall_Connection__c}
+                                                                                    data-location-index={locationIndex}
+                                                                                    data-underwriting-index={underwritingIndex}
+                                                                                    data-wind-mitigation-index={windMitigationIndex}
+                                                                                    data-field-name="Roof_Wall_Connection__c"
+                                                                                    data-field="Roof_Wall_Connection__c"
+                                                                                    data-record-id={windMitigation.recordIdForValidation}
+                                                                                    data-object-type="Wind_Mitigation_Detail__c"
+                                                                                    onchange={handleWindMitigationChange}>
+                                                                                </lightning-input>
+                                                                            </div>
+                                                                            <!-- Dwelling Location -->
+                                                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                                <lightning-input 
+                                                                                    label="Dwelling Location" 
+                                                                                    value={windMitigation.Dwelling_Location__c}
+                                                                                    data-location-index={locationIndex}
+                                                                                    data-underwriting-index={underwritingIndex}
+                                                                                    data-wind-mitigation-index={windMitigationIndex}
+                                                                                    data-field-name="Dwelling_Location__c"
+                                                                                    data-field="Dwelling_Location__c"
+                                                                                    data-record-id={windMitigation.recordIdForValidation}
+                                                                                    data-object-type="Wind_Mitigation_Detail__c"
+                                                                                    onchange={handleWindMitigationChange}>
+                                                                                </lightning-input>
+                                                                            </div>
+                                                                            <!-- SWR -->
+                                                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                                <lightning-input 
+                                                                                    label="SWR" 
+                                                                                    value={windMitigation.SWR__c}
+                                                                                    data-location-index={locationIndex}
+                                                                                    data-underwriting-index={underwritingIndex}
+                                                                                    data-wind-mitigation-index={windMitigationIndex}
+                                                                                    data-field-name="SWR__c"
+                                                                                    data-field="SWR__c"
+                                                                                    data-record-id={windMitigation.recordIdForValidation}
+                                                                                    data-object-type="Wind_Mitigation_Detail__c"
+                                                                                    onchange={handleWindMitigationChange}>
+                                                                                </lightning-input>
+                                                                            </div>
+                                                                            <!-- Wind Speed Design -->
+                                                                            <div class="slds-col slds-size_6-of-12 slds-large-size_4-of-12">
+                                                                                <lightning-input 
+                                                                                    label="Wind Speed Design" 
+                                                                                    value={windMitigation.Wind_Speed_Design__c}
+                                                                                    data-location-index={locationIndex}
+                                                                                    data-underwriting-index={underwritingIndex}
+                                                                                    data-wind-mitigation-index={windMitigationIndex}
+                                                                                    data-field-name="Wind_Speed_Design__c"
+                                                                                    data-field="Wind_Speed_Design__c"
+                                                                                    data-record-id={windMitigation.recordIdForValidation}
+                                                                                    data-object-type="Wind_Mitigation_Detail__c"
+                                                                                    onchange={handleWindMitigationChange}>
+                                                                                </lightning-input>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </template>
+                                                            </template>
+                                                            
+                                                        </lightning-accordion-section>
+                                                        
+                                                        <!-- Reconstruction Cost Accordion Section -->
+                                                        <lightning-accordion-section 
+                                                            name="reconstructionCost"
+                                                            label={reconstructionCostLabel}
+                                                            class="custom-accordion-section">
+                                                            
+                                                            <div class="slds-m-bottom_small add-button-container">
+                                                                <lightning-button 
+                                                                    variant="neutral" 
+                                                                    label="Add Reconstruction Cost" 
+                                                                    icon-name="utility:add"
+                                                                    data-location-index={locationIndex}
+                                                                    data-underwriting-index={underwritingIndex}
+                                                                    onclick={handleAddReconstructionCost}
+                                                                    class="add-new-button">
+                                                                </lightning-button>
+                                                            </div>
+                                                            
+                                                            <template if:true={underwriting.reconstructionCostDetails}>
+                                                                <template for:each={underwriting.reconstructionCostDetails} for:item="reconstructionCost" for:index="reconstructionCostIndex">
+                                                                    <div key={reconstructionCost.Id} class="slds-m-bottom_small">
+                                                                        <div class="record-header">
+                                                                            <span>{reconstructionCost.displayName}</span>
+                                                                            <lightning-button-icon 
+                                                                                icon-name="utility:delete"
+                                                                                variant="destructive"
+                                                                                alternative-text="Delete"
+                                                                                title="Delete Reconstruction Cost"
+                                                                                class="delete-icon"
+                                                                                data-location-index={locationIndex}
+                                                                                data-underwriting-index={underwritingIndex}
+                                                                                data-reconstruction-cost-index={reconstructionCostIndex}
+                                                                                onclick={handleDeleteReconstructionCost}>
+                                                                            </lightning-button-icon>
+                                                                        </div>
+                                                                        <div class="slds-grid slds-wrap slds-gutters">
+                                                                            <!-- Name -->
+                                                                            <div class="slds-col slds-size_6-of-12 slds-large-size_3-of-12">
+                                                                                <lightning-input 
+                                                                                    label="Name" 
+                                                                                    value={reconstructionCost.Name}
+                                                                                    required
+                                                                                    data-location-index={locationIndex}
+                                                                                    data-underwriting-index={underwritingIndex}
+                                                                                    data-reconstruction-cost-index={reconstructionCostIndex}
+                                                                                    data-field-name="Name"
+                                                                                    data-field="Name"
+                                                                                    data-record-id={reconstructionCost.recordIdForValidation}
+                                                                                    data-object-type="Recontruction_Cost_Estimator_Detail__c"
+                                                                                    onchange={handleReconstructionCostChange}>
+                                                                                </lightning-input>
+                                                                            </div>
+                                                                            <!-- Site Access -->
+                                                                            <div class="slds-col slds-size_6-of-12 slds-large-size_3-of-12">
+                                                                                <lightning-combobox 
+                                                                                    label="Site Access" 
+                                                                                    value={reconstructionCost.Site_Access__c}
+                                                                                    options={siteAccessOptions}
+                                                                                    data-location-index={locationIndex}
+                                                                                    data-underwriting-index={underwritingIndex}
+                                                                                    data-reconstruction-cost-index={reconstructionCostIndex}
+                                                                                    data-field-name="Site_Access__c"
+                                                                                    data-field="Site_Access__c"
+                                                                                    data-record-id={reconstructionCost.recordIdForValidation}
+                                                                                    data-object-type="Recontruction_Cost_Estimator_Detail__c"
+                                                                                    onchange={handleReconstructionCostChange}>
+                                                                                </lightning-combobox>
+                                                                            </div>
+                                                                            <!-- Foundation Shape -->
+                                                                            <div class="slds-col slds-size_6-of-12 slds-large-size_3-of-12">
+                                                                                <lightning-combobox 
+                                                                                    label="Foundation Shape" 
+                                                                                    value={reconstructionCost.Foundation_Shape__c}
+                                                                                    options={foundationShapeOptions}
+                                                                                    data-location-index={locationIndex}
+                                                                                    data-underwriting-index={underwritingIndex}
+                                                                                    data-reconstruction-cost-index={reconstructionCostIndex}
+                                                                                    data-field-name="Foundation_Shape__c"
+                                                                                    data-field="Foundation_Shape__c"
+                                                                                    data-record-id={reconstructionCost.recordIdForValidation}
+                                                                                    data-object-type="Recontruction_Cost_Estimator_Detail__c"
+                                                                                    onchange={handleReconstructionCostChange}>
+                                                                                </lightning-combobox>
+                                                                            </div>
+                                                                            <!-- Average Wall Height -->
+                                                                            <div class="slds-col slds-size_6-of-12 slds-large-size_3-of-12">
+                                                                                <lightning-combobox 
+                                                                                    label="Average Wall Height" 
+                                                                                    value={reconstructionCost.Avg_Wall_height__c}
+                                                                                    options={avgWallHeightOptions}
+                                                                                    data-location-index={locationIndex}
+                                                                                    data-underwriting-index={underwritingIndex}
+                                                                                    data-reconstruction-cost-index={reconstructionCostIndex}
+                                                                                    data-field-name="Avg_Wall_height__c"
+                                                                                    data-field="Avg_Wall_height__c"
+                                                                                    data-record-id={reconstructionCost.recordIdForValidation}
+                                                                                    data-object-type="Recontruction_Cost_Estimator_Detail__c"
+                                                                                    onchange={handleReconstructionCostChange}>
+                                                                                </lightning-combobox>
+                                                                            </div>
+                                                                            <!-- Quality Grade -->
+                                                                            <div class="slds-col slds-size_6-of-12 slds-large-size_3-of-12">
+                                                                                <lightning-combobox 
+                                                                                    label="Quality Grade" 
+                                                                                    value={reconstructionCost.Quality_Grade__c}
+                                                                                    options={qualityGradeOptions}
+                                                                                    data-location-index={locationIndex}
+                                                                                    data-underwriting-index={underwritingIndex}
+                                                                                    data-reconstruction-cost-index={reconstructionCostIndex}
+                                                                                    data-field-name="Quality_Grade__c"
+                                                                                    data-field="Quality_Grade__c"
+                                                                                    data-record-id={reconstructionCost.recordIdForValidation}
+                                                                                    data-object-type="Recontruction_Cost_Estimator_Detail__c"
+                                                                                    onchange={handleReconstructionCostChange}>
+                                                                                </lightning-combobox>
+                                                                            </div>
+                                                                            <!-- Square Feet -->
+                                                                            <div class="slds-col slds-size_6-of-12 slds-large-size_3-of-12">
+                                                                                <lightning-input 
+                                                                                    label="Square Feet" 
+                                                                                    value={reconstructionCost.Square_Feet__c}
+                                                                                    type="text"
+                                                                                    data-location-index={locationIndex}
+                                                                                    data-underwriting-index={underwritingIndex}
+                                                                                    data-reconstruction-cost-index={reconstructionCostIndex}
+                                                                                    data-field-name="Square_Feet__c"
+                                                                                    data-field="Square_Feet__c"
+                                                                                    data-record-id={reconstructionCost.recordIdForValidation}
+                                                                                    data-object-type="Recontruction_Cost_Estimator_Detail__c"
+                                                                                    onchange={handleReconstructionCostChange}>
+                                                                                </lightning-input>
+                                                                            </div>
+                                                                            <!-- Type -->
+                                                                            <div class="slds-col slds-size_6-of-12 slds-large-size_3-of-12">
+                                                                                <lightning-combobox 
+                                                                                    label="Type" 
+                                                                                    value={reconstructionCost.Type__c}
+                                                                                    options={typeOptions}
+                                                                                    data-location-index={locationIndex}
+                                                                                    data-underwriting-index={underwritingIndex}
+                                                                                    data-reconstruction-cost-index={reconstructionCostIndex}
+                                                                                    data-field-name="Type__c"
+                                                                                    data-field="Type__c"
+                                                                                    data-record-id={reconstructionCost.recordIdForValidation}
+                                                                                    data-object-type="Recontruction_Cost_Estimator_Detail__c"
+                                                                                    onchange={handleReconstructionCostChange}>
+                                                                                </lightning-combobox>
+                                                                            </div>
+                                                                            <!-- Total -->
+                                                                            <div class="slds-col slds-size_6-of-12 slds-large-size_3-of-12">
+                                                                                <lightning-input 
+                                                                                    label="Total" 
+                                                                                    value={reconstructionCost.Total__c}
+                                                                                    type="text"
+                                                                                    data-location-index={locationIndex}
+                                                                                    data-underwriting-index={underwritingIndex}
+                                                                                    data-reconstruction-cost-index={reconstructionCostIndex}
+                                                                                    data-field-name="Total__c"
+                                                                                    data-field="Total__c"
+                                                                                    data-record-id={reconstructionCost.recordIdForValidation}
+                                                                                    data-object-type="Recontruction_Cost_Estimator_Detail__c"
+                                                                                    onchange={handleReconstructionCostChange}>
+                                                                                </lightning-input>
+                                                                            </div>
+                                                                            <!-- Kitchen Type -->
+                                                                            <div class="slds-col slds-size_6-of-12 slds-large-size_3-of-12">
+                                                                                <lightning-combobox 
+                                                                                    label="Kitchen Type" 
+                                                                                    value={reconstructionCost.Kitchen_Type__c}
+                                                                                    options={kitchenTypeOptions}
+                                                                                    data-location-index={locationIndex}
+                                                                                    data-underwriting-index={underwritingIndex}
+                                                                                    data-reconstruction-cost-index={reconstructionCostIndex}
+                                                                                    data-field-name="Kitchen_Type__c"
+                                                                                    data-field="Kitchen_Type__c"
+                                                                                    data-record-id={reconstructionCost.recordIdForValidation}
+                                                                                    data-object-type="Recontruction_Cost_Estimator_Detail__c"
+                                                                                    onchange={handleReconstructionCostChange}>
+                                                                                </lightning-combobox>
+                                                                            </div>
+                                                                            <!-- Number of Kitchens -->
+                                                                            <div class="slds-col slds-size_6-of-12 slds-large-size_3-of-12">
+                                                                                <lightning-input 
+                                                                                    label="Number of Kitchens" 
+                                                                                    value={reconstructionCost.No_of_Kitchens__c}
+                                                                                    type="number"
+                                                                                    step="1"
+                                                                                    min="0"
+                                                                                    data-location-index={locationIndex}
+                                                                                    data-underwriting-index={underwritingIndex}
+                                                                                    data-reconstruction-cost-index={reconstructionCostIndex}
+                                                                                    data-field-name="No_of_Kitchens__c"
+                                                                                    data-field="No_of_Kitchens__c"
+                                                                                    data-record-id={reconstructionCost.recordIdForValidation}
+                                                                                    data-object-type="Recontruction_Cost_Estimator_Detail__c"
+                                                                                    onchange={handleReconstructionCostChange}>
+                                                                                </lightning-input>
+                                                                            </div>
+                                                                            <!-- Full Baths -->
+                                                                            <div class="slds-col slds-size_6-of-12 slds-large-size_3-of-12">
+                                                                                <lightning-combobox 
+                                                                                    label="Full Baths" 
+                                                                                    value={reconstructionCost.Full_Baths__c}
+                                                                                    options={qualityGradeOptions}
+                                                                                    data-location-index={locationIndex}
+                                                                                    data-underwriting-index={underwritingIndex}
+                                                                                    data-reconstruction-cost-index={reconstructionCostIndex}
+                                                                                    data-field-name="Full_Baths__c"
+                                                                                    data-field="Full_Baths__c"
+                                                                                    data-record-id={reconstructionCost.recordIdForValidation}
+                                                                                    data-object-type="Recontruction_Cost_Estimator_Detail__c"
+                                                                                    onchange={handleReconstructionCostChange}>
+                                                                                </lightning-combobox>
+                                                                            </div>
+                                                                            <!-- Number of Full Baths -->
+                                                                            <div class="slds-col slds-size_6-of-12 slds-large-size_3-of-12">
+                                                                                <lightning-input 
+                                                                                    label="Number of Full Baths" 
+                                                                                    value={reconstructionCost.No_of_Full_Baths__c}
+                                                                                    type="number"
+                                                                                    step="1"
+                                                                                    min="0"
+                                                                                    data-location-index={locationIndex}
+                                                                                    data-underwriting-index={underwritingIndex}
+                                                                                    data-reconstruction-cost-index={reconstructionCostIndex}
+                                                                                    data-field-name="No_of_Full_Baths__c"
+                                                                                    data-field="No_of_Full_Baths__c"
+                                                                                    data-record-id={reconstructionCost.recordIdForValidation}
+                                                                                    data-object-type="Recontruction_Cost_Estimator_Detail__c"
+                                                                                    onchange={handleReconstructionCostChange}>
+                                                                                </lightning-input>
+                                                                            </div>
+                                                                            <!-- Half Baths -->
+                                                                            <div class="slds-col slds-size_6-of-12 slds-large-size_3-of-12">
+                                                                                <lightning-combobox 
+                                                                                    label="Half Baths" 
+                                                                                    value={reconstructionCost.Half_Baths__c}
+                                                                                    options={qualityGradeOptions}
+                                                                                    data-location-index={locationIndex}
+                                                                                    data-underwriting-index={underwritingIndex}
+                                                                                    data-reconstruction-cost-index={reconstructionCostIndex}
+                                                                                    data-field-name="Half_Baths__c"
+                                                                                    data-field="Half_Baths__c"
+                                                                                    data-record-id={reconstructionCost.recordIdForValidation}
+                                                                                    data-object-type="Recontruction_Cost_Estimator_Detail__c"
+                                                                                    onchange={handleReconstructionCostChange}>
+                                                                                </lightning-combobox>
+                                                                            </div>
+                                                                            <!-- Number of Half Baths -->
+                                                                            <div class="slds-col slds-size_6-of-12 slds-large-size_3-of-12">
+                                                                                <lightning-input 
+                                                                                    label="Number of Half Baths" 
+                                                                                    value={reconstructionCost.No_of_Half_Baths__c}
+                                                                                    type="number"
+                                                                                    step="1"
+                                                                                    min="0"
+                                                                                    data-location-index={locationIndex}
+                                                                                    data-underwriting-index={underwritingIndex}
+                                                                                    data-reconstruction-cost-index={reconstructionCostIndex}
+                                                                                    data-field-name="No_of_Half_Baths__c"
+                                                                                    data-field="No_of_Half_Baths__c"
+                                                                                    data-record-id={reconstructionCost.recordIdForValidation}
+                                                                                    data-object-type="Recontruction_Cost_Estimator_Detail__c"
+                                                                                    onchange={handleReconstructionCostChange}>
+                                                                                </lightning-input>
+                                                                            </div>
+                                                                            <!-- Garage Type -->
+                                                                            <div class="slds-col slds-size_6-of-12 slds-large-size_3-of-12">
+                                                                                <lightning-combobox 
+                                                                                    label="Garage Type" 
+                                                                                    value={reconstructionCost.Garage_Type__c}
+                                                                                    options={garageTypeOptions}
+                                                                                    data-location-index={locationIndex}
+                                                                                    data-underwriting-index={underwritingIndex}
+                                                                                    data-reconstruction-cost-index={reconstructionCostIndex}
+                                                                                    data-field-name="Garage_Type__c"
+                                                                                    data-field="Garage_Type__c"
+                                                                                    data-record-id={reconstructionCost.recordIdForValidation}
+                                                                                    data-object-type="Recontruction_Cost_Estimator_Detail__c"
+                                                                                    onchange={handleReconstructionCostChange}>
+                                                                                </lightning-combobox>
+                                                                            </div>
+                                                                            <!-- Capacity -->
+                                                                            <div class="slds-col slds-size_6-of-12 slds-large-size_3-of-12">
+                                                                                <lightning-combobox 
+                                                                                    label="Capacity" 
+                                                                                    value={reconstructionCost.Capacity__c}
+                                                                                    options={capacityOptions}
+                                                                                    data-location-index={locationIndex}
+                                                                                    data-underwriting-index={underwritingIndex}
+                                                                                    data-reconstruction-cost-index={reconstructionCostIndex}
+                                                                                    data-field-name="Capacity__c"
+                                                                                    data-field="Capacity__c"
+                                                                                    data-record-id={reconstructionCost.recordIdForValidation}
+                                                                                    data-object-type="Recontruction_Cost_Estimator_Detail__c"
+                                                                                    onchange={handleReconstructionCostChange}>
+                                                                                </lightning-combobox>
+                                                                            </div>
+                                                                            <!-- Central Heating Air -->
+                                                                            <div class="slds-col slds-size_6-of-12 slds-large-size_3-of-12">
+                                                                                <div class="toggle-with-label">
+                                                                                    <label class="toggle-label-above">Central Heating Air</label>
+                                                                                    <lightning-input 
+                                                                                        label="Central Heating Air"
+                                                                                        variant="label-hidden"
+                                                                                        type="toggle"
+                                                                                        checked={reconstructionCost.Central_Heating_Air__c}
+                                                                                        data-location-index={locationIndex}
+                                                                                        data-underwriting-index={underwritingIndex}
+                                                                                        data-reconstruction-cost-index={reconstructionCostIndex}
+                                                                                        data-field-name="Central_Heating_Air__c"
+                                                                                        data-field="Central_Heating_Air__c"
+                                                                                        data-record-id={reconstructionCost.recordIdForValidation}
+                                                                                        data-object-type="Recontruction_Cost_Estimator_Detail__c"
+                                                                                        onchange={handleReconstructionCostChange}>
+                                                                                    </lightning-input>
+                                                                                </div>
+                                                                            </div>
+                                                                            <!-- Number of Fireplaces -->
+                                                                            <div class="slds-col slds-size_6-of-12 slds-large-size_3-of-12">
+                                                                                <lightning-input 
+                                                                                    label="Number of Fireplaces" 
+                                                                                    value={reconstructionCost.No_of_Fireplaces__c}
+                                                                                    type="number"
+                                                                                    step="1"
+                                                                                    min="0"
+                                                                                    data-location-index={locationIndex}
+                                                                                    data-underwriting-index={underwritingIndex}
+                                                                                    data-reconstruction-cost-index={reconstructionCostIndex}
+                                                                                    data-field-name="No_of_Fireplaces__c"
+                                                                                    data-field="No_of_Fireplaces__c"
+                                                                                    data-record-id={reconstructionCost.recordIdForValidation}
+                                                                                    data-object-type="Recontruction_Cost_Estimator_Detail__c"
+                                                                                    onchange={handleReconstructionCostChange}>
+                                                                                </lightning-input>
+                                                                            </div>
+                                                                            <!-- Carpet Percent -->
+                                                                            <div class="slds-col slds-size_6-of-12 slds-large-size_2-of-12">
+                                                                                <lightning-input 
+                                                                                    label="Carpet %" 
+                                                                                    value={reconstructionCost.Carpet_Percent__c}
+                                                                                    type="number"
+                                                                                    step="0.01"
+                                                                                    min="0"
+                                                                                    max="100"
+                                                                                    data-location-index={locationIndex}
+                                                                                    data-underwriting-index={underwritingIndex}
+                                                                                    data-reconstruction-cost-index={reconstructionCostIndex}
+                                                                                    data-field-name="Carpet_Percent__c"
+                                                                                    data-field="Carpet_Percent__c"
+                                                                                    data-record-id={reconstructionCost.recordIdForValidation}
+                                                                                    data-object-type="Recontruction_Cost_Estimator_Detail__c"
+                                                                                    onchange={handleReconstructionCostChange}>
+                                                                                </lightning-input>
+                                                                            </div>
+                                                                            <!-- Hardwood Percent -->
+                                                                            <div class="slds-col slds-size_6-of-12 slds-large-size_2-of-12">
+                                                                                <lightning-input 
+                                                                                    label="Hardwood %" 
+                                                                                    value={reconstructionCost.Hardwood_Percent__c}
+                                                                                    type="number"
+                                                                                    step="0.01"
+                                                                                    min="0"
+                                                                                    max="100"
+                                                                                    data-location-index={locationIndex}
+                                                                                    data-underwriting-index={underwritingIndex}
+                                                                                    data-reconstruction-cost-index={reconstructionCostIndex}
+                                                                                    data-field-name="Hardwood_Percent__c"
+                                                                                    data-field="Hardwood_Percent__c"
+                                                                                    data-record-id={reconstructionCost.recordIdForValidation}
+                                                                                    data-object-type="Recontruction_Cost_Estimator_Detail__c"
+                                                                                    onchange={handleReconstructionCostChange}>
+                                                                                </lightning-input>
+                                                                            </div>
+                                                                            <!-- Tile Percent -->
+                                                                            <div class="slds-col slds-size_6-of-12 slds-large-size_2-of-12">
+                                                                                <lightning-input 
+                                                                                    label="Tile %" 
+                                                                                    value={reconstructionCost.Tile_Percent__c}
+                                                                                    type="number"
+                                                                                    step="0.01"
+                                                                                    min="0"
+                                                                                    max="100"
+                                                                                    data-location-index={locationIndex}
+                                                                                    data-underwriting-index={underwritingIndex}
+                                                                                    data-reconstruction-cost-index={reconstructionCostIndex}
+                                                                                    data-field-name="Tile_Percent__c"
+                                                                                    data-field="Tile_Percent__c"
+                                                                                    data-record-id={reconstructionCost.recordIdForValidation}
+                                                                                    data-object-type="Recontruction_Cost_Estimator_Detail__c"
+                                                                                    onchange={handleReconstructionCostChange}>
+                                                                                </lightning-input>
+                                                                            </div>
+                                                                            <!-- Vinyl Percent -->
+                                                                            <div class="slds-col slds-size_6-of-12 slds-large-size_2-of-12">
+                                                                                <lightning-input 
+                                                                                    label="Vinyl %" 
+                                                                                    value={reconstructionCost.Vinyl_Percent__c}
+                                                                                    type="number"
+                                                                                    step="0.01"
+                                                                                    min="0"
+                                                                                    max="100"
+                                                                                    data-location-index={locationIndex}
+                                                                                    data-underwriting-index={underwritingIndex}
+                                                                                    data-reconstruction-cost-index={reconstructionCostIndex}
+                                                                                    data-field-name="Vinyl_Percent__c"
+                                                                                    data-field="Vinyl_Percent__c"
+                                                                                    data-record-id={reconstructionCost.recordIdForValidation}
+                                                                                    data-object-type="Recontruction_Cost_Estimator_Detail__c"
+                                                                                    onchange={handleReconstructionCostChange}>
+                                                                                </lightning-input>
+                                                                            </div>
+                                                                            <!-- Laminate Percent -->
+                                                                            <div class="slds-col slds-size_6-of-12 slds-large-size_2-of-12">
+                                                                                <lightning-input 
+                                                                                    label="Laminate %" 
+                                                                                    value={reconstructionCost.Laminate_Percent__c}
+                                                                                    type="number"
+                                                                                    step="0.01"
+                                                                                    min="0"
+                                                                                    max="100"
+                                                                                    data-location-index={locationIndex}
+                                                                                    data-underwriting-index={underwritingIndex}
+                                                                                    data-reconstruction-cost-index={reconstructionCostIndex}
+                                                                                    data-field-name="Laminate_Percent__c"
+                                                                                    data-field="Laminate_Percent__c"
+                                                                                    data-record-id={reconstructionCost.recordIdForValidation}
+                                                                                    data-object-type="Recontruction_Cost_Estimator_Detail__c"
+                                                                                    onchange={handleReconstructionCostChange}>
+                                                                                </lightning-input>
+                                                                            </div>
+                                                                            <!-- Marble Percent -->
+                                                                            <div class="slds-col slds-size_6-of-12 slds-large-size_2-of-12">
+                                                                                <lightning-input 
+                                                                                    label="Marble %" 
+                                                                                    value={reconstructionCost.Marble_Percent__c}
+                                                                                    type="number"
+                                                                                    step="0.01"
+                                                                                    min="0"
+                                                                                    max="100"
+                                                                                    data-location-index={locationIndex}
+                                                                                    data-underwriting-index={underwritingIndex}
+                                                                                    data-reconstruction-cost-index={reconstructionCostIndex}
+                                                                                    data-field-name="Marble_Percent__c"
+                                                                                    data-field="Marble_Percent__c"
+                                                                                    data-record-id={reconstructionCost.recordIdForValidation}
+                                                                                    data-object-type="Recontruction_Cost_Estimator_Detail__c"
+                                                                                    onchange={handleReconstructionCostChange}>
+                                                                                </lightning-input>
+                                                                            </div>
+                                                                            <!-- Terrazzo Percent -->
+                                                                            <div class="slds-col slds-size_6-of-12 slds-large-size_2-of-12">
+                                                                                <lightning-input 
+                                                                                    label="Terrazzo %" 
+                                                                                    value={reconstructionCost.Terrazzo_Percent__c}
+                                                                                    type="number"
+                                                                                    step="0.01"
+                                                                                    min="0"
+                                                                                    max="100"
+                                                                                    data-location-index={locationIndex}
+                                                                                    data-underwriting-index={underwritingIndex}
+                                                                                    data-reconstruction-cost-index={reconstructionCostIndex}
+                                                                                    data-field-name="Terrazzo_Percent__c"
+                                                                                    data-field="Terrazzo_Percent__c"
+                                                                                    data-record-id={reconstructionCost.recordIdForValidation}
+                                                                                    data-object-type="Recontruction_Cost_Estimator_Detail__c"
+                                                                                    onchange={handleReconstructionCostChange}>
+                                                                                </lightning-input>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </template>
+                                                            </template>
+                                                            
+                                                        </lightning-accordion-section>
+                                                        
+                                                    </lightning-accordion>
+                                                </div>
+                                                        
+                                                    </lightning-accordion-section>
+                                                </template>
+                                            </lightning-accordion>
+                                        </template>
+                                    </div>
+                                </div>
+                            </template>
+                        </template>
+                    </div>
+                </lightning-accordion-section>
+
+                <!-- Additional Interests Section -->
+                <lightning-accordion-section 
+                    name="additionalInterests" 
+                    label={additionalInterestsLabel}
+                    class="custom-accordion-section">
+                    
+                    <div class="slds-grid slds-wrap slds-gutters">
+                        <div class="slds-col slds-size_12-of-12">
+                            <div class="slds-m-bottom_small add-button-container">
+                                <lightning-button 
+                                    variant="neutral" 
+                                    label="Add Additional Interest" 
+                                    icon-name="utility:add"
+                                    onclick={handleAddAdditionalInterest}
+                                    class="add-new-button">
+                                </lightning-button>
+                            </div>
+                        </div>
+                        
+                        <template if:true={data.additionalInterests}>
+                            <template for:each={data.additionalInterests} for:item="interest" for:index="interestIndex">
+                                <div key={interest.Id} class="slds-col slds-size_12-of-12 slds-box slds-m-bottom_small">
+                                    <!-- Record Header with Delete Button -->
+                                    <div class="record-header">
+                                        <span>{interest.displayName}</span>
+                                        <lightning-button-icon 
+                                            icon-name="utility:delete"
+                                            variant="destructive"
+                                            alternative-text="Delete"
+                                            title="Delete Additional Interest"
+                                            class="delete-icon"
+                                            data-interest-index={interestIndex}
+                                            onclick={handleDeleteAdditionalInterest}>
+                                        </lightning-button-icon>
+                                    </div>
+                                    <div class="slds-grid slds-wrap slds-gutters">
+                                        <div class="slds-col slds-size_11-of-12">
+                                            <div class="slds-grid slds-wrap slds-gutters">
+                                                <!-- Name -->
+                                                <div class="slds-col slds-size_6-of-12 slds-large-size_3-of-12">
+                                                    <lightning-input 
+                                                        label="Name"
+                                                        value={interest.Name}
+                                                        required
+                                                        data-interest-index={interestIndex}
+                                                        data-field-name="Name"
+                                                        data-field="Name"
+                                                        data-record-id={interest.recordIdForValidation}
+                                                        data-object-type="Additional_Interest__c"
+                                                        onchange={handleAdditionalInterestChange}>
+                                                    </lightning-input>
+                                                </div>
+                                                <!-- Interest Type -->
+                                                <div class="slds-col slds-size_6-of-12 slds-large-size_2-of-12">
+                                                    <lightning-input 
+                                                        label="Interest Type"
+                                                        value={interest.Type__c}
+                                                        required
+                                                        data-interest-index={interestIndex}
+                                                        data-field-name="Type__c"
+                                                        data-field="Type__c"
+                                                        data-record-id={interest.recordIdForValidation}
+                                                        data-object-type="Additional_Interest__c"
+                                                        onchange={handleAdditionalInterestChange}>
+                                                    </lightning-input>
+                                                </div>
+                                                <!-- Interest Address - Street 1 -->
+                                                <div class="slds-col slds-size_12-of-12 slds-large-size_4-of-12">
+                                                    <lightning-input 
+                                                        label="Interest Address - Street 1"
+                                                        value={interest.Address_Street_1__c}
+                                                        data-interest-index={interestIndex}
+                                                        data-field-name="Address_Street_1__c"
+                                                        data-field="Address_Street_1__c"
+                                                        data-record-id={interest.recordIdForValidation}
+                                                        data-object-type="Additional_Interest__c"
+                                                        onchange={handleAdditionalInterestChange}>
+                                                    </lightning-input>
+                                                </div>
+                                                <!-- Interest Address - City -->
+                                                <div class="slds-col slds-size_6-of-12 slds-large-size_2-of-12">
+                                                    <lightning-input 
+                                                        label="Interest Address - City"
+                                                        value={interest.City__c}
+                                                        data-interest-index={interestIndex}
+                                                        data-field-name="City__c"
+                                                        data-field="City__c"
+                                                        data-record-id={interest.recordIdForValidation}
+                                                        data-object-type="Additional_Interest__c"
+                                                        onchange={handleAdditionalInterestChange}>
+                                                    </lightning-input>
+                                                </div>
+                                                <!-- Interest Address - State -->
+                                                <div class="slds-col slds-size_6-of-12 slds-large-size_1-of-12">
+                                                    <lightning-input 
+                                                        label="Interest Address - State"
+                                                        value={interest.State__c}
+                                                        data-interest-index={interestIndex}
+                                                        data-field-name="State__c"
+                                                        data-field="State__c"
+                                                        data-record-id={interest.recordIdForValidation}
+                                                        data-object-type="Additional_Interest__c"
+                                                        onchange={handleAdditionalInterestChange}>
+                                                    </lightning-input>
+                                                </div>
+                                                <!-- Interest Address - Zip -->
+                                                <div class="slds-col slds-size_6-of-12 slds-large-size_2-of-12">
+                                                    <lightning-input 
+                                                        label="Interest Address - Zip"
+                                                        value={interest.Zip__c}
+                                                        data-interest-index={interestIndex}
+                                                        data-field-name="Zip__c"
+                                                        data-field="Zip__c"
+                                                        data-record-id={interest.recordIdForValidation}
+                                                        data-object-type="Additional_Interest__c"
+                                                        onchange={handleAdditionalInterestChange}>
+                                                    </lightning-input>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </template>
+                        </template>
+                    </div>
+                </lightning-accordion-section>
+            </lightning-accordion>
+        </div>
+        
+        <!-- Action Buttons at Bottom -->
+        <div class="slds-card__footer">
+            <div class="slds-align_absolute-center">
+                <lightning-button 
+                    variant="neutral" 
+                    label="Cancel" 
+                    title="Cancel Changes"
+                    onclick={handleCancel}
+                    class="slds-m-right_small"
+                    disabled={isLoading}>
+                </lightning-button>
+                <lightning-button 
+                    variant="brand" 
+                    label="Save All Changes" 
+                    title="Save All Changes"
+                    onclick={handleSave}
+                    disabled={isLoading}>
+                </lightning-button>
+            </div>
+        </div>
+    </div>
+</template>

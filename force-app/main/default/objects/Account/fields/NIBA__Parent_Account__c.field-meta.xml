@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NIBA__Parent_Account__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <deprecated>false</deprecated>
+    <description>Each Account that was created as a division to data segregation has to reference on the parent division. It allows to aggregate data on different
+account levels due to the reporting flexibility requirements. Up to 4 levels of hierarchy to the reports’ appliance. Could be in use as a reference to capture the underlying carriers in association with An Agent/Placing Intermediary, A Pool or Consortium or MGA.</description>
+    <label>Parent Account</label>
+    <referenceTo>Account</referenceTo>
+    <relationshipLabel>Accounts (Parent Account)</relationshipLabel>
+    <relationshipName>Accounts1</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Lookup</type>
+</CustomField>

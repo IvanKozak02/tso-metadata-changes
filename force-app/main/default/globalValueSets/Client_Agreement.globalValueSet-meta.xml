@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Direct Consumer agreement</fullName>
+        <default>false</default>
+        <label>Direct Consumer agreement</label>
+    </customValue>
+    <customValue>
+        <fullName>Direct commercial agreement</fullName>
+        <default>false</default>
+        <label>Direct commercial agreement</label>
+    </customValue>
+    <customValue>
+        <fullName>Direct procurement agreement</fullName>
+        <default>false</default>
+        <label>Direct procurement agreement</label>
+    </customValue>
+    <customValue>
+        <fullName>Surety agreement</fullName>
+        <default>false</default>
+        <label>Surety agreement</label>
+    </customValue>
+    <customValue>
+        <fullName>Intermediary client agreement</fullName>
+        <default>false</default>
+        <label>Intermediary client agreement</label>
+    </customValue>
+    <customValue>
+        <fullName>Reinsurance client agreement</fullName>
+        <default>false</default>
+        <label>Reinsurance client agreement</label>
+    </customValue>
+    <customValue>
+        <fullName>Client money agreement</fullName>
+        <default>false</default>
+        <label>Client money agreement</label>
+    </customValue>
+    <customValue>
+        <fullName>Introducer agreement</fullName>
+        <default>false</default>
+        <label>Introducer agreement</label>
+    </customValue>
+    <customValue>
+        <fullName>IAR agreement</fullName>
+        <default>false</default>
+        <label>IAR agreement</label>
+    </customValue>
+    <description>f-PBI46085-HIBLADO-140-HIBL-161-HIBL-691-Create_fields_on_Agreement_object</description>
+    <masterLabel>Client Agreement</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

@@ -1,0 +1,769 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fieldSets>
+        <label><!-- LookupSearchFields --></label>
+        <name>NIBA__LookupSearchFields</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- SearchResultDisplayFields --></label>
+        <name>NIBA__SearchResultDisplayFields</name>
+    </fieldSets>
+    <layouts>
+        <layout>Account Layout</layout>
+        <sections>
+            <label><!-- Documents --></label>
+            <section>Documents</section>
+        </sections>
+        <sections>
+            <label><!-- Notes --></label>
+            <section>Notes</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Account_Client_Non_Package</layout>
+        <sections>
+            <label><!-- Accounting Information --></label>
+            <section>Accounting Information</section>
+        </sections>
+        <sections>
+            <label><!-- Address Information --></label>
+            <section>Address Information</section>
+        </sections>
+        <sections>
+            <label><!-- Contact Infromation --></label>
+            <section>Contact Infromation</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Dates --></label>
+            <section>Dates</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Account_Non_Package</layout>
+        <sections>
+            <label><!-- Company Information --></label>
+            <section>Company Information</section>
+        </sections>
+        <sections>
+            <label><!-- Finanacial Details --></label>
+            <section>Finanacial Details</section>
+        </sections>
+        <sections>
+            <label><!-- Other Information --></label>
+            <section>Other Information</section>
+        </sections>
+        <sections>
+            <label><!-- Remuneration Details --></label>
+            <section>Remuneration Details</section>
+        </sections>
+        <sections>
+            <label><!-- Screening Details --></label>
+            <section>Screening Details</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Accounting_Non_Package</layout>
+        <sections>
+            <label><!-- Financial Details --></label>
+            <section>Financial Details</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Broker</layout>
+        <sections>
+            <label><!-- Accounting Information --></label>
+            <section>Accounting Information</section>
+        </sections>
+        <sections>
+            <label><!-- Contact Information --></label>
+            <section>Contact Information</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Dates --></label>
+            <section>Dates</section>
+        </sections>
+        <sections>
+            <label><!-- מסמכים --></label>
+            <section>מסמכים</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Broker_Non_Package</layout>
+        <sections>
+            <label><!-- Accounting Information --></label>
+            <section>Accounting Information</section>
+        </sections>
+        <sections>
+            <label><!-- Contact Information --></label>
+            <section>Contact Information</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Dates --></label>
+            <section>Dates</section>
+        </sections>
+        <sections>
+            <label><!-- מסמכים --></label>
+            <section>מסמכים</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Bureau_Non_Package</layout>
+        <sections>
+            <label><!-- Account Information --></label>
+            <section>Account Information</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Financial Details --></label>
+            <section>Financial Details</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Business_Non_Package</layout>
+        <sections>
+            <label><!-- Company Information --></label>
+            <section>Company Information</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Financial Details --></label>
+            <section>Financial Details</section>
+        </sections>
+        <sections>
+            <label><!-- Other Information --></label>
+            <section>Other Information</section>
+        </sections>
+        <sections>
+            <label><!-- Remuneration Details --></label>
+            <section>Remuneration Details</section>
+        </sections>
+        <sections>
+            <label><!-- Screening Details --></label>
+            <section>Screening Details</section>
+        </sections>
+        <sections>
+            <label><!-- Security Ratings --></label>
+            <section>Security Ratings</section>
+        </sections>
+        <sections>
+            <label><!-- Surplus Lines License --></label>
+            <section>Surplus Lines License</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Carrier_Non_Package</layout>
+        <sections>
+            <label><!-- Additional information --></label>
+            <section>Additional information</section>
+        </sections>
+        <sections>
+            <label><!-- Company Information --></label>
+            <section>Company Information</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Financial Details --></label>
+            <section>Financial Details</section>
+        </sections>
+        <sections>
+            <label><!-- Security Information --></label>
+            <section>Security Information</section>
+        </sections>
+        <sections>
+            <label><!-- Security Ratings --></label>
+            <section>Security Ratings</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Houshold_Non_Package</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- מסמכים --></label>
+            <section>מסמכים</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>IBA Account Page Layout</layout>
+        <sections>
+            <label><!-- Account Information --></label>
+            <section>Account Information</section>
+        </sections>
+        <sections>
+            <label><!-- Address Information --></label>
+            <section>Address Information</section>
+        </sections>
+        <sections>
+            <label><!-- Bank Account Details --></label>
+            <section>Bank Account Details</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- IBA Accounting Information --></label>
+            <section>IBA Accounting Information</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Legal Entity Account Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Grouping and Permission --></label>
+            <section>Grouping and Permission</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Legal_Entity_Non_Package</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Grouping and Permission --></label>
+            <section>Grouping and Permission</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Managing_Agent_Non_Package</layout>
+        <sections>
+            <label><!-- Account Information --></label>
+            <section>Account Information</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Syndicate</layout>
+        <sections>
+            <label><!-- Accounting Information --></label>
+            <section>Accounting Information</section>
+        </sections>
+        <sections>
+            <label><!-- Business Information --></label>
+            <section>Business Information</section>
+        </sections>
+        <sections>
+            <label><!-- Contact Information --></label>
+            <section>Contact Information</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Dates --></label>
+            <section>Dates</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Third _Party_Non_Package</layout>
+        <sections>
+            <label><!-- Company Information --></label>
+            <section>Company Information</section>
+        </sections>
+        <sections>
+            <label><!-- Finanacial Details --></label>
+            <section>Finanacial Details</section>
+        </sections>
+        <sections>
+            <label><!-- Remuneration Details --></label>
+            <section>Remuneration Details</section>
+        </sections>
+        <sections>
+            <label><!-- Screening Details --></label>
+            <section>Screening Details</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <quickActions>
+        <label><!-- Account Update --></label>
+        <name>Account_Update</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Archive --></label>
+        <name>Archive</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Get Risk Rating Score --></label>
+        <name>Get_Risk_Rating_Score</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- New Client Agreement --></label>
+        <name>New_Client_Agreement</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- New Insurer Agreement --></label>
+        <name>New_Insurer_Agreement</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- New Third Party Agreement --></label>
+        <name>New_Third_Party_Agreement</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- New User Entity Association --></label>
+        <name>New_User_Entity_Association</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Request Account Permissions --></label>
+        <name>Request_Account_Permissions</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Test --></label>
+        <name>Test</name>
+    </quickActions>
+    <recordTypes>
+        <description><!-- ㅤ --></description>
+        <label><!-- Capacity Broker --></label>
+        <name>Capacity_Broker</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- Liabilities --></description>
+        <label><!-- Commercial Non- Property --></label>
+        <name>CommercialNonProperty</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- Customer Record Type --></description>
+        <label><!-- Customer --></label>
+        <name>Customer</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- Employee Record Type --></description>
+        <label><!-- Employee --></label>
+        <name>Employee</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- Accounts that are used for accounting, like bank deposit accounts --></description>
+        <label><!-- Accounting --></label>
+        <name>HPC_Collection__Accounting</name>
+    </recordTypes>
+    <recordTypes>
+        <description>Represents a level in the internal Organization hierarchy</description>
+        <label><!-- Legal Entity --></label>
+        <name>NBU__Legal_Entity</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- deprecated --></label>
+        <name>NClone__Household</name>
+    </recordTypes>
+    <recordTypes>
+        <description>Nominal Accounts for the IBA Module</description>
+        <label>IBA Nominal Account</label>
+        <name>NIBA__Accounting</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- tmp --></label>
+        <name>NIBA__tmp</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Master Account --></label>
+        <name>NORE__Master_Account</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- Agency Records --></description>
+        <label><!-- Agency --></label>
+        <name>Novidea_HPC__Agency</name>
+    </recordTypes>
+    <recordTypes>
+        <description>Broker who acts on behalf of the Insured and pays the Premium, normally after deducting their own Commission</description>
+        <label>Producing Intermediary</label>
+        <name>Novidea_HPC__Broker</name>
+    </recordTypes>
+    <recordTypes>
+        <description>Represents one of the London Market bureaux</description>
+        <label><!-- Bureau --></label>
+        <name>Novidea_HPC__Bureau</name>
+    </recordTypes>
+    <recordTypes>
+        <description>Represents the beneficiary of the Insurance Policy, or the Party paying the Premium</description>
+        <label>(Re)insured</label>
+        <name>Novidea_HPC__Business</name>
+    </recordTypes>
+    <recordTypes>
+        <description>Carrier of the Insurance Policy, normally the recipient of the Premium</description>
+        <label><!-- Carrier --></label>
+        <name>Novidea_HPC__Carrier</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- Household Records --></description>
+        <label><!-- Household --></label>
+        <name>Novidea_HPC__Household</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Managing Agent --></label>
+        <name>Novidea_HPC__Managing_Agent</name>
+    </recordTypes>
+    <recordTypes>
+        <description>Normally represents Party outside the distribution chain such as a Referrer Company, Loss Adjuster, Surveyor or Lawyer</description>
+        <label>Third Party</label>
+        <name>Novidea_HPC__Service_Company</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Syndicate --></label>
+        <name>Novidea_HPC__Syndicate</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Reinsured --></label>
+        <name>Reinsured</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Reinsurer --></label>
+        <name>Reinsurer</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Retrocedent --></label>
+        <name>Retrocedent</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Supplier --></label>
+        <name>Supplier</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Third Party --></label>
+        <name>Third_Party</name>
+    </recordTypes>
+    <validationRules>
+        <errorMessage><!-- You can only Archive pending Accounts --></errorMessage>
+        <name>AccountCanBeArchivedAfterPending</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- This action cannot be performed as Business Effective Date and Agreed Date depends on the Account Status. --></errorMessage>
+        <name>BussinessEffectiveAndAgreedDateRules</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- You do not have permission to edit this field, please contact S&amp;CP --></errorMessage>
+        <name>CannotUpdateFieldsWhileStatusNotPending</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- The Client Type value can&apos;t be changed after record is created and approved --></errorMessage>
+        <name>ClientTypeModifiedAfterCreation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Deactivation Date should be populated only for Temporary Approval / Temporary Qualified / Temporary Lapsed / Runoff  Account Status --></errorMessage>
+        <name>DeactivationDateBasedOnAccountStatus</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Group Reference can’t be different than the Master Account reference. --></errorMessage>
+        <name>Group_Ref_should_equal_Acc_Master_Ref</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- You cannot check the Indirect/Unqualified checkbox when you have Insured Products added to the account --></errorMessage>
+        <name>Insured_products_on_indirect_accounts</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- The Insurer Type value can&apos;t be changed after record is created --></errorMessage>
+        <name>InsurerTypeModifiedAfterCreation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Insurer Category is mandatory for Insurers --></errorMessage>
+        <name>Insurer_Category_should_be_filled</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Only Admin user can create Legal Entity --></errorMessage>
+        <name>Legal_Entity_Cannot_Be_Created_Or_Edited</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- An ‘Approved’ status only allows you to updated to the following statuses: ‘Qualified’, ‘Temporary approval’, ‘Temporary Qualified’, ‘Prohibited’, ‘Run off’, ‘Lapsed’ --></errorMessage>
+        <name>LimitStatusUpdateActive</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- A ‘Due Diligence Rejected’ status only allows you to updated to the following statuses: ‘Pending’ --></errorMessage>
+        <name>LimitStatusUpdateDueDiligenceRejected</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- A ‘Lapsed’ status only allows you to updated to the following statuses: ‘Approved’, ‘Qualified’, ‘Temporary approval’, ‘Temporary Qualified’, Prohibited’, ‘Run off’, ‘Close’ --></errorMessage>
+        <name>LimitStatusUpdateLapsed</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- A ‘Pending’ status only allows you to updated to the following statuses: ‘Approved’, ‘Qualified’, ‘Temporary approval’, ‘Temporary Qualified’, ‘Due Diligence Rejected’, ‘Archived’, ‘Prohibited’ --></errorMessage>
+        <name>LimitStatusUpdatePending</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- A ‘Qualified’ status only allows you to updated to the following statuses: ‘Approved’, ‘Temporary approval’, ‘Temporary Qualified’, ‘Prohibited’, ‘Run off’, ‘Lapsed’ --></errorMessage>
+        <name>LimitStatusUpdateQualified</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- A ‘Run off’ status only allows you to updated to the following statuses: ‘Closed’, ‘Temporary Qualified’ --></errorMessage>
+        <name>LimitStatusUpdateRunOff</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- A ‘Temporary approval’ status only allows you to updated to the following statuses: ‘Approved’, ‘Qualified’, &apos;Temporary Qualified‘, Temporary Lapsed’, ‘Prohibited’, ‘Run off’ --></errorMessage>
+        <name>LimitStatusUpdateTemporaryApproval</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- A ‘Temporary Lapsed’ status only allows you to updated to the following statuses: ‘Approved’, ‘Qualified’, ‘Temporary approval’, ‘Temporary Qualified’, ‘Prohibited’, ‘Run off’, ‘Lapsed’ --></errorMessage>
+        <name>LimitStatusUpdateTemporaryLapsed</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- A ‘Temporary Qualified’ status only allows you to updated to the following statuses: ‘Approved’, ‘Qualified’, ‘Temporary approval’, ‘Temporary Lapsed’, ‘Prohibited’, ‘Run off’ --></errorMessage>
+        <name>LimitStatusUpdateTemporaryQualified</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Only a SCP Approver user can update the Status of ‘Prohibited’, ‘Archived’ or ‘Closed’ --></errorMessage>
+        <name>LimitStatusUpdateToScpApprover</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Managing Agent should be filled when Bureau Type is Lloyd&apos;s --></errorMessage>
+        <name>Managing_Agent_required_when_BT_Lloyds</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- NBU__Legal_Entity_Base_Currency__c field is required on Legal Entity account --></errorMessage>
+        <name>NBU__Legal_Entity_Base_Currency_Not_Null</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- No permission to change Is Separate CMC \ TB Fields. --></errorMessage>
+        <name>NIBA__CMC_TB_Lock</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Select Account Type (Re)Insurer --></errorMessage>
+        <name>NIBA__Hold_Pot_Account_Checked_Re_Insurer</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- The &apos;(Re)Insurer type&apos; can not be Null in case of  &apos;(Re)Insurer&apos; Account type --></errorMessage>
+        <name>NIBA__Re_Insurer_Accounttype_subtype_not_null</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Accounting code is required for all accounts whose type is not one of: &apos;Client&apos;,&apos;Third Party&apos;,&apos;(Re)Insurer&apos; --></errorMessage>
+        <name>NIBA__Required_Accounting_Code</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Account Type must be &apos;(Re)Insurer&apos; when the Insurer Type is &apos;Bureau&apos;. --></errorMessage>
+        <name>NIHC__Account_Type_Must_Be_Re_Insurer</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Account Type must be &apos;(Re)Insurer&apos; when the Bureau field is populated --></errorMessage>
+        <name>NIHC__Bureau_Requires_Re_Insurer_Account_Type</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- The ‘(Re)Insurer Bureau Code’ must be set for (Re)Insurer Accounts operating under a bureau. --></errorMessage>
+        <name>NIHC__Bureau_Requires_Re_Insurer_Bureau_Code</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Bureau Type cannot be populated when the Account Type is not &apos;(Re)Insurer&apos;. --></errorMessage>
+        <name>NIHC__Bureau_Type_Requires_Re_Insurer</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Account Type must be &apos;(Re)Insurer&apos; when (Re)Insurer Type is &apos;Managing Agent&apos;. Please review. --></errorMessage>
+        <name>NIHC__Managing_Agent_is_a_Re_Insurer_type</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- The &apos;(Re)Insurer type&apos; can not be Null in case of &apos;(Re)Insurer&apos; Account type --></errorMessage>
+        <name>NIHC__Re_Insurer_Accounttype_subtype_not_null</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- This field can only be completed with future dates --></errorMessage>
+        <name>Next_Review_Date_Cant_Be_In_The_Past</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Bureau Type cannot be populated when the (Re)Insurer Type is not &apos;Bureau&apos;. --></errorMessage>
+        <name>Novidea_HPC__Bureau_Type_Requires_Bureau</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Please select a value --></errorMessage>
+        <name>Novidea_HPC__Carrier_Must_Have_Market_Code</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Group carrier can be activated after related Carrier Group(s) are defined and activated only --></errorMessage>
+        <name>Novidea_HPC__Consortium_Carrier_Activation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- The Approval Date To can not be earlier than Approval Date From --></errorMessage>
+        <name>Novidea_HPC__Effective_Date_Later_Deactivatiion_Date</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- The Bureau field cannot be populated when the (Re)Insurer Type is Agent/Placing Intermediary or Non-Bureau Company --></errorMessage>
+        <name>Novidea_HPC__Incorrect_Re_Insurer_Type_For_Bureau</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- The Bureau Type field can only be populated on (Re)Insurers of type &apos;Bureau&apos;. --></errorMessage>
+        <name>Novidea_HPC__Not_A_Bureau_Cannot_Have_Bureau_Type</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- The Bureau field is mandatory when the (Re)Insurer Type is Lloyd&apos;s Syndicate, LIRMA Company or ILU Company. --></errorMessage>
+        <name>Novidea_HPC__Re_Insurer_Type_Requires_Bureau</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Bureau Type must be populated when the (Re)Insurer Type is &apos;Bureau&apos;. --></errorMessage>
+        <name>Novidea_HPC__Re_Insurer_Type_Requires_Bureau_Type</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- This record is a Legal Entity and therefore cannot be updated. --></errorMessage>
+        <name>PreventLegalEntityRecordUpdate</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Only S&amp;CP users can archive accounts --></errorMessage>
+        <name>SCPUserCanEditAccountStatus</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Only S&amp;CP users can setup Account as Master --></errorMessage>
+        <name>SCPUserCanEditMasterAccount</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- You cannot modify the Indirect/Unqualified checkbox in other account status than Pending --></errorMessage>
+        <name>Status_not_pending</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- This supplier&apos;s details have changed. Please submit for approval --></errorMessage>
+        <name>Submit_for_Approval</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- The user edit permissions are limited while &quot;Account Status&quot; value isn&apos;t &quot;Pending&quot; --></errorMessage>
+        <name>TESTCannotUpdateFieldsStatusNotPending</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- The Third Party Type value can&apos;t be changed after record is created --></errorMessage>
+        <name>ThirdPartyTypeModifiedAfterCreation</name>
+    </validationRules>
+    <webLinks>
+        <label><!-- AltavistaNews --></label>
+        <name>AltavistaNews</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Clone --></label>
+        <name>Clone</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Dynamic_Allocation --></label>
+        <name>Dynamic_Allocation</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- File_a_Document --></label>
+        <name>File_a_Document</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Generate_Document --></label>
+        <name>Generate_Document</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- GoogleMaps --></label>
+        <name>GoogleMaps</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- GoogleNews --></label>
+        <name>GoogleNews</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- GoogleSearch --></label>
+        <name>GoogleSearch</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Carrier_Collection --></label>
+        <name>HPC_Collection__Carrier_Collection</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Create_Invoice --></label>
+        <name>HPC_Collection__Create_Invoice</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Create_Wholesale_Application --></label>
+        <name>HPC_Collection__Create_Wholesale_Application</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Office_Collection --></label>
+        <name>HPC_Collection__Office_Collection</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Reject_Collection --></label>
+        <name>HPC_Collection__Reject_Collection</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- HooversProfile --></label>
+        <name>HooversProfile</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Create_Statement_Accounts --></label>
+        <name>NIBA__Create_Statement_Accounts</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Collect --></label>
+        <name>Novidea_HPC__Collect</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- View_Account_History --></label>
+        <name>Novidea_HPC__View_Account_History</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- createCarLead --></label>
+        <name>Novidea_HPC__createCarLead</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- createDwellingLead --></label>
+        <name>Novidea_HPC__createDwellingLead</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Query_Account --></label>
+        <name>Query_Account</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Query_Selected --></label>
+        <name>Query_Selected</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- YahooMaps --></label>
+        <name>YahooMaps</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Generate_Document --></label>
+        <name>doco__Generate_Document</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Generate_MSS_Document --></label>
+        <name>doco__Generate_MSS_Document</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Lightning_Mass_Generation --></label>
+        <name>doco__Lightning_Mass_Generation</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Mass_Generation --></label>
+        <name>doco__Mass_Generation</name>
+    </webLinks>
+</CustomObjectTranslation>

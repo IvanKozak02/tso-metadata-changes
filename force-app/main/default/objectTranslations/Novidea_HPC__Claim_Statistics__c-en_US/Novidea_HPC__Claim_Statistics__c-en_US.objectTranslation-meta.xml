@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Deprecated</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Deprecated</value>
+    </caseValues>
+    <layouts>
+        <layout>Claim Statistic Page Layout</layout>
+        <sections>
+            <label><!-- (DEPRECATED) Claim Bordereau Additional Details --></label>
+            <section>(DEPRECATED) Claim Bordereau Additional Details</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) Claim Statistic Details --></label>
+            <section>(DEPRECATED) Claim Statistic Details</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) Currencies --></label>
+            <section>(DEPRECATED) Currencies</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) Custom Links --></label>
+            <section>(DEPRECATED) Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) FGU Amounts --></label>
+            <section>(DEPRECATED) FGU Amounts</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) Previous Movement Amounts --></label>
+            <section>(DEPRECATED) Previous Movement Amounts</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) System Information --></label>
+            <section>(DEPRECATED) System Information</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) This Movement Amounts --></label>
+            <section>(DEPRECATED) This Movement Amounts</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Claim Statistics Layout_Non_Package</layout>
+        <sections>
+            <label><!-- (DEPRECATED) Custom Links --></label>
+            <section>(DEPRECATED) Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) Information --></label>
+            <section>(DEPRECATED) Information</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) System Information --></label>
+            <section>(DEPRECATED) System Information</section>
+        </sections>
+    </layouts>
+    <nameFieldLabel>Deprecated</nameFieldLabel>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>

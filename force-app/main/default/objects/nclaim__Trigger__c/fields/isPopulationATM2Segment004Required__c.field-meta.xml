@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>isPopulationATM2Segment004Required__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>TSO-2163</description>
+    <inlineHelpText>TSO-2163</inlineHelpText>
+    <label>isPopulationATM2Segment004Required</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

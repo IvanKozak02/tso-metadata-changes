@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Commodity --></label>
+    <name>Commodity__c</name>
+    <picklistValues>
+        <masterLabel>Aircraft &amp; Spares</masterLabel>
+        <translation><!-- Aircraft &amp; Spares --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Arms, Ammunitions &amp; Military Equipment</masterLabel>
+        <translation><!-- Arms, Ammunitions &amp; Military Equipment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Building Materials &amp; DIY Goods</masterLabel>
+        <translation><!-- Building Materials &amp; DIY Goods --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Carpets And Rugs</masterLabel>
+        <translation><!-- Carpets And Rugs --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chemicals</masterLabel>
+        <translation><!-- Chemicals --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chilled &amp; Frozen Food</masterLabel>
+        <translation><!-- Chilled &amp; Frozen Food --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Clothing, Cloth &amp; Textiles</masterLabel>
+        <translation><!-- Clothing, Cloth &amp; Textiles --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Coal, Rock &amp; Sand</masterLabel>
+        <translation><!-- Coal, Rock &amp; Sand --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Contractors Equipment (Working)</masterLabel>
+        <translation><!-- Contractors Equipment (Working) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cosmetics &amp; Perfumes</masterLabel>
+        <translation><!-- Cosmetics &amp; Perfumes --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cotton &amp; Wool</masterLabel>
+        <translation><!-- Cotton &amp; Wool --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dairy Produce</masterLabel>
+        <translation><!-- Dairy Produce --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Electrical &amp; Medical (Hi-Tech)</masterLabel>
+        <translation><!-- Electrical &amp; Medical (Hi-Tech) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Electrical Goods (Not Hi-Tech Or Medical)</masterLabel>
+        <translation><!-- Electrical Goods (Not Hi-Tech Or Medical) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fertilizer</masterLabel>
+        <translation><!-- Fertilizer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fruit &amp; Vegetable Juice</masterLabel>
+        <translation><!-- Fruit &amp; Vegetable Juice --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fruit &amp; Vegetables - Fresh</masterLabel>
+        <translation><!-- Fruit &amp; Vegetables - Fresh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fruit &amp; Vegetables - Frozen</masterLabel>
+        <translation><!-- Fruit &amp; Vegetables - Frozen --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gas - Liquid Natural</masterLabel>
+        <translation><!-- Gas - Liquid Natural --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gas - Liquid Petroleum</masterLabel>
+        <translation><!-- Gas - Liquid Petroleum --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>General Cargo &amp; Commodities</masterLabel>
+        <translation><!-- General Cargo &amp; Commodities --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grain &amp; Flour</masterLabel>
+        <translation><!-- Grain &amp; Flour --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Home Wares, Furnishings &amp; Furniture</masterLabel>
+        <translation><!-- Home Wares, Furnishings &amp; Furniture --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Logs, Lumber, Timber &amp; Wood</masterLabel>
+        <translation><!-- Logs, Lumber, Timber &amp; Wood --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Machinery &amp; Plant</masterLabel>
+        <translation><!-- Machinery &amp; Plant --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manufactured Goods</masterLabel>
+        <translation><!-- Manufactured Goods --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Metal &amp; Metal Goods</masterLabel>
+        <translation><!-- Metal &amp; Metal Goods --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Motor Vehicles &amp; Parts</masterLabel>
+        <translation><!-- Motor Vehicles &amp; Parts --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nuts, Pulses, Rice &amp; Soya - Bulk</masterLabel>
+        <translation><!-- Nuts, Pulses, Rice &amp; Soya - Bulk --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nuts, Pulses, Rice &amp; Soya - Containerized</masterLabel>
+        <translation><!-- Nuts, Pulses, Rice &amp; Soya - Containerized --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Oils &amp; Petro Products - Crude BOC</masterLabel>
+        <translation><!-- Oils &amp; Petro Products - Crude BOC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Oils &amp; Petro Products - Crude GOT</masterLabel>
+        <translation><!-- Oils &amp; Petro Products - Crude GOT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Oils &amp; Petro Products - Refined/Products</masterLabel>
+        <translation><!-- Oils &amp; Petro Products - Refined/Products --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ores &amp; Concentrates</masterLabel>
+        <translation><!-- Ores &amp; Concentrates --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Paper &amp; Pulp</masterLabel>
+        <translation><!-- Paper &amp; Pulp --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pharmaceuticals (Non Temperature Sensitive)</masterLabel>
+        <translation><!-- Pharmaceuticals (Non Temperature Sensitive) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pharmaceuticals (Temperature Sensitive)</masterLabel>
+        <translation><!-- Pharmaceuticals (Temperature Sensitive) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Plastics</masterLabel>
+        <translation><!-- Plastics --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Produce &amp; Super Market Goods</masterLabel>
+        <translation><!-- Produce &amp; Super Market Goods --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Railway Equipment</masterLabel>
+        <translation><!-- Railway Equipment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Satellites In Transit</masterLabel>
+        <translation><!-- Satellites In Transit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sporting Clothing, Goods &amp; Equipment</masterLabel>
+        <translation><!-- Sporting Clothing, Goods &amp; Equipment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sugar</masterLabel>
+        <translation><!-- Sugar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tires &amp; Rubber</masterLabel>
+        <translation><!-- Tires &amp; Rubber --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tobacco &amp; Products</masterLabel>
+        <translation><!-- Tobacco &amp; Products --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vegetable Oils &amp; Animal Fats</masterLabel>
+        <translation><!-- Vegetable Oils &amp; Animal Fats --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wines, Spirits &amp; Beer</masterLabel>
+        <translation><!-- Wines, Spirits &amp; Beer --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help>בעל עסק או מנהל המייצג את החברה</help>
+    <label><!-- Main Contact --></label>
+    <name>Novidea_HPC__Main_Contact__c</name>
+    <relationshipLabel><!-- Accounts (Main Contact) --></relationshipLabel>
+</CustomFieldTranslation>

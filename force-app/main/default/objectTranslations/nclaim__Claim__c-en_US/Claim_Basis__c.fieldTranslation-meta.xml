@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Claim Basis --></label>
+    <name>Claim_Basis__c</name>
+    <picklistValues>
+        <masterLabel>LOD (Losses Occurring During)</masterLabel>
+        <translation><!-- LOD (Losses Occurring During) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LRD (Losses Reported During)</masterLabel>
+        <translation><!-- LRD (Losses Reported During) --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

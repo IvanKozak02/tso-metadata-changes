@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Know_Your_Client__c</fullName>
+    <label>Know Your Client</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Payment Verificat</fullName>
+                <default>false</default>
+                <label>Payment Verificat</label>
+            </value>
+            <value>
+                <fullName>Verified ID &amp; Proof of addression</fullName>
+                <default>false</default>
+                <label>Verified ID &amp; Proof of addression</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

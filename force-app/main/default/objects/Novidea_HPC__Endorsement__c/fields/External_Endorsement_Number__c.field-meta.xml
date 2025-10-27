@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>External_Endorsement_Number__c</fullName>
+    <description>f-PBI86959-HIBLADO-915-HIBL-2338-Create internal endorsement flag and generate unique reference number</description>
+    <externalId>false</externalId>
+    <label>External Endorsement Number</label>
+    <length>255</length>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

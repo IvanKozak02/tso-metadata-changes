@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Policyholder_Domicile__c</fullName>
+    <description>f-PBI67397-HIBLADO-510-HIBL-924-Add_new_address_types</description>
+    <label>Policyholder Domicile</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Address</type>
+</CustomField>

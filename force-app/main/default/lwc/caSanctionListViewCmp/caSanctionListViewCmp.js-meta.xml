@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>52.0</apiVersion>
+    <isExposed>true</isExposed>
+    <masterLabel>Sanction Results List View</masterLabel>
+    <description>To display list of associated sanction result records</description>
+    <targets>
+        <target>lightning__RecordPage</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightning__RecordPage">
+            <objects>
+                <object>Account</object>
+                 <object>nclaim__Claim__c</object>
+            </objects>
+           <property name="strTitle" type="String" default="Due Diligence Screening" label="Enter the title"/>
+             <property name="displayEntity" type="boolean" default="false" label="Display Value"/>
+               <property name="checkBoxEntity" type="boolean" default="true" label="Display checkBox"/>
+      </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

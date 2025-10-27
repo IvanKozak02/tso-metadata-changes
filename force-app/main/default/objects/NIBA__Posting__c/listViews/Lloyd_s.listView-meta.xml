@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Lloyd_s</fullName>
+    <columns>NAME</columns>
+    <columns>NIBA__Syndicate_Account__c</columns>
+    <columns>NIBA__Posting_Type_Acronym__c</columns>
+    <columns>NIBA__Original_Currency_Amount__c</columns>
+    <columns>NIBA__Settlement_Currency_Amount__c</columns>
+    <columns>CREATED_DATE</columns>
+    <columns>NIHC__Unique_Market_Reference__c</columns>
+    <columns>NIBA__Allocation_Ref__c</columns>
+    <columns>NIBA__Ledger_Entry__c</columns>
+    <columns>NIHC__Receipt__c</columns>
+    <columns>NIHC__Policy_Reference__c</columns>
+    <columns>NIHC__Claim_Transaction__c</columns>
+    <columns>NIBA__Legal_Entity__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>NIBA__Account__c</field>
+        <operation>equals</operation>
+        <value>Bureau - Lloyds</value>
+    </filters>
+    <label>Lloyd&apos;s</label>
+</ListView>

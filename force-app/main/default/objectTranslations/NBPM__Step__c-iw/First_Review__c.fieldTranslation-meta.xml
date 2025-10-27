@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- S&amp;CP Queue member responsible for the first review and approval of the account. --></help>
+    <label><!-- First Review --></label>
+    <name>First_Review__c</name>
+    <relationshipLabel><!-- Business Steps (First Review) --></relationshipLabel>
+</CustomFieldTranslation>

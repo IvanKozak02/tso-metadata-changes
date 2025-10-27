@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AccRT_needs_to_be_Business_for_Client</fullName>
+    <active>true</active>
+    <description>TSO-1840</description>
+    <errorConditionFormula>AND(  
+ $Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+Direct_Insured__c = TRUE,
+  OR(  
+    NOT(ISPICKVAL(Novidea_HPC__Account__r.NIBA__Account_Type__c, 
+        &apos;Client&apos;)),      
+    NOT(ISPICKVAL( Novidea_HPC__Account__r.NBU__Active__c, &apos;Yes&apos;))
+    )
+  )</errorConditionFormula>
+    <errorDisplayField>Novidea_HPC__Account__c</errorDisplayField>
+    <errorMessage>In the Direct Insured scenario, the Invoiced Entity field needs to be populated with an Account whose Account Type is Client and NBU Active is Yes.</errorMessage>
+</ValidationRule>

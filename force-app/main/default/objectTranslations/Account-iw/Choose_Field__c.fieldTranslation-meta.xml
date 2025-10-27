@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Choose Field --></label>
+    <name>Choose_Field__c</name>
+    <picklistValues>
+        <masterLabel>AMBest__c</masterLabel>
+        <translation><!-- AMBest__c --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Account_Status_Remarks__c</masterLabel>
+        <translation><!-- Account_Status_Remarks__c --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Appointed_representative__c</masterLabel>
+        <translation><!-- Appointed_representative__c --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Client_result_of_introduction__c</masterLabel>
+        <translation><!-- Client_result_of_introduction__c --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Name</masterLabel>
+        <translation><!-- Name --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Novidea_HPC__Status_Date__c</masterLabel>
+        <translation><!-- Novidea_HPC__Status_Date__c --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Novidea_HPC__Status__c</masterLabel>
+        <translation><!-- Novidea_HPC__Status__c --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

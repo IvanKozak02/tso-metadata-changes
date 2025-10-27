@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Risk Transfer</fullName>
+        <default>false</default>
+        <label>Risk Transfer</label>
+    </customValue>
+    <customValue>
+        <fullName>Non-Risk Transfer</fullName>
+        <default>false</default>
+        <label>Non-Risk Transfer</label>
+    </customValue>
+    <customValue>
+        <fullName>Client Money</fullName>
+        <default>false</default>
+        <label>Client Money</label>
+    </customValue>
+    <description>f-PBI46085-HIBLADO-140-HIBL-161-Page_layout_data_capture_Account</description>
+    <masterLabel>Risk Transfer Status</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

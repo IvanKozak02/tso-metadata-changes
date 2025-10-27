@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Version_Number__c</fullName>
+    <description>The version number of the earning pattern is incremented when amended</description>
+    <displayFormat>{000000}</displayFormat>
+    <externalId>false</externalId>
+    <inlineHelpText>The version number of the earning pattern is incremented when amended</inlineHelpText>
+    <label>Version Number</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>AutoNumber</type>
+</CustomField>

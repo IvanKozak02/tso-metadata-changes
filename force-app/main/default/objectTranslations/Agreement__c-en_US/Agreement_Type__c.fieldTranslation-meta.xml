@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Agreement Type --></label>
+    <name>Agreement_Type__c</name>
+    <picklistValues>
+        <masterLabel>Client Money Agreement</masterLabel>
+        <translation><!-- Client Money Agreement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Direct Commercial Agreement</masterLabel>
+        <translation><!-- Direct Commercial Agreement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Direct Consumer Agreement</masterLabel>
+        <translation><!-- Direct Consumer Agreement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Direct Procurement Agreement</masterLabel>
+        <translation><!-- Direct Procurement Agreement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IAR Agreement</masterLabel>
+        <translation><!-- IAR Agreement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Intermediary Client Agreement</masterLabel>
+        <translation><!-- Intermediary Client Agreement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Introducer Agreement</masterLabel>
+        <translation><!-- Introducer Agreement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Reinsurance Client Agreement</masterLabel>
+        <translation><!-- Reinsurance Client Agreement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Surety Agreement</masterLabel>
+        <translation><!-- Surety Agreement --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

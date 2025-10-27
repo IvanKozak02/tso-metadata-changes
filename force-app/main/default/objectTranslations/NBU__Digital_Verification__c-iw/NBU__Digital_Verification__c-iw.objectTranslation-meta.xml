@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <article>Definite</article>
+        <plural>false</plural>
+        <value>האימות הדיגיטלי</value>
+    </caseValues>
+    <caseValues>
+        <article>None</article>
+        <plural>false</plural>
+        <value>רשומת אימות דיגיטלי</value>
+    </caseValues>
+    <caseValues>
+        <article>Definite</article>
+        <plural>true</plural>
+        <value>האימותים הדיגיטלים</value>
+    </caseValues>
+    <caseValues>
+        <article>None</article>
+        <plural>true</plural>
+        <value>רשומות אימות דיגיטלי</value>
+    </caseValues>
+    <gender>Masculine</gender>
+    <nameFieldLabel>שם רשומת האימות</nameFieldLabel>
+</CustomObjectTranslation>

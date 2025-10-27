@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ParentId</fullName>
+    <inlineHelpText>Account one above in the Account Hierarchy view. This could mean relationships between accounts of the same business partner based on their role with Howden (i.e a Client, Insurer or TP) or to denote company organisation hierarchy of business partner accounts</inlineHelpText>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Hierarchy</type>
+</CustomField>

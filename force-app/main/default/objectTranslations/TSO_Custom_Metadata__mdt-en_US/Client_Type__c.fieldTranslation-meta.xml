@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Client Type --></label>
+    <name>Client_Type__c</name>
+    <picklistValues>
+        <masterLabel>Direct Commercial</masterLabel>
+        <translation><!-- Direct Commercial --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Direct Consumer</masterLabel>
+        <translation><!-- Direct Consumer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Direct Reinsured</masterLabel>
+        <translation><!-- Direct Reinsured --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Indirect Policyholder</masterLabel>
+        <translation><!-- Indirect Policyholder --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Original Insured</masterLabel>
+        <translation><!-- Original Insured --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation><!-- Other --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Policy holder via Producing Intermediary</masterLabel>
+        <translation><!-- Policy holder via Producing Intermediary --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Premium Invoice Party</masterLabel>
+        <translation><!-- Premium Invoice Party --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

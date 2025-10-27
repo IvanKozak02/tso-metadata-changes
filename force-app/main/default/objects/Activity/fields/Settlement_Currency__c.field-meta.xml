@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Settlement_Currency__c</fullName>
+    <description>f-PBI97980-HIBLADO-1197-HIBL-3001-Create_Claim_Update</description>
+    <label>Settlement Currency</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>GBP</fullName>
+                <default>true</default>
+                <label>GBP</label>
+            </value>
+            <value>
+                <fullName>USD</fullName>
+                <default>false</default>
+                <label>USD</label>
+            </value>
+            <value>
+                <fullName>EUR</fullName>
+                <default>false</default>
+                <label>EUR</label>
+            </value>
+            <value>
+                <fullName>BIF</fullName>
+                <default>false</default>
+                <label>BIF</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

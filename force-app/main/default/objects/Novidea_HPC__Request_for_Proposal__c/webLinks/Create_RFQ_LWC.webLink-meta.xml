@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Create_RFQ_LWC</fullName>
+    <availability>online</availability>
+    <description>TSO-2218</description>
+    <displayType>massActionButton</displayType>
+    <encodingKey>UTF-8</encodingKey>
+    <height>600</height>
+    <linkType>url</linkType>
+    <masterLabel>Create RFQ</masterLabel>
+    <openType>sidebar</openType>
+    <protected>false</protected>
+    <requireRowSelection>false</requireRowSelection>
+    <url>/lightning/n/Market_Selection_Page?Novidea_HPC__appId={!CASESAFEID(Novidea_HPC__Application__c.Id)}</url>
+</WebLink>

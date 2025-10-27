@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Broker_Fees__c</fullName>
+    <description>A local rollup summary field - temporary fix. To be changed when we fix the issue and have the Novidea_HPC__Fees__c become 13,2 instead of 13,0</description>
+    <inlineHelpText>Summary of Broker Fees based on Income data</inlineHelpText>
+    <label>Broker Fees</label>
+    <summarizedField>Novidea_HPC__Income__c.Novidea_HPC__Fees__c</summarizedField>
+    <summaryForeignKey>Novidea_HPC__Income__c.Novidea_HPC__Policy__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

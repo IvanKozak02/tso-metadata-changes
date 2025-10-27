@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Open_Steps</fullName>
+    <columns>NAME</columns>
+    <columns>NBPM__Procedure__c</columns>
+    <columns>NBPM__Status__c</columns>
+    <columns>NBPM__Due_Date__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>NBPM__Status__c</field>
+        <operation>equals</operation>
+        <value>Open</value>
+    </filters>
+    <label>Open Steps</label>
+</ListView>

@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Value_API__c</fullName>
+    <description>HIBL-2586. This field contains the values (API) of the relevant fields of the Account Risk Rating Score.</description>
+    <label>Value (API)</label>
+    <required>true</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Name_API__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>0</fullName>
+                <default>false</default>
+                <label>0</label>
+            </value>
+            <value>
+                <fullName>3</fullName>
+                <default>false</default>
+                <label>3</label>
+            </value>
+            <value>
+                <fullName>5</fullName>
+                <default>false</default>
+                <label>5</label>
+            </value>
+            <value>
+                <fullName>9</fullName>
+                <default>false</default>
+                <label>9</label>
+            </value>
+            <value>
+                <fullName>Prof Indemnity, D&amp;O</fullName>
+                <default>false</default>
+                <label>Prof Indemnity, D&amp;O</label>
+            </value>
+            <value>
+                <fullName>Trade Credit / Surety Bond</fullName>
+                <default>false</default>
+                <label>Trade Credit / Surety Bond</label>
+            </value>
+            <value>
+                <fullName>Property / TP Liability / Motor / PA / Contingency / PR&amp;SC</fullName>
+                <default>false</default>
+                <label>Property / TP Liability / Motor / PA / Contingency / PR&amp;SC</label>
+            </value>
+            <value>
+                <fullName>Marine / Specie / Cargo / Fine Art / Energy / Construction</fullName>
+                <default>false</default>
+                <label>Marine / Specie / Cargo / Fine Art / Energy / Construction</label>
+            </value>
+            <value>
+                <fullName>No Matches</fullName>
+                <default>false</default>
+                <label>No Matches</label>
+            </value>
+            <value>
+                <fullName>Positive general media match(es) only, but not material</fullName>
+                <default>false</default>
+                <label>Positive general media match(es) only, but not material</label>
+            </value>
+            <value>
+                <fullName>Positive match(es), but not material</fullName>
+                <default>false</default>
+                <label>Positive match(es), but not material</label>
+            </value>
+            <value>
+                <fullName>PEP / Positive material match(es)</fullName>
+                <default>false</default>
+                <label>PEP / Positive material match(es)</label>
+            </value>
+            <value>
+                <fullName>Forestry &amp; Fishing</fullName>
+                <default>false</default>
+                <label>Forestry &amp; Fishing</label>
+            </value>
+            <value>
+                <fullName>Aviation / Space</fullName>
+                <default>false</default>
+                <label>Aviation / Space</label>
+            </value>
+            <value>
+                <fullName>Cargo / Transportation: Other</fullName>
+                <default>false</default>
+                <label>Cargo / Transportation: Other</label>
+            </value>
+            <value>
+                <fullName>Finance</fullName>
+                <default>false</default>
+                <label>Finance</label>
+            </value>
+            <value>
+                <fullName>Fine Art / Jewellers / Specie</fullName>
+                <default>false</default>
+                <label>Fine Art / Jewellers / Specie</label>
+            </value>
+            <value>
+                <fullName>Governmental / quasi-governmental organisations</fullName>
+                <default>false</default>
+                <label>Governmental / quasi-governmental organisations</label>
+            </value>
+            <value>
+                <fullName>Health</fullName>
+                <default>false</default>
+                <label>Health</label>
+            </value>
+            <value>
+                <fullName>Hotels / Catering</fullName>
+                <default>false</default>
+                <label>Hotels / Catering</label>
+            </value>
+            <value>
+                <fullName>IT &amp; Telecommunications</fullName>
+                <default>false</default>
+                <label>IT &amp; Telecommunications</label>
+            </value>
+            <value>
+                <fullName>Manufacturing</fullName>
+                <default>false</default>
+                <label>Manufacturing</label>
+            </value>
+            <value>
+                <fullName>Marine Hull / P&amp;I</fullName>
+                <default>false</default>
+                <label>Marine Hull / P&amp;I</label>
+            </value>
+            <value>
+                <fullName>Mining</fullName>
+                <default>false</default>
+                <label>Mining</label>
+            </value>
+            <value>
+                <fullName>Personal Accident</fullName>
+                <default>false</default>
+                <label>Personal Accident</label>
+            </value>
+            <value>
+                <fullName>Personal Lines</fullName>
+                <default>false</default>
+                <label>Personal Lines</label>
+            </value>
+            <value>
+                <fullName>Professional Indemnity / D&amp;O</fullName>
+                <default>false</default>
+                <label>Professional Indemnity / D&amp;O</label>
+            </value>
+            <value>
+                <fullName>Real Estate</fullName>
+                <default>false</default>
+                <label>Real Estate</label>
+            </value>
+            <value>
+                <fullName>Retail / Commercial (shops, car dealers, etc)</fullName>
+                <default>false</default>
+                <label>Retail / Commercial (shops, car dealers, etc)</label>
+            </value>
+            <value>
+                <fullName>Sports &amp; Entertainment</fullName>
+                <default>false</default>
+                <label>Sports &amp; Entertainment</label>
+            </value>
+            <value>
+                <fullName>Surety Bond</fullName>
+                <default>false</default>
+                <label>Surety Bond</label>
+            </value>
+            <value>
+                <fullName>Oil &amp; Gas / Power Generation</fullName>
+                <default>false</default>
+                <label>Oil &amp; Gas / Power Generation</label>
+            </value>
+            <value>
+                <fullName>Infrastructure (roads, railways, ports)</fullName>
+                <default>false</default>
+                <label>Infrastructure (roads, railways, ports)</label>
+            </value>
+            <value>
+                <fullName>Cargo / Transportation: Oil &amp; Gas</fullName>
+                <default>false</default>
+                <label>Cargo / Transportation: Oil &amp; Gas</label>
+            </value>
+            <value>
+                <fullName>Defence / Weapons &amp; Munitions</fullName>
+                <default>false</default>
+                <label>Defence / Weapons &amp; Munitions</label>
+            </value>
+            <value>
+                <fullName>Construction / Civil Engineering</fullName>
+                <default>false</default>
+                <label>Construction / Civil Engineering</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>CPI__c</controllingFieldValue>
+            <valueName>0</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CPI__c</controllingFieldValue>
+            <valueName>3</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CPI__c</controllingFieldValue>
+            <valueName>5</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CPI__c</controllingFieldValue>
+            <valueName>9</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Approval_related_class__c</controllingFieldValue>
+            <valueName>Prof Indemnity, D&amp;O</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Approval_related_class__c</controllingFieldValue>
+            <valueName>Trade Credit / Surety Bond</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Approval_related_class__c</controllingFieldValue>
+            <valueName>Property / TP Liability / Motor / PA / Contingency / PR&amp;SC</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Approval_related_class__c</controllingFieldValue>
+            <valueName>Marine / Specie / Cargo / Fine Art / Energy / Construction</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Screening_Matches__c</controllingFieldValue>
+            <valueName>No Matches</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Screening_Matches__c</controllingFieldValue>
+            <valueName>Positive general media match(es) only, but not material</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Screening_Matches__c</controllingFieldValue>
+            <valueName>Positive match(es), but not material</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Screening_Matches__c</controllingFieldValue>
+            <valueName>PEP / Positive material match(es)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industry</controllingFieldValue>
+            <valueName>Forestry &amp; Fishing</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industry</controllingFieldValue>
+            <valueName>Aviation / Space</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industry</controllingFieldValue>
+            <valueName>Cargo / Transportation: Other</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industry</controllingFieldValue>
+            <valueName>Finance</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industry</controllingFieldValue>
+            <valueName>Fine Art / Jewellers / Specie</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industry</controllingFieldValue>
+            <valueName>Governmental / quasi-governmental organisations</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industry</controllingFieldValue>
+            <valueName>Health</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industry</controllingFieldValue>
+            <valueName>Hotels / Catering</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industry</controllingFieldValue>
+            <valueName>IT &amp; Telecommunications</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industry</controllingFieldValue>
+            <valueName>Manufacturing</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industry</controllingFieldValue>
+            <valueName>Marine Hull / P&amp;I</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industry</controllingFieldValue>
+            <valueName>Mining</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industry</controllingFieldValue>
+            <valueName>Personal Accident</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industry</controllingFieldValue>
+            <valueName>Personal Lines</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industry</controllingFieldValue>
+            <valueName>Professional Indemnity / D&amp;O</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industry</controllingFieldValue>
+            <valueName>Real Estate</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industry</controllingFieldValue>
+            <valueName>Retail / Commercial (shops, car dealers, etc)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industry</controllingFieldValue>
+            <valueName>Sports &amp; Entertainment</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industry</controllingFieldValue>
+            <valueName>Surety Bond</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industry</controllingFieldValue>
+            <valueName>Oil &amp; Gas / Power Generation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industry</controllingFieldValue>
+            <valueName>Infrastructure (roads, railways, ports)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industry</controllingFieldValue>
+            <valueName>Cargo / Transportation: Oil &amp; Gas</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industry</controllingFieldValue>
+            <valueName>Defence / Weapons &amp; Munitions</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industry</controllingFieldValue>
+            <valueName>Construction / Civil Engineering</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

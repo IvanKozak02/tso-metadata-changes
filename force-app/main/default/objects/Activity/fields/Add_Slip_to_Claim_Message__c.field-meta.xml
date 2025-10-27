@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Add_Slip_to_Claim_Message__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>f-PBI97973-HIBLADO-1196-HIBL-3000-Claim_Create_FNOL</description>
+    <label>Add Slip to Claim Message</label>
+    <type>Checkbox</type>
+</CustomField>

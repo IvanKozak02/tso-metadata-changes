@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>New</fullName>
+    <availability>online</availability>
+    <description>TSO-2139</description>
+    <displayType>massActionButton</displayType>
+    <encodingKey>UTF-8</encodingKey>
+    <height>600</height>
+    <linkType>url</linkType>
+    <masterLabel>New</masterLabel>
+    <openType>sidebar</openType>
+    <protected>false</protected>
+    <requireRowSelection>false</requireRowSelection>
+    <url>{!URLFOR(&apos;/lightning/cmp/NOVU__CreateNewRecordContainer&apos;, null, [
+c__recordType=&apos;HPC_Collection__Income_Split__c&apos;,
+c__parentRecordId= IF( NOT(ISNULL(Novidea_HPC__Application__c.Id)), Novidea_HPC__Application__c.Id, Novidea_HPC__Policy__c.Id),
+c__filterFields=&apos;parentRecordId&apos;,
+c__filterValues=IF( NOT(ISNULL(Novidea_HPC__Application__c.Id)), Novidea_HPC__Application__c.Id, Novidea_HPC__Policy__c.Id),
+c__boundFields=&apos;HPC_Collection__Application__c,HPC_Collection__Policy__c,HPC_Collection__Settlement_Method__c,HPC_Collection__Client__c,HPC_Collection__Carrier__c,RecordType&apos;,
+c__boundValues=Novidea_HPC__Application__c.Id+&apos;,&apos;+Novidea_HPC__Policy__c.Id+&apos;,Settles By Brokerage&apos;+&apos;,&apos;+IF( NOT(ISNULL(Novidea_HPC__Application__c.Id)), Novidea_HPC__Application__c.Novidea_HPC__AccountId__c, Novidea_HPC__Policy__c.Novidea_HPC__ClientId__c)+&apos;,&apos;+IF( NOT(ISNULL(Novidea_HPC__Application__c.Id)), Novidea_HPC__Application__c.Novidea_HPC__AccountId__c, Novidea_HPC__Policy__c.Novidea_HPC__CarrierId__c)+&apos;,Policy Level&apos;,
+c__configDname=&apos;NBU.CustomComponentDispatcher&apos;,
+c__configCname=&apos;NBU.MLEDataSegregationService&apos;,
+c__configAname=&apos;getFilteredPicklistEntries&apos;,
+c__formTemplateId=&apos;form_template_product_Id&apos;
+])}</url>
+</WebLink>

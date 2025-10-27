@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>HWK_Temp</fullName>
+    <fields>Name</fields>
+    <fields>Novidea_HPC__Policy_Header__c</fields>
+    <fields>Novidea_HPC__Policy_Version__c</fields>
+    <fields>Novidea_HPC__Transaction_Group__c</fields>
+    <fields>Novidea_HPC__Original_Signing__c</fields>
+    <fields>OwnerId</fields>
+    <label>HWK_Temp</label>
+</CompactLayout>

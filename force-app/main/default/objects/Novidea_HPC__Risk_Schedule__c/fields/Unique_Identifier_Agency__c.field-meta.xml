@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Unique_Identifier_Agency__c</fullName>
+    <description>The agency associated with the Insurable Interest - Unique Identifier.</description>
+    <inlineHelpText>The agency associated with the Insurable Interest - Unique Identifier.</inlineHelpText>
+    <label>Unique Identifier Agency</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>ICAO (International Civil Aviation Organisation)</fullName>
+                <default>false</default>
+                <label>ICAO (International Civil Aviation Organisation)</label>
+            </value>
+            <value>
+                <fullName>IMO (International Maritime Organisation)</fullName>
+                <default>false</default>
+                <label>IMO (International Maritime Organisation)</label>
+            </value>
+            <value>
+                <fullName>Registers Iceland</fullName>
+                <default>false</default>
+                <label>Registers Iceland</label>
+            </value>
+            <value>
+                <fullName>DGT (Directorate-General for Traffic)</fullName>
+                <default>false</default>
+                <label>DGT (Directorate-General for Traffic)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

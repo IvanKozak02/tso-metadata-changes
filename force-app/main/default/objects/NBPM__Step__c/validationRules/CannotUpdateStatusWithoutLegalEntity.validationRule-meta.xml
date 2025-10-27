@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CannotUpdateStatusWithoutLegalEntity</fullName>
+    <active>true</active>
+    <description>HIBL-3032. You cannot update a step status if there is not Legal Entity Associated with it.</description>
+    <errorConditionFormula>AND (
+    $Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+    ISCHANGED( NBPM__Status__c ),
+    ISBLANK( NBPM__Procedure__r.Legal_EntitiesBPM__c ),
+    NBPM__Procedure__r.NBPM__Procedure_Definition__r.Legal_Entity_Validation__c
+)</errorConditionFormula>
+    <errorMessage>You must select a Legal Entity on the Process.</errorMessage>
+</ValidationRule>

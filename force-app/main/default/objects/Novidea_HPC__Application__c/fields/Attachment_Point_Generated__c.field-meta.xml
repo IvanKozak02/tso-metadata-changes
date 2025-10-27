@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Attachment_Point_Generated__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>f-PBI74451-HIBLADO-1125-HIBL-2816-Attachment_Point_Field</description>
+    <label>Attachment Point Generated</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

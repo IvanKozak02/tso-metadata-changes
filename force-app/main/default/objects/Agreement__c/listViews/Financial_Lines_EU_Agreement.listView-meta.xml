@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Financial_Lines_EU_Agreement</fullName>
+    <filterScope>Queue</filterScope>
+    <label>Financial Lines (EU)</label>
+    <queue>Financial_Lines_EU</queue>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

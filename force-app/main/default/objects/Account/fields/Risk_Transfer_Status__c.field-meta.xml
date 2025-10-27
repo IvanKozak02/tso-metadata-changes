@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Risk_Transfer_Status__c</fullName>
+    <description>f-PBI46085-HIBLADO-140-HIBL-161-Page_layout_data_capture_Account</description>
+    <label>Risk Transfer Status</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>Risk_Transfer_Status</valueSetName>
+    </valueSet>
+</CustomField>

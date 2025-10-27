@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Aplicacione</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Aplicaciones</value>
+    </caseValues>
+    <gender>Feminine</gender>
+    <layouts>
+        <layout>Application Layout_Non_Package</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Dates --></label>
+            <section>Dates</section>
+        </sections>
+    </layouts>
+    <nameFieldLabel>Aplicacione Nombre</nameFieldLabel>
+    <quickActions>
+        <label><!-- Add Associated Party to Quotation --></label>
+        <name>Add_Associated_Party_to_Quotation</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- New Commission Share --></label>
+        <name>New_Commission_Share</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- New User Entity Association --></label>
+        <name>New_User_Entity_Association</name>
+    </quickActions>
+    <validationRules>
+        <errorMessage><!-- In the non-Direct Insured scenario, the Client field needs to be populated with an Account whose Record Type is either Client or Third Party. Please select an Account of the supported Record Type. --></errorMessage>
+        <name>AccRT_needs_to_be_Business_TP_for_Client</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- In the Direct Insured scenario, the Invoiced Entity field needs to be populated with an Account whose Account Type is Client and NBU Active is Yes. --></errorMessage>
+        <name>AccRT_needs_to_be_Business_for_Client</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- In the non-Direct Insured scenario, the Insured field needs to be populated with an Account whose Account Type is Client and NBU Active is Yes. --></errorMessage>
+        <name>AccRT_needs_to_be_Business_for_Insured</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- The Client and Insured fields must not be populated with the same Account. If the Client is the Insured, use the Direct Insured checkbox instead. --></errorMessage>
+        <name>Client_and_Insured_Accounts_cant_match</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Producing Intermediaries that cannot hold client money must not act as Invoiced Entities. Please select another Account record. --></errorMessage>
+        <name>Invoiced_Entities_cant_hold_Client_Money</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- We need to associate new record with a &apos;Level-8&apos; Legal entity. --></errorMessage>
+        <name>MustHaveLevel8LegalEntityAssociated</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Once a Legal Entity has been set to this Quotation, it cannot be changed. --></errorMessage>
+        <name>PreventLegalEntityUpdate</name>
+    </validationRules>
+    <webLinks>
+        <label><!-- File_a_Document --></label>
+        <name>File_a_Document</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Generate_Document --></label>
+        <name>Generate_Document</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Generate_MRC --></label>
+        <name>Generate_MRC</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Generate_VRI_documents --></label>
+        <name>Generate_VRI_documents</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Generate_documents --></label>
+        <name>Generate_documents</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Generate_with_Perform --></label>
+        <name>Generate_with_Perform</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- New_Quotation --></label>
+        <name>New_Quotation</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Simple_Quotation --></label>
+        <name>Simple_Quotation</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Undo_Conversion --></label>
+        <name>Undo_Conversion</name>
+    </webLinks>
+</CustomObjectTranslation>

@@ -1,0 +1,12 @@
+<template>
+    <lightning-modal-header label="Generate MRC"></lightning-modal-header>
+    <lightning-modal-body> <template lwc:if={showSpinner}>
+            <lightning-spinner alternative-text="Loading..." variant="brand" size="medium"></lightning-spinner>
+        </template>
+        <p lwc:ref="message">The MRC document is about to be generated. Would you like to proceed?</p>
+    </lightning-modal-body>
+    <lightning-modal-footer> <lightning-button lwc:ref="negativeButton" label="Cancel" onclick={handleClose}
+            disabled={showSpinner}></lightning-button>
+        <lightning-button class="slds-p-left_small" variant="brand" label="Yes, Proceed" onclick={handleProceed}
+            disabled={showSpinner}></lightning-button></lightning-modal-footer>
+</template>

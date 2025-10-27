@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Deprecated</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Deprecated</value>
+    </caseValues>
+    <layouts>
+        <layout>Claim Register Layout_Non_Package</layout>
+        <sections>
+            <label><!-- (DEPRECATED) Custom Links --></label>
+            <section>(DEPRECATED) Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) Information --></label>
+            <section>(DEPRECATED) Information</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) System Information --></label>
+            <section>(DEPRECATED) System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Claim Register Page Layout</layout>
+        <sections>
+            <label><!-- (DEPRECATED) Claim Details --></label>
+            <section>(DEPRECATED) Claim Details</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) Claim Details Narrative --></label>
+            <section>(DEPRECATED) Claim Details Narrative</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) Claim Register Details --></label>
+            <section>(DEPRECATED) Claim Register Details</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) Custom Links --></label>
+            <section>(DEPRECATED) Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) System Information --></label>
+            <section>(DEPRECATED) System Information</section>
+        </sections>
+    </layouts>
+    <nameFieldLabel>Deprecated</nameFieldLabel>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>

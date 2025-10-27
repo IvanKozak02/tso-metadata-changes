@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Client Income Policy Deprecated --></label>
+    <name>Client_Income_Policy__c</name>
+    <relationshipLabel><!-- Transactions (Client Income Policy) --></relationshipLabel>
+</CustomFieldTranslation>

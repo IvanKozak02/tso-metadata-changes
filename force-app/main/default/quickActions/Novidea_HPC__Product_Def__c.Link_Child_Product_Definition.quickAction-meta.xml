@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QuickAction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fieldOverrides>
+        <field>Novidea_HPC__Combined_Product_Def__c</field>
+        <formula>Novidea_HPC__Product_Def__c.Id</formula>
+    </fieldOverrides>
+    <label>Link Child Product Definition</label>
+    <optionsCreateFeedItem>true</optionsCreateFeedItem>
+    <quickActionLayout>
+        <layoutSectionStyle>TwoColumnsLeftToRight</layoutSectionStyle>
+        <quickActionLayoutColumns>
+            <quickActionLayoutItems>
+                <emptySpace>false</emptySpace>
+                <field>Novidea_HPC__Child_Product_Def__c</field>
+                <uiBehavior>Required</uiBehavior>
+            </quickActionLayoutItems>
+        </quickActionLayoutColumns>
+        <quickActionLayoutColumns>
+            <quickActionLayoutItems>
+                <emptySpace>false</emptySpace>
+                <field>Novidea_HPC__Optionality__c</field>
+                <uiBehavior>Edit</uiBehavior>
+            </quickActionLayoutItems>
+        </quickActionLayoutColumns>
+    </quickActionLayout>
+    <targetObject>Novidea_HPC__Combined_Product_Def__c</targetObject>
+    <targetParentField>Novidea_HPC__Combined_Product_Def__c</targetParentField>
+    <type>Create</type>
+</QuickAction>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Source of lead --></label>
+    <name>Source_of_lead__c</name>
+    <picklistValues>
+        <masterLabel>Conference</masterLabel>
+        <translation><!-- Conference --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Event</masterLabel>
+        <translation><!-- Event --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Introducer</masterLabel>
+        <translation><!-- Introducer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Marketing Campaign</masterLabel>
+        <translation><!-- Marketing Campaign --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>New_Claim_Handlers_Need_To_Be_The_Same</fullName>
+    <active>true</active>
+    <description>f-PBI86977-HIBLADO-1178-HIBL-2920-S_T_Feedback_Sprint 18_Update_Claim_Handler</description>
+    <errorConditionFormula>AND (
+    $Setup.nclaim__Trigger__c.nclaim__Stop_Validation_Rule__c != True,
+    ISNEW(),
+    NBU__User__c != New_Claim_Reference__r.nclaim__Claim_Handler__c,
+    CONTAINS(NBU__Association_Type__r.Name, &quot;Claim Handler&quot;),
+ NOT(ISBLANK(New_Claim_Reference__c )),
+ISPICKVAL( NBU__Entity_Type__c , &quot;Novidea_HPC__Claim__c&quot;)
+)</errorConditionFormula>
+    <errorMessage>Claim Handlers are not the same</errorMessage>
+</ValidationRule>

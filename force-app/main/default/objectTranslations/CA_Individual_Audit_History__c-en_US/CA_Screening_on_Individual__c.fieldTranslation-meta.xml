@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- CA Screening on Individual --></label>
+    <name>CA_Screening_on_Individual__c</name>
+    <relationshipLabel><!-- CA Individual Audit History --></relationshipLabel>
+</CustomFieldTranslation>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Dwelling_Location__c</fullName>
+    <label>Dwelling Location</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>In City Limits</fullName>
+                <default>false</default>
+                <label>In City Limits</label>
+            </value>
+            <value>
+                <fullName>In Fire District</fullName>
+                <default>false</default>
+                <label>In Fire District</label>
+            </value>
+            <value>
+                <fullName>In Prot Suburb</fullName>
+                <default>false</default>
+                <label>In Prot Suburb</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

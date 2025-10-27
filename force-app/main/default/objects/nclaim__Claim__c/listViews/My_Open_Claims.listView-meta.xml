@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>My_Open_Claims</fullName>
+    <columns>NAME</columns>
+    <columns>nclaim__Policy__c</columns>
+    <columns>nclaim__Status__c</columns>
+    <columns>CREATED_DATE</columns>
+    <filterScope>Mine</filterScope>
+    <filters>
+        <field>nclaim__Status__c</field>
+        <operation>equals</operation>
+        <value>Open</value>
+    </filters>
+    <label>My Open Claims</label>
+</ListView>

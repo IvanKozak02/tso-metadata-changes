@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FlowDefinition xmlns="http://soap.sforce.com/2006/04/metadata">
+    <activeVersionNumber>5</activeVersionNumber>
+    <description>S_T_Feedback_Sprint_18_Update_Claim_Handler, QA_User_Entity_Association_record_is_not_getting_created_when_claim_handler_is_added_to_the_claim_record, Ability_to_assign_a_Claim_Handler_to_a_claim, Getting_error_when_trying_to_save_claim
+TSO-1474</description>
+    <masterLabel>FL Claim Created or Updated After Save - Claim Handler</masterLabel>
+</FlowDefinition>

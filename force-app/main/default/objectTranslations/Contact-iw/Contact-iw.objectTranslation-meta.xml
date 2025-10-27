@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <recordTypes>
+        <description><!-- Business Contact Person --></description>
+        <label><!-- Contact Person --></label>
+        <name>Novidea_HPC__Contact_Person</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- Employee Contact Person --></description>
+        <label><!-- Employee --></label>
+        <name>Novidea_HPC__Employee</name>
+    </recordTypes>
+    <validationRules>
+        <errorMessage><!-- Contact record can&apos;t be created as Inactive --></errorMessage>
+        <name>CreatingInactiveRecord</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- First Name can&apos;t be empty --></errorMessage>
+        <name>First_Name_can_not_be_empty</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- First Name is not valid --></errorMessage>
+        <name>Novidea_HPC__Check_First_Name</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Last Name is not valid --></errorMessage>
+        <name>Novidea_HPC__Check_Last_Name</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Mobile Number is not valid --></errorMessage>
+        <name>Novidea_HPC__Check_Mobile_Number</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Phone Number is not valid --></errorMessage>
+        <name>Novidea_HPC__Check_Phone_Number</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Mailing Address should not be modified --></errorMessage>
+        <name>Prevent_Edit_Contact_Address</name>
+    </validationRules>
+    <webLinks>
+        <label><!-- File_a_Document --></label>
+        <name>File_a_Document</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- GoogleMaps --></label>
+        <name>GoogleMaps</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- GoogleSearch --></label>
+        <name>GoogleSearch</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Open_OWL --></label>
+        <name>NBU__Open_OWL</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Verify_Addresses --></label>
+        <name>NBU__Verify_Addresses</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- New_Q_A --></label>
+        <name>New_Q_A</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- View_Contact_History --></label>
+        <name>Novidea_HPC__View_Contact_History</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- SendGmail --></label>
+        <name>SendGmail</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- YahooMaps --></label>
+        <name>YahooMaps</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- YahooWeather --></label>
+        <name>YahooWeather</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Generate_Document --></label>
+        <name>doco__Generate_Document</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Generate_MSS_Document --></label>
+        <name>doco__Generate_MSS_Document</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Lightning_Mass_Generation --></label>
+        <name>doco__Lightning_Mass_Generation</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Mass_Generation --></label>
+        <name>doco__Mass_Generation</name>
+    </webLinks>
+</CustomObjectTranslation>

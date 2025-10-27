@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>IBA_Account_Handler_Account_Associations</fullName>
+    <columns>NAME</columns>
+    <columns>NBU__Is_Active__c</columns>
+    <columns>NBU__Legal_Entity__c</columns>
+    <columns>NBU__Account_Reference__c</columns>
+    <columns>Account_Type__c</columns>
+    <columns>NBU__User__c</columns>
+    <columns>NBU__Activation_Date__c</columns>
+    <columns>CREATED_DATE</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>NBU__Entity_Type__c</field>
+        <operation>equals</operation>
+        <value>Account</value>
+    </filters>
+    <label>IBA Account Handler Account Associations</label>
+</ListView>

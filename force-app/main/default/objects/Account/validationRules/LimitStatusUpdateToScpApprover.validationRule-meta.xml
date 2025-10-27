@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LimitStatusUpdateToScpApprover</fullName>
+    <active>false</active>
+    <description>HIBL-2575. Limit Status updates by current User Role.</description>
+    <errorConditionFormula>AND (
+	$Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+	ISCHANGED(Novidea_HPC__Status__c),
+	OR(
+		ISPICKVAL(PRIORVALUE(Novidea_HPC__Status__c),&apos;Prohibited&apos;),
+		ISPICKVAL(PRIORVALUE(Novidea_HPC__Status__c),&apos;Archived&apos;),
+		ISPICKVAL(PRIORVALUE(Novidea_HPC__Status__c),&apos;Closed&apos;)
+	),
+	NOT(
+		OR(
+			$UserRole.DeveloperName = &apos;SCP_Approver&apos;,
+			$UserRole.DeveloperName = &apos;Administrator&apos;
+		)
+	)
+)</errorConditionFormula>
+    <errorMessage>Only a SCP Approver user can update the Status of ‘Prohibited’, ‘Archived’ or ‘Closed’</errorMessage>
+</ValidationRule>

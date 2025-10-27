@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Kaufman_Demo</fullName>
+    <columns>NAME</columns>
+    <columns>Novidea_HPC__Risk_Reference__c</columns>
+    <columns>Novidea_HPC__Version_Number__c</columns>
+    <columns>Novidea_HPC__Risk_Type__c</columns>
+    <columns>Novidea_HPC__Status__c</columns>
+    <columns>Novidea_HPC__Class__c</columns>
+    <columns>Novidea_HPC__Effective_Date__c</columns>
+    <columns>Novidea_HPC__Expiration_Date__c</columns>
+    <columns>Novidea_HPC__BIPAR__c</columns>
+    <columns>CREATED_DATE</columns>
+    <columns>Novidea_HPC__Legal_Entity__c</columns>
+    <columns>RECORDTYPE</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>RECORDTYPE</field>
+        <operation>equals</operation>
+        <value>Novidea_HPC__Policy__c.Novidea_HPC__Declaration_Multi_Section,Novidea_HPC__Policy__c.Novidea_HPC__Multi_Section,Novidea_HPC__Policy__c.Novidea_HPC__Binder_Multi_Section</value>
+    </filters>
+    <filters>
+        <field>NAME</field>
+        <operation>contains</operation>
+        <value>HWK</value>
+    </filters>
+    <filters>
+        <field>Novidea_HPC__Is_Latest__c</field>
+        <operation>equals</operation>
+        <value>1</value>
+    </filters>
+    <label>Kaufman Demo</label>
+</ListView>

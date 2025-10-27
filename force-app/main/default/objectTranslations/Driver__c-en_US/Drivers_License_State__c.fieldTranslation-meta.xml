@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Drivers License State --></label>
+    <name>Drivers_License_State__c</name>
+    <picklistValues>
+        <masterLabel>Abbreviated state names picklist.</masterLabel>
+        <translation><!-- Abbreviated state names picklist. --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

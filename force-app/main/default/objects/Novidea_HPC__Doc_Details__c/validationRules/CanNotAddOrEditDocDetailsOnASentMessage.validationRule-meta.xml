@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CanNotAddOrEditDocDetailsOnASentMessage</fullName>
+    <active>true</active>
+    <description>A Doc Detail can&apos;t be added to an already sent message or edited when related to a sent message.</description>
+    <errorConditionFormula>!ISCHANGED(Novidea_HPC__Message__c ) &amp;&amp; !ISNULL(Novidea_HPC__Sent_Date__c ) &amp;&amp; $Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != true &amp;&amp; !Novidea_HPC__Is_Work_Order__c
+&amp;&amp; Novidea_HPC__Skip_Validation__c = false</errorConditionFormula>
+    <errorMessage>(DEPRECATED) A Doc Detail can&apos;t be added to an already sent message or edited when related to a sent message.</errorMessage>
+</ValidationRule>

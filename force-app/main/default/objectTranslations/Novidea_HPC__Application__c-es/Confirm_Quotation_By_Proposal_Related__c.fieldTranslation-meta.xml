@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Confirm Quotation By Proposal Related --></label>
+    <name>Confirm_Quotation_By_Proposal_Related__c</name>
+</CustomFieldTranslation>

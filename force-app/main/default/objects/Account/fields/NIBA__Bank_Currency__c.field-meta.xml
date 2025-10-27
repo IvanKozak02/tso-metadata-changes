@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NIBA__Bank_Currency__c</fullName>
+    <deprecated>false</deprecated>
+    <description>For the &apos;Bank&apos; Account type - the Banking Currency. The settlement currency of the postings written to the given Bank Account must be equal to the &apos;Bank Currency&apos;</description>
+    <label>Bank Currency</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>NBU__Currencies</valueSetName>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SignedDownStatusRules</fullName>
+    <active>false</active>
+    <description>HIBL-108|HIBL-735 requirement 9 prevents changing Status to Signed Down based on related Accounts status</description>
+    <errorConditionFormula>AND( 
+$Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+Account_Status_Objects_Validation__c = True||Novidea_HPC__Application__r.Confirm_Quotation_By_Proposal_Related__c=True)</errorConditionFormula>
+    <errorDisplayField>Novidea_HPC__Country_Of_Origin__c</errorDisplayField>
+    <errorMessage>This action cannot be performed. Check the related Account’s Status.</errorMessage>
+</ValidationRule>

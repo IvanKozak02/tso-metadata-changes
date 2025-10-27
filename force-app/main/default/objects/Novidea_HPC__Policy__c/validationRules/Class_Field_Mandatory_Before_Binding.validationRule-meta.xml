@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Class_Field_Mandatory_Before_Binding</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    ISCHANGED(Novidea_HPC__Status__c),
+    ISBLANK(Novidea_HPC__Class__c),
+    ISPICKVAL(Novidea_HPC__Status__c, &quot;Signed-down&quot;),
+    ISPICKVAL(Novidea_HPC__Policy_Source__c, &quot;From Placement&quot;)
+)</errorConditionFormula>
+    <errorMessage>Class field must be populated before binding the policy</errorMessage>
+</ValidationRule>

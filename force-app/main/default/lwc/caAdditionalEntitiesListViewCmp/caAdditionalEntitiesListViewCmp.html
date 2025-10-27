@@ -1,0 +1,198 @@
+<!-- sldsValidatorIgnore -->
+<template>
+	<div style="display:none;">{shouldReload}</div>
+	<template if:true={recordId}>
+		<div data-name="section" class="slds-section slds-is-open detail-section container">
+			<h3 class="slds-section__title">
+				<button data-name="section-button" class="slds-button slds-section__title-action "
+					data-section-id="section-id" onclick={handleSectionToggle}>
+					<div class="slds-clearfix" style="width: 100%;">
+						<div class="slds-float_left">
+							<lightning-icon icon-name="utility:chevrondown" data-section-id="section-id"
+								data-id="section-id-hide" alternative-text="down" size="x-small" title="close"
+								class="slds-p-right_x-small">
+							</lightning-icon>
+							<lightning-icon icon-name="utility:chevronright" data-section-id="section-id"
+								data-id="section-id-show" alternative-text="down" size="x-small" title="close"
+								class="slds-p-right_x-small" style="display: none">
+							</lightning-icon>
+							{sectionLabel}
+						</div>
+						<div class="slds-float_right branded-button">
+							<lightning-button-icon icon-name="utility:delete" alternative-text="Delete"
+								style="background-color: white;margin: -1px 0 2px 0;"
+								class="slds-float_left slds-m-right_xx-small" title="Delete" if:true={isInRecordPage}
+								onclick={handleDelete}>
+							</lightning-button-icon>
+							<c-ca-upload-file class="slds-float_left " onshowspinner={showSpinnerHandler}
+								component-label="" record-id={recordId} if:true={isInRecordPage}>
+							</c-ca-upload-file>
+							<lightning-button class="slds-float_left slds-m-right_xx-small" variant="brand"
+								label={label.viewAllLabel} onclick={handleViewAll} if:true={isInRecordPage}
+								disabled={disableButton}> >
+							</lightning-button>
+							<lightning-button variant="brand" label={label.reviewButton}
+                            onclick={handleReviewAction} if:false={isInRecordPage} class="slds-float_left slds-m-right_xx-small"
+                             disabled={disableButton}>
+                        </lightning-button>
+							<lightning-button class="slds-float_left slds-m-right_xx-small" variant="brand"
+								label={label.buttonLabel} onclick={handleRecheck} disabled={disableButton}>>
+							</lightning-button>
+							<lightning-button variant="brand" label={label.backLabel} onclick={handleBack}
+								class="slds-float_right" if:false={isInRecordPage}>
+							</lightning-button>
+						</div>
+					</div>
+				</button>
+			</h3>
+			<template if:false={isInRecordPage}>
+				<template if:true={isPopupOpen}>
+					<section role="dialog" tabindex="-1" aria-labelledby="modal-heading-01" aria-modal="true"
+						aria-describedby="modal-content-id-1" class="slds-modal slds-fade-in-open">
+						<div class="slds-modal__container">
+							<header class="slds-modal__header">
+								<h2 id="modal-heading-01" class="slds-text-heading_medium slds-hyphenate">Message</h2>
+							</header>
+							<div class="slds-modal__content slds-p-around_medium" id="modal-content-id-1">
+								<p style="color:red;">{label.error} </p>
+							</div>
+							<footer class="slds-modal__footer">
+								<button class="slds-button slds-button_neutral" onclick={handleclosePopup}
+									title="Cancel">OK</button>
+							</footer>
+						</div>
+					</section>
+					<div class="slds-backdrop slds-backdrop_open"></div>
+				</template>
+			</template>
+			<div data-name="section-container" class="slds-section__content slds-p-horizontal_x-small"
+				data-id="section-id">
+				<div class="slds-p-bottom_large" if:true={isInRecordPage}>
+						<lightning-record-edit-form object-api-name="CA_Screening_on_Individual__c"
+							onsubmit={handleFormSubmit} onerror={handleFormError} onsuccess={handleFormSuccess}>
+							<lightning-input-field data-field="name" field-name="Account__c" value={recordId}
+								class="slds-hide">
+							</lightning-input-field>
+							<lightning-layout>
+								<lightning-layout-item size="3" class="slds-p-horizontal_small">
+									<lightning-input-field field-name="Name__c" value={inpRecord.name} required="true"
+										onchange={updateInput}>
+									</lightning-input-field>
+								</lightning-layout-item>
+								<lightning-layout-item size="2" class="slds-p-horizontal_small">
+									<lightning-input-field field-name="Type__c" required="true" value={inpRecord.type}
+										onchange={updateInput}>
+									</lightning-input-field>
+								</lightning-layout-item>
+								<lightning-layout-item size="2" class="slds-p-horizontal_small">
+									<lightning-input-field field-name="Role__c" value={inpRecord.role}
+										onchange={updateInput}>
+									</lightning-input-field>
+								</lightning-layout-item>
+								<lightning-layout-item size="2" class="slds-p-horizontal_small">
+									<lightning-input-field field-name="Year__c" value={inpRecord.year}
+										onchange={updateInput}>
+									</lightning-input-field>
+								</lightning-layout-item>
+								<lightning-layout-item size="2" class="slds-p-horizontal_small">
+									<lightning-input-field field-name="Nationality__c" value={inpRecord.nationality}
+										onchange={updateInput}>
+									</lightning-input-field>
+								</lightning-layout-item>
+
+								<lightning-layout-item size="1" class="slds-p-horizontal_small slds-p-top_large">
+									<lightning-button label="Add" type="submit" name="save">
+									</lightning-button>
+									<!--onclick={addEntities} -->
+								</lightning-layout-item>
+							</lightning-layout>
+						</lightning-record-edit-form>
+				</div>
+				<template if:true={isModalOpenforReview}>
+					<!-- Modal/Popup Box LWC starts here -->
+					<section role="dialog" tabindex="-1" aria-labelledby="modal-heading-01" aria-modal="true" aria-describedby="modal-content-id-1" class="slds-modal slds-fade-in-open">
+					<div class="slds-modal__container">
+					<!-- Modal/Popup Box LWC header here -->
+					<header class="slds-modal__header">
+					<h2 id="modal-heading-03" class="slds-text-heading_medium slds-hyphenate">Reviewers User List</h2>
+					</header>
+					<!-- Modal/Popup Box LWC body starts here -->
+					<div class="slds-modal__content slds-p-around_medium">
+						<lightning-radio-group name="radioGroup"
+						options={radioOptions}
+						value={selectedOption}
+						onchange={handleRadioChange}
+						type="radio"></lightning-radio-group>
+						<p>{userName}</p>
+					</div>
+					<!-- Modal/Popup Box LWC footer starts here -->
+					<footer class="slds-modal__footer">
+					<button class="slds-button slds-button_neutral" onclick={closeModalforReview} title="Cancel">Cancel</button>
+					<button class="slds-button slds-button_brand" onclick={submitDetails} title="OK">OK</button>
+					</footer>
+					</div>
+					</section>
+					<div class="slds-backdrop slds-backdrop_open"></div>
+					</template>
+				<div class="display-area">
+					<div class="table" data-name="table">
+						<template if:true={isTableReady}>
+							<c-ca-picklist-datatable-cmp class="dataClass1" key-field="Id" data={tableData}
+								columns={tableColumns} onpicklistchanged={handlePicklistChange} onsave={saveHandleAction} draft-values={draftValues}
+								onrowaction={handleRowAction} onrowselection={handleSelect}>
+							</c-ca-picklist-datatable-cmp>
+						</template>
+						<template if:true={isSpinner}>
+							<div class="slds-spinner_inline spinner-padding">
+								<lightning-spinner variant="brand" alternative-text="Loading Cases" size="medium">
+								</lightning-spinner>
+							</div>
+						</template>
+					</div>
+					<div class="slds-align_absolute-center branded-button">
+						<template if:true={isEdit}>
+							<lightning-button label="Cancel" title="Cancel" onclick={handleCancel}
+								class="slds-p-around_x-small"> </lightning-button>
+							<lightning-button variant="brand" label="Save" title="Save" onclick={handleSave}>
+							</lightning-button>
+						</template>
+						<template if:false={isEdit}>
+							<template if:true={isInRecordPage}>
+								<template if:true={isLargeTable}>
+									<lightning-button variant="base" label={label.showMoreLink}
+										onclick={handleToggleDisplaySize} if:true={showMore} class="branded-link">
+									</lightning-button>
+									<lightning-button variant="base" label={label.showLessLink}
+										onclick={handleToggleDisplaySize} if:false={showMore} class="branded-link">
+									</lightning-button>
+								</template>
+							</template>
+						</template>
+					</div>
+				</div>
+			</div>
+		</div>
+		<template if:true={isModalOpen}>
+			<section role="dialog" tabindex="-1" aria-labelledby="modal-heading-01" aria-modal="true"
+				aria-describedby="modal-content-id-1" class="slds-modal slds-fade-in-open slds-modal_large">
+				<div class="slds-modal__container">
+					<header class="slds-modal__header">
+						<h2 id="modal-heading-02" class="slds-text-heading_medium slds-hyphenate">Audit History</h2>
+					</header>
+					<div class="slds-modal__content slds-p-around_medium" id="modal-content-id-2">
+						<template if:true={historyRows}>
+							<c-ca-picklist-datatable-cmp class="dataClass1" key-field="id" data={historyRows}
+								columns={historyColumns} hide-checkbox-column>
+							</c-ca-picklist-datatable-cmp>
+						</template>
+					</div>
+					<footer class="slds-modal__footer">
+						<button class="slds-button slds-button_neutral" onclick={closeModal}
+							title="Cancel">Close</button>
+					</footer>
+				</div>
+			</section>
+			<div class="slds-backdrop slds-backdrop_open"></div>
+		</template>
+	</template>
+</template>

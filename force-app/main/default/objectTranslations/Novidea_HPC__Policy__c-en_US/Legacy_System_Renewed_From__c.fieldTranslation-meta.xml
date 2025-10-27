@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Legacy System Renewed From --></label>
+    <name>Legacy_System_Renewed_From__c</name>
+    <picklistValues>
+        <masterLabel>Acturis</masterLabel>
+        <translation><!-- Acturis --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GXB</masterLabel>
+        <translation><!-- GXB --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>OpenTwins</masterLabel>
+        <translation><!-- OpenTwins --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation><!-- Other --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

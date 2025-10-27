@@ -1,0 +1,16 @@
+<apex:page standardController="HPC_Collection__Income_Split__c" recordSetVar="incomesplits" extensions="NewIncomeSplitController" action="{!init}"
+    showHeader="false" sidebar="false" docType="html-5.0" lightningStylesheets="true">
+
+    <apex:outputPanel id="scriptPanel">
+        <script>
+            function navigate(retUrl) {
+                if ({!foundError || ISBLANK(retUrl)
+            })
+            return;
+            window.location.assign('/{!JSENCODE(retUrl)}');
+        }
+            navigate();
+        </script>
+    </apex:outputPanel>
+
+</apex:page>

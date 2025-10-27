@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Unpaid_Commission_NEW_Tmp__c</fullName>
+    <externalId>false</externalId>
+    <formula>(Novidea_HPC__Commission_Amount__c + Credit_Card_Fee__c + Amex__c	
+ + Novidea_HPC__Other_Commission__c)-(Commission_Paid_Tmp__c)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Unpaid Commission</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

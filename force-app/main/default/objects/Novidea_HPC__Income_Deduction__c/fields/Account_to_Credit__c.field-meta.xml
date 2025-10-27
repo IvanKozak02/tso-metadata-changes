@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account_to_Credit__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <label>Account to Credit</label>
+    <referenceTo>Account</referenceTo>
+    <relationshipLabel>Income Deductions (Account to Credit)</relationshipLabel>
+    <relationshipName>Income_Deduction_Credit_Accouny</relationshipName>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

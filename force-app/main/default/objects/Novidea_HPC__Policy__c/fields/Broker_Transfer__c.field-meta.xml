@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Broker_Transfer__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>f-PBI41429-HIBLADO-1092-HIBL-2682-Mid_term_broker_transfers_Able_to_amend_the_system_generated_UMR_and_the_system_should_flag_if_that_UMR_already_exists</description>
+    <label>Broker Transfer</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

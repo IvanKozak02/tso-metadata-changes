@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Groups of insurance risk types that have similar exposures and experience, and which are assigned internally according to the structure in place --></help>
+    <label><!-- Approval-related Class --></label>
+    <name>Approval_related_class__c</name>
+</CustomFieldTranslation>

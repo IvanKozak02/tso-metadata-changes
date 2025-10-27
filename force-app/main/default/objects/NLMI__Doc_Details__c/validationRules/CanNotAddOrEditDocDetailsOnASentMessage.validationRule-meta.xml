@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CanNotAddOrEditDocDetailsOnASentMessage</fullName>
+    <active>true</active>
+    <description>A Doc Detail can&apos;t be added to an already sent message or edited when related to a sent message.</description>
+    <errorConditionFormula>!ISCHANGED(NLMI__Message__c ) &amp;&amp; !ISNULL(NLMI__Sent_Date__c ) &amp;&amp; $Setup.nclaim__Trigger__c.nclaim__Stop_Validation_Rule__c != true &amp;&amp; !NLMI__Is_Work_Order__c</errorConditionFormula>
+    <errorMessage>A Doc Detail can&apos;t be added to an already sent message or edited when related to a sent message.</errorMessage>
+</ValidationRule>

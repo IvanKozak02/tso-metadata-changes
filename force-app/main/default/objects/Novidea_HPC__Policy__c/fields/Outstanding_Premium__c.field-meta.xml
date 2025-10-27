@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Outstanding_Premium__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF( Novidea_HPC__Is_Premium_Payment_Complete__c, 0, Novidea_HPC__Premium_to_Pay__c - Novidea_HPC__Premium_Paid__c +Amex__c+Credit_Card_Fee__c )</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Outstanding Premium</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Only_IVA_Managers_can_approve</fullName>
+    <active>false</active>
+    <errorConditionFormula>($Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True
+&amp;&amp;
+OR(
+ $UserRole.Name != &quot;IBA Manager&quot;, 
+ $UserRole.Name != &quot;Head of IBA&quot;,
+ $UserRole.Name != Null )
+)</errorConditionFormula>
+    <errorMessage>Only IBA Managers can approve a payment request</errorMessage>
+</ValidationRule>

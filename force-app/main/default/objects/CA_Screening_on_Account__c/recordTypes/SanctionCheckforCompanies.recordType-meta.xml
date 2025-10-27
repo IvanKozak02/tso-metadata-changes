@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SanctionCheckforCompanies</fullName>
+    <active>true</active>
+    <label>SanctionCheckforCompanies</label>
+    <picklistValues>
+        <picklist>Broker_Review__c</picklist>
+        <values>
+            <fullName>False Positive</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>None</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>True Positive</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Match_Status__c</picklist>
+        <values>
+            <fullName>Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>False Positive</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Match</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Potential Match</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>True Positive</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>True Positive - Approve</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>True Positive - Reject</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Unknown</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

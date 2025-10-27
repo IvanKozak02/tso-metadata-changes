@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CoverageConfirmationStatus_New</fullName>
+    <active>true</active>
+    <description>HIBL-736-Account_Status_Tasks_to_be_Implemented_After_deployment_of_UKP_Tickets</description>
+    <errorConditionFormula>AND(
+$Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+
+Novidea_HPC__Application__r.Confirm_Quotation_By_Proposal_Related__c =True
+
+)</errorConditionFormula>
+    <errorDisplayField>Novidea_HPC__Status__c</errorDisplayField>
+    <errorMessage>This action cannot be performed. Check the related Account’s Status</errorMessage>
+</ValidationRule>

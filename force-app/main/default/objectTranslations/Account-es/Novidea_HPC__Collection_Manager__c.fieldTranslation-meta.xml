@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help>
+        <!-- The default Collection manager for this account.
+Will be automatically copied to any policy of this account -->
+    </help>
+    <label><!-- Collection Manager --></label>
+    <name>Novidea_HPC__Collection_Manager__c</name>
+    <relationshipLabel><!-- Accounts (Collection manager) --></relationshipLabel>
+</CustomFieldTranslation>

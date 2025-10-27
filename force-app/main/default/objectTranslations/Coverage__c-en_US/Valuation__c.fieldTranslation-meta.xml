@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Valuation --></label>
+    <name>Valuation__c</name>
+    <picklistValues>
+        <masterLabel>ACV</masterLabel>
+        <translation><!-- ACV --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RCV</masterLabel>
+        <translation><!-- RCV --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Repair / Replacement Amount</masterLabel>
+        <translation><!-- Repair / Replacement Amount --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- The last reviewer comment made on Account. --></help>
+    <label><!-- Reviewer Comments --></label>
+    <name>Reviewer_Comments__c</name>
+</CustomFieldTranslation>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Lochain_Patrick_Insurance_Brokers_Step_Archive</fullName>
+    <filterScope>Queue</filterScope>
+    <label>Lochain Patrick Insurance Brokers</label>
+    <queue>Lochain_Patrick_Insurance_Brokers</queue>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Insured_products_on_indirect_accounts</fullName>
+    <active>false</active>
+    <description>f-PBI59456-HIBLADO-355-HIBL-1129-Sub_Placing_Broker_Indirect/Unqualified_status_for_markets_accessed_by_sub-placing_broker</description>
+    <errorConditionFormula>AND(
+Indirect_Market__c = TRUE,
+Insured_Products_Count__c &gt;0
+)</errorConditionFormula>
+    <errorMessage>You cannot check the Indirect/Unqualified checkbox when you have Insured Products added to the account</errorMessage>
+</ValidationRule>

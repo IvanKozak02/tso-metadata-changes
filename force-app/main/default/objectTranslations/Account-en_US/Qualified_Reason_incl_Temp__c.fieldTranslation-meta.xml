@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Qualified Reason (incl Temp) --></label>
+    <name>Qualified_Reason_incl_Temp__c</name>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation><!-- Other --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Security Rating Update</masterLabel>
+        <translation><!-- Security Rating Update --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

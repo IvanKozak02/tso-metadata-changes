@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Endorsement Collection Type --></label>
+    <name>Endorsement_Collection_Type__c</name>
+    <picklistValues>
+        <masterLabel>Direct to Carrier</masterLabel>
+        <translation><!-- Direct to Carrier --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Office</masterLabel>
+        <translation><!-- Office --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

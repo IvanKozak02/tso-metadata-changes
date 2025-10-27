@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QuickAction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>f-HIBL-1415-Insurer_and_TP_Agreements</description>
+    <fieldOverrides>
+        <field>Account_Type__c</field>
+        <formula>IF(
+
+TEXT( Account.Novidea_HPC__Re_Insurer_Type__c ) = &apos;Agent Placing Intermediary&apos;,&apos;Placing Broker&apos;,
+
+IF(
+
+TEXT( Account.Novidea_HPC__Re_Insurer_Type__c ) = &apos;MGA&apos;,&apos;Underwriting Agency Non Bureau&apos;,
+
+IF(
+
+TEXT( Account.Novidea_HPC__Re_Insurer_Type__c ) = &apos;Non-Bureau Company&apos;,&apos;Insurer Non Bureau&apos;,
+
+IF(
+
+TEXT( Account.Novidea_HPC__Re_Insurer_Type__c ) = &apos;Pool or Consortium&apos;,&apos;Consortium&apos;,
+
+TEXT( Account.Novidea_HPC__Re_Insurer_Type__c )))))</formula>
+    </fieldOverrides>
+    <label>New Insurer Agreement</label>
+    <optionsCreateFeedItem>true</optionsCreateFeedItem>
+    <quickActionLayout>
+        <layoutSectionStyle>TwoColumnsLeftToRight</layoutSectionStyle>
+        <quickActionLayoutColumns>
+            <quickActionLayoutItems>
+                <emptySpace>false</emptySpace>
+                <field>Name</field>
+                <uiBehavior>Required</uiBehavior>
+            </quickActionLayoutItems>
+            <quickActionLayoutItems>
+                <emptySpace>false</emptySpace>
+                <field>Account__c</field>
+                <uiBehavior>Edit</uiBehavior>
+            </quickActionLayoutItems>
+            <quickActionLayoutItems>
+                <emptySpace>false</emptySpace>
+                <field>Account_Type__c</field>
+                <uiBehavior>Readonly</uiBehavior>
+            </quickActionLayoutItems>
+            <quickActionLayoutItems>
+                <emptySpace>false</emptySpace>
+                <field>TOBA_Agreement__c</field>
+                <uiBehavior>Edit</uiBehavior>
+            </quickActionLayoutItems>
+            <quickActionLayoutItems>
+                <emptySpace>false</emptySpace>
+                <field>Legal_Entity__c</field>
+                <uiBehavior>Required</uiBehavior>
+            </quickActionLayoutItems>
+        </quickActionLayoutColumns>
+        <quickActionLayoutColumns>
+            <quickActionLayoutItems>
+                <emptySpace>false</emptySpace>
+                <field>Agreement_Sent_Date__c</field>
+                <uiBehavior>Edit</uiBehavior>
+            </quickActionLayoutItems>
+            <quickActionLayoutItems>
+                <emptySpace>false</emptySpace>
+                <field>Agreement_Signed_Date__c</field>
+                <uiBehavior>Edit</uiBehavior>
+            </quickActionLayoutItems>
+            <quickActionLayoutItems>
+                <emptySpace>false</emptySpace>
+                <field>Agreement_Expiry_Date__c</field>
+                <uiBehavior>Edit</uiBehavior>
+            </quickActionLayoutItems>
+            <quickActionLayoutItems>
+                <emptySpace>false</emptySpace>
+                <field>TOBA_Variation__c</field>
+                <uiBehavior>Edit</uiBehavior>
+            </quickActionLayoutItems>
+            <quickActionLayoutItems>
+                <emptySpace>false</emptySpace>
+                <field>System_Generated__c</field>
+                <uiBehavior>Edit</uiBehavior>
+            </quickActionLayoutItems>
+        </quickActionLayoutColumns>
+    </quickActionLayout>
+    <targetObject>Agreement__c</targetObject>
+    <targetParentField>Account__c</targetParentField>
+    <type>Create</type>
+</QuickAction>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NBU__Is_Trading_Entity__c</fullName>
+    <defaultValue>false</defaultValue>
+    <deprecated>false</deprecated>
+    <description>Indicates Legal Entity Hierarchy and represent the &quot;Parent&quot; (e.g., Trading Entity) if checked, or  the &quot;Child&quot; (e.g., Sub-BU) if unchecked</description>
+    <inlineHelpText>Indicates Legal Entity Hierarchy and represent the &quot;Parent&quot; (e.g., Trading Entity) if checked, or  the &quot;Child&quot; (e.g., Sub-BU) if unchecked</inlineHelpText>
+    <label>Is Trading Entity</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

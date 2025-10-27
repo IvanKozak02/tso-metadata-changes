@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Accountant</fullName>
+        <default>false</default>
+        <label>Accountant</label>
+    </customValue>
+    <customValue>
+        <fullName>Attorney</fullName>
+        <default>false</default>
+        <label>Attorney</label>
+    </customValue>
+    <customValue>
+        <fullName>Auditor</fullName>
+        <default>false</default>
+        <label>Auditor</label>
+    </customValue>
+    <customValue>
+        <fullName>Commission agents</fullName>
+        <default>false</default>
+        <label>Commission agents</label>
+    </customValue>
+    <customValue>
+        <fullName>Lawyer</fullName>
+        <default>false</default>
+        <label>Lawyer</label>
+    </customValue>
+    <customValue>
+        <fullName>Loss Adjuster</fullName>
+        <default>false</default>
+        <label>Loss Adjuster</label>
+    </customValue>
+    <customValue>
+        <fullName>Other Professional Body</fullName>
+        <default>false</default>
+        <label>Other Professional Body</label>
+    </customValue>
+    <customValue>
+        <fullName>Service Provider</fullName>
+        <default>false</default>
+        <label>Service Provider</label>
+    </customValue>
+    <customValue>
+        <fullName>Solicitor</fullName>
+        <default>false</default>
+        <label>Solicitor</label>
+    </customValue>
+    <customValue>
+        <fullName>Surveyor</fullName>
+        <default>false</default>
+        <label>Surveyor</label>
+    </customValue>
+    <description>f-PBI46085-HIBLADO-140-HIBL-161-HIBL-520-Create_new_fields_on_Account_object</description>
+    <masterLabel>Service Provider Type</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

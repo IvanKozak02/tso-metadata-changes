@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QuickAction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>TSO-1693</description>
+    <flowDefinition>FL_Screen_Calculate_Carrier_Share_And_Deduction</flowDefinition>
+    <label>Calculate Transaction Amounts</label>
+    <optionsCreateFeedItem>false</optionsCreateFeedItem>
+    <type>Flow</type>
+</QuickAction>

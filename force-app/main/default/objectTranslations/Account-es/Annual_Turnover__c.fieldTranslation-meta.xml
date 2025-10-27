@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Annual Turnover --></label>
+    <name>Annual_Turnover__c</name>
+    <picklistValues>
+        <masterLabel>1 Mio - 5 Mio</masterLabel>
+        <translation><!-- 1 Mio - 5 Mio --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>5 Mio - 10 Mio</masterLabel>
+        <translation><!-- 5 Mio - 10 Mio --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>&lt; 1 Mio</masterLabel>
+        <translation><!-- &lt; 1 Mio --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>&gt; 10 Mio</masterLabel>
+        <translation><!-- &gt; 10 Mio --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Legal_Entity_Cannot_Be_Created_Or_Edited</fullName>
+    <active>true</active>
+    <description>f-PBI45586-HIBLADO-20-HIBL-90-Ability_to_Segregate_Data_by_Legal_Entity.
+Updated on 3129.</description>
+    <errorConditionFormula>AND (
+    $Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+    RecordType.DeveloperName = &apos;Legal_Entity&apos;,
+    NOT($Profile.Name = &apos;System Administrator&apos;)
+)</errorConditionFormula>
+    <errorMessage>Only Admin user can create Legal Entity</errorMessage>
+</ValidationRule>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Type_of_Vessel__c</fullName>
+    <label>Type of Vessel</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Floating Production Storage and Offloading (FPSO)</fullName>
+                <default>false</default>
+                <label>Floating Production Storage and Offloading (FPSO)</label>
+            </value>
+            <value>
+                <fullName>Bulk Carrier</fullName>
+                <default>false</default>
+                <label>Bulk Carrier</label>
+            </value>
+            <value>
+                <fullName>Container Ship</fullName>
+                <default>false</default>
+                <label>Container Ship</label>
+            </value>
+            <value>
+                <fullName>Fishing Vessel</fullName>
+                <default>false</default>
+                <label>Fishing Vessel</label>
+            </value>
+            <value>
+                <fullName>Gas Carrier</fullName>
+                <default>false</default>
+                <label>Gas Carrier</label>
+            </value>
+            <value>
+                <fullName>High-Speed Craft</fullName>
+                <default>false</default>
+                <label>High-Speed Craft</label>
+            </value>
+            <value>
+                <fullName>Naval Ship</fullName>
+                <default>false</default>
+                <label>Naval Ship</label>
+            </value>
+            <value>
+                <fullName>Passenger Ship</fullName>
+                <default>false</default>
+                <label>Passenger Ship</label>
+            </value>
+            <value>
+                <fullName>Roll-on/Roll-off (Ro-Ro)</fullName>
+                <default>false</default>
+                <label>Roll-on/Roll-off (Ro-Ro)</label>
+            </value>
+            <value>
+                <fullName>Livestock Carrier</fullName>
+                <default>false</default>
+                <label>Livestock Carrier</label>
+            </value>
+            <value>
+                <fullName>Tanker</fullName>
+                <default>false</default>
+                <label>Tanker</label>
+            </value>
+            <value>
+                <fullName>Yacht</fullName>
+                <default>false</default>
+                <label>Yacht</label>
+            </value>
+            <value>
+                <fullName>Submarine</fullName>
+                <default>false</default>
+                <label>Submarine</label>
+            </value>
+            <value>
+                <fullName>Sailboat</fullName>
+                <default>false</default>
+                <label>Sailboat</label>
+            </value>
+            <value>
+                <fullName>Barge</fullName>
+                <default>false</default>
+                <label>Barge</label>
+            </value>
+            <value>
+                <fullName>Tug</fullName>
+                <default>false</default>
+                <label>Tug</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account_of_Primary_Reinsured_Contact</fullName>
+    <active>true</active>
+    <errorConditionFormula>Primary_Reinsured_Contact__r.AccountId !=  Primary_Reinsured__c &amp;&amp; Primary_Reinsured_Contact__c != null</errorConditionFormula>
+    <errorDisplayField>Primary_Reinsured_Contact__c</errorDisplayField>
+    <errorMessage>Value does not exist or does not match filter criteria.</errorMessage>
+</ValidationRule>

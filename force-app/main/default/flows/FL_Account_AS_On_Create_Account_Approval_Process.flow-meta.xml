@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>59.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <decisions>
+        <description>HIBL-3032</description>
+        <name>ch_Create_Business_Process</name>
+        <label>Create Business Process</label>
+        <locationX>182</locationX>
+        <locationY>431</locationY>
+        <defaultConnectorLabel>No</defaultConnectorLabel>
+        <rules>
+            <name>yes_create_business_process</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>var_text_process_definition_id</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>cr_Account_Approval_Process</targetReference>
+            </connector>
+            <label>Yes</label>
+        </rules>
+    </decisions>
+    <description>A BPM Flow. This flow creates the new Business Process for Account approval after creating one.</description>
+    <environments>Default</environments>
+    <interviewLabel>FL {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>FL Account AS On Create - Account Approval Process</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordCreates>
+        <description>HIBL-3032.</description>
+        <name>cr_Account_Approval_Process</name>
+        <label>Account Approval Process</label>
+        <locationX>50</locationX>
+        <locationY>539</locationY>
+        <inputAssignments>
+            <field>NBPM__Bpm_Account__c</field>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>NBPM__Procedure_Definition__c</field>
+            <value>
+                <elementReference>var_text_process_definition_id</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>NBPM__Status__c</field>
+            <value>
+                <stringValue>Not Started</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Name</field>
+            <value>
+                <stringValue>Account Approval Process</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>OwnerId</field>
+            <value>
+                <elementReference>$Record.OwnerId</elementReference>
+            </value>
+        </inputAssignments>
+        <object>NBPM__Procedure__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordCreates>
+    <recordLookups>
+        <description>HIBL-3032.</description>
+        <name>get_Process_Definition_Approve_Account</name>
+        <label>Process Definition - Approve Account</label>
+        <locationX>182</locationX>
+        <locationY>323</locationY>
+        <assignNullValuesIfNoRecordsFound>true</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>ch_Create_Business_Process</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Name</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>PD Account - Approve Account</stringValue>
+            </value>
+        </filters>
+        <object>NBPM__Procedure_Definition__c</object>
+        <outputAssignments>
+            <assignToReference>var_text_process_definition_id</assignToReference>
+            <field>Id</field>
+        </outputAssignments>
+    </recordLookups>
+    <start>
+        <locationX>56</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>get_Process_Definition_Approve_Account</targetReference>
+        </connector>
+        <filterLogic>or</filterLogic>
+        <filters>
+            <field>Client_Type__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Indirect Policyholder</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Client_Type__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Original Insured</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Client_Type__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Policy holder via Producing Intermediary</stringValue>
+            </value>
+        </filters>
+        <object>Account</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+    <variables>
+        <description>HIBL-3032.</description>
+        <name>var_text_process_definition_id</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+</Flow>

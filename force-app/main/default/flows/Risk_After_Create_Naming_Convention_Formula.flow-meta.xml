@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>64.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <name>Assign_Formula_to_Var</name>
+        <label>Assign Formula to Var</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>FormulaVar</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Quotation_Risk_Name_Formula</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Name_Convention</targetReference>
+        </connector>
+    </assignments>
+    <description>20/08/2025 - Tania Lagziel - TSO-2778</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>Quotation_Risk_Name_Formula</name>
+        <dataType>String</dataType>
+        <expression>&quot;Q - &quot; &amp;
+IF(
+LEN(&quot;Q - &quot; &amp; {!$Record.Novidea_HPC__Product_Definition__r.Name} &amp; &quot; - &quot; &amp; TEXT(TODAY()) &amp; &quot; - &quot; &amp; {!$Record.Sequence_Number__c}) &gt; 80,
+LEFT({!$Record.Novidea_HPC__Product_Definition__r.Name}, 80- LEN(&quot;Q - &quot; &amp; &quot; - &quot; &amp; TEXT(TODAY()) &amp; &quot; - &quot; &amp; {!$Record.Sequence_Number__c})
+),
+{!$Record.Novidea_HPC__Product_Definition__r.Name})
+&amp; &quot; - &quot; &amp; TEXT(TODAY()) &amp; &quot; - &quot; &amp; {!$Record.Sequence_Number__c}</expression>
+    </formulas>
+    <interviewLabel>Risk - After Create - Naming Convention Formula {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Risk - After Create - Naming Convention Formula</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>Name_Convention</name>
+        <label>Name Convention</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <inputAssignments>
+            <field>Name</field>
+            <value>
+                <elementReference>FormulaVar</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Assign_Formula_to_Var</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Novidea_HPC__Application__c</field>
+            <operator>IsNull</operator>
+            <value>
+                <booleanValue>false</booleanValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Sequence_Number__c</field>
+            <operator>IsNull</operator>
+            <value>
+                <booleanValue>false</booleanValue>
+            </value>
+        </filters>
+        <object>Novidea_HPC__Product__c</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+    <variables>
+        <name>FormulaVar</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+</Flow>

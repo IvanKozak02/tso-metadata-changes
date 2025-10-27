@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>No records to report</fullName>
+        <default>false</default>
+        <label>No records to report</label>
+    </customValue>
+    <customValue>
+        <fullName>Other</fullName>
+        <default>false</default>
+        <label>Other</label>
+    </customValue>
+    <description>f-PBI49190-HIBLADO-172-HIBL-172-Ability_to_flag_a_3rd_Party_Risk_Premium_and_Claims_Bordereaux_as_Nil</description>
+    <masterLabel>Reason for Nil Bordereau</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

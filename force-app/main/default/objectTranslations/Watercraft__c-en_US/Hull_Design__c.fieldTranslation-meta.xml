@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Hull Design --></label>
+    <name>Hull_Design__c</name>
+    <picklistValues>
+        <masterLabel>Catamaran</masterLabel>
+        <translation><!-- Catamaran --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Flat Bottom</masterLabel>
+        <translation><!-- Flat Bottom --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Round Bottom</masterLabel>
+        <translation><!-- Round Bottom --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vee Bottom</masterLabel>
+        <translation><!-- Vee Bottom --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Brokerage_Sum_Should_Be_100</fullName>
+    <active>true</active>
+    <description>f-PBI82991-HIBLADO-1118-HIBL-2786-Screen_Layout_And_Fields_For_Commission_Section</description>
+    <errorConditionFormula>AND(
+$Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+OR(
+AND(
+NOT(ISBLANK(Novidea_HPC__Commission_Percentage__c)),
+
+Novidea_HPC__Commission_Percentage__c != (IF(ISBLANK(Brokerage__c), 0, Brokerage__c) + IF(ISBLANK(Facility_Brokerage__c), 0, Facility_Brokerage__c) + IF(ISBLANK(Market_Brokerage__c), 0, Market_Brokerage__c) + IF(ISBLANK(Commission_Sharing__c), 0, Commission_Sharing__c)),
+OR(
+NOT(ISBLANK(Brokerage__c)), 
+NOT(ISBLANK(Facility_Brokerage__c)),
+NOT(ISBLANK(Market_Brokerage__c)),
+NOT(ISBLANK(Commission_Sharing__c)))),
+AND(
+ISBLANK(Novidea_HPC__Commission_Percentage__c),
+OR(
+NOT(ISBLANK(Brokerage__c)), 
+NOT(ISBLANK(Facility_Brokerage__c)),
+NOT(ISBLANK(Market_Brokerage__c)),
+NOT(ISBLANK(Commission_Sharing__c)))
+)
+)
+)</errorConditionFormula>
+    <errorMessage>The specified Slip Brokerage breakdown percentages do not add up to the overall Slip Brokerage value</errorMessage>
+</ValidationRule>

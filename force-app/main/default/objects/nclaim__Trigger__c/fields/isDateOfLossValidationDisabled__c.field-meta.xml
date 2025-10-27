@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>isDateOfLossValidationDisabled__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>https://novidea.atlassian.net/browse/UKP-16250</description>
+    <label>isDateOfLossValidationDisabled</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

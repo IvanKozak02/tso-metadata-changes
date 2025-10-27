@@ -1,0 +1,24 @@
+.branded-button {
+    --slds-c-button-brand-color-background: #0176d3;
+    --slds-c-button-brand-color-background-active: #014486;
+    --slds-c-button-brand-color-background-hover: #014486;
+    --slds-c-button-brand-color-border: #0176d3;
+    --slds-c-button-brand-color-border-hover: #014486;
+}
+.slds-button_brand, .slds-button--brand
+{
+    padding:0 6px 0 9px;
+}
+.branded-link {
+    --slds-c-button-text-color: #0176d3;
+    --slds-c-button-text-color-active: #0176d3;
+    --slds-c-button-text-color-hover: #0176d3;
+}
+.sld-table td:first-of-type,
+.slds-table th:first-of-type{
+    display:none;
+    visibility: hidden;
+    width: 0;
+    padding:0;
+    border:none;
+}

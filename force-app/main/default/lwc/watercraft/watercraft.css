@@ -1,0 +1,209 @@
+.slds-box {
+    border: 1px solid #d8dde6;
+    border-radius: 0.25rem;
+    padding: 1rem;
+    background-color: #ffffff;
+}
+
+.slds-m-bottom_small {
+    margin-bottom: 0.75rem;
+}
+
+.slds-m-bottom_medium {
+    margin-bottom: 1rem;
+}
+
+.slds-m-top_medium {
+    margin-top: 1rem;
+}
+
+.slds-p-horizontal_medium {
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+/* Delete icon styling to match commercial property */
+.delete-icon {
+    background-color: white !important;
+    border-color: #dddbda !important;
+    color: #0070d2 !important;
+    --slds-c-button-color-background: white !important;
+    --slds-c-button-color-border: #dddbda !important;
+}
+
+.delete-icon:hover,
+.delete-icon:focus {
+    background-color: white !important;
+    border-color: #dddbda !important;
+    color: #0070d2 !important;
+    --slds-c-button-color-background: white !important;
+    --slds-c-button-color-border: #dddbda !important;
+}
+
+.delete-icon:focus {
+    box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px #0070d2 !important;
+}
+
+/* Force dark blue icon on white background */
+.delete-icon lightning-primitive-icon svg,
+.delete-icon lightning-icon svg,
+.delete-icon .slds-button__icon svg {
+    fill: #0070d2 !important;
+    color: #0070d2 !important;
+}
+
+/* Ensure icon visibility with high specificity */
+.delete-icon [data-key="delete"] svg,
+.delete-icon [data-key="delete"] use {
+    fill: #0070d2 !important;
+    color: #0070d2 !important;
+}
+
+/* Record Header with inline delete button - match commercial property styling */
+.record-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    background-color: #f3f3f3;
+    border-left: 4px solid #0176d3;
+    padding: 0.75rem 1rem;
+    margin-bottom: 1rem;
+    font-weight: bold;
+    font-size: 1.125rem;
+    border-radius: 0.25rem;
+}
+
+.record-header span {
+    flex-grow: 1;
+}
+
+.record-header .delete-icon {
+    flex-shrink: 0;
+    margin-left: 0.5rem;
+}
+
+/* Custom accordion section styling */
+.custom-accordion-section {
+    margin-bottom: 1rem;
+}
+
+/* Add button container styling */
+.add-button-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 1rem;
+}
+
+.add-new-button {
+    background-color: #0176d3;
+    border-color: #0176d3;
+    color: white;
+}
+
+.add-new-button:hover,
+.add-new-button:focus {
+    background-color: #014486;
+    border-color: #014486;
+}
+
+/* Form row styling */
+.form-row {
+    padding: 1rem;
+    background-color: #fafaf9;
+    border-radius: 0.25rem;
+    margin-bottom: 1rem;
+}
+
+/* Child section styling */
+.child-section {
+    margin-left: 1rem;
+    border-left: 2px solid #e5e5e5;
+    background-color: #fafaf9;
+}
+
+/* Toggle styling to match other components */
+.toggle-with-label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+/* Centered toggle styling for trailers and watercraft junctions */
+.toggle-with-label-centered {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    align-items: center;
+    text-align: center;
+}
+
+.toggle-label-above {
+    font-size: 0.75rem;
+    font-weight: 400;
+    line-height: 1.25;
+    color: #3e3e3c;
+    margin-bottom: 0.125rem;
+}
+
+/* Validation error styling - only border, no box-shadow to avoid div highlighting */
+.field-error {
+    border-color: #c23934 !important;
+}
+
+.field-error:focus {
+    border-color: #c23934 !important;
+    box-shadow: 0 0 0 1px #c23934 !important;
+}
+
+/* .field-error-container.slds-has-error removed - no longer needed */
+/* The field itself will have the red border, no need for container styling */
+
+.error-message-field {
+    color: #c23934;
+    font-size: 0.75rem;
+    margin-top: 0.25rem;
+    display: block;
+}
+
+/* Required field asterisk styling - the asterisk is added directly to the label text */
+/* Since we modify inputElement.label directly, the asterisk will appear in the label */
+/* Lightning components will render this as part of the label text */
+
+/* Lightning component error styling */
+lightning-input.slds-has-error,
+lightning-combobox.slds-has-error,
+lightning-textarea.slds-has-error {
+    --slds-c-input-color-border: #c23934;
+    --slds-c-input-color-border-focus: #c23934;
+}
+
+/* Form element error styling */
+.slds-form-element.slds-has-error .slds-form-element__control {
+    border-color: #c23934;
+}
+
+.slds-form-element.slds-has-error .slds-form-element__help {
+    color: #c23934;
+}
+
+/* Loading and error state styling */
+.slds-notify {
+    margin-bottom: 1rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .record-header {
+        font-size: 1rem;
+        padding: 0.5rem;
+    }
+    
+    .form-row {
+        padding: 0.5rem;
+    }
+    
+    .child-section {
+        margin-left: 0.5rem;
+    }
+}

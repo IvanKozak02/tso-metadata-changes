@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>53.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <environments>Default</environments>
+    <formulas>
+        <name>f_RedirectURL</name>
+        <dataType>String</dataType>
+        <expression>LEFT({!$Api.Partner_Server_URL_480}, FIND( &apos;--c.visualforce&apos;, {!$Api.Partner_Server_URL_480})-1)&amp;&apos;.lightning.force.com/apex/NBU__GenericForm?id=&apos;&amp;{!recordId}&amp;&apos;&amp;formType=Risk_Bordereau&apos;</expression>
+    </formulas>
+    <interviewLabel>Bordereau Report {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Bordereau Report</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>FREE_FORM_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>Flow</processType>
+    <screens>
+        <name>Custom_Lead</name>
+        <label>Custom Lead</label>
+        <locationX>155</locationX>
+        <locationY>229</locationY>
+        <allowBack>true</allowBack>
+        <allowFinish>true</allowFinish>
+        <allowPause>true</allowPause>
+        <fields>
+            <name>Bordereau_Report</name>
+            <fieldText>&lt;p&gt;&lt;a href=&quot;https://lmspriuktso--devsb05.sandbox.lightning.force.com/apex/NBU__GenericForm?id={!recordId}&amp;amp;formType=Risk_Bordereau&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;Bordereau Report&lt;/a&gt;&lt;/p&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <showFooter>false</showFooter>
+        <showHeader>true</showHeader>
+    </screens>
+    <start>
+        <locationX>50</locationX>
+        <locationY>50</locationY>
+        <connector>
+            <targetReference>Custom_Lead</targetReference>
+        </connector>
+    </start>
+    <status>Active</status>
+    <variables>
+        <name>recordId</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+</Flow>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>New</fullName>
+    <availability>online</availability>
+    <description>TSO-2139</description>
+    <displayType>massActionButton</displayType>
+    <encodingKey>UTF-8</encodingKey>
+    <height>600</height>
+    <linkType>url</linkType>
+    <masterLabel>New</masterLabel>
+    <openType>sidebar</openType>
+    <protected>false</protected>
+    <requireRowSelection>false</requireRowSelection>
+    <url>{!URLFOR(&apos;/lightning/cmp/NOVU__CreateNewRecordContainer&apos;, null, [
+c__recordType=&apos;NBU__Account_Entity_Association__c&apos;,
+c__parentRecordId=Novidea_HPC__Carrier_Group__c.Id,
+c__filterFields=&apos;parentRecordId&apos;,
+c__filterValues=IF(NOT(ISNULL(Novidea_HPC__Carrier_Group__c.Id)), Novidea_HPC__Carrier_Group__c.Id,(IF(NOT(ISNULL(Novidea_HPC__Class_of_Business__c.Id)), Novidea_HPC__Class_of_Business__c.Id, NORE__Rule_Category__c.Id))),
+c__boundFields=&apos;Novidea_HPC__Class_of_Business__c,Novidea_HPC__Carrier_Group__c,Novidea_HPC__Rule_Category__c&apos;,
+c__boundValues=Novidea_HPC__Class_of_Business__c.Id+&apos;,&apos;+Novidea_HPC__Carrier_Group__c.Id+&apos;,&apos;+NORE__Rule_Category__c.Id,
+c__formTemplateId=&apos;form_template_account_entity_ass_id&apos;
+])}</url>
+</WebLink>

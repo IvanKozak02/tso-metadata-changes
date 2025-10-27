@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Site Access --></label>
+    <name>Site_Access__c</name>
+    <picklistValues>
+        <masterLabel>Island Boat</masterLabel>
+        <translation><!-- Island Boat --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Island Bridge</masterLabel>
+        <translation><!-- Island Bridge --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Normal</masterLabel>
+        <translation><!-- Normal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rural/Remote</masterLabel>
+        <translation><!-- Rural/Remote --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

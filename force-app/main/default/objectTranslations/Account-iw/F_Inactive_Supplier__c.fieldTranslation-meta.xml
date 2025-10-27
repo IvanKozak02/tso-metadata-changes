@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Select this checkbox to deactivate the Supplier --></help>
+    <label><!-- Inactive Supplier --></label>
+    <name>F_Inactive_Supplier__c</name>
+</CustomFieldTranslation>

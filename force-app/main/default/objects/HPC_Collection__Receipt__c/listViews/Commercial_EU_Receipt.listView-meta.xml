@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Commercial_EU_Receipt</fullName>
+    <filterScope>Queue</filterScope>
+    <label>Commercial (EU)</label>
+    <queue>Commercial_EU</queue>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

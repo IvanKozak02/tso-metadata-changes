@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QuickAction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>HIBL-113
+
+Changing Account&apos;s status to Archived and removing all related Account Legal Entity records (connection to Legal Entitiy)
+
+f-PBI-46443-HIBLADO-42-HIBL-113ability_to_archive_an_account</description>
+    <flowDefinition>FL_Launch_Account_Archiving</flowDefinition>
+    <label>Archive</label>
+    <optionsCreateFeedItem>false</optionsCreateFeedItem>
+    <type>Flow</type>
+</QuickAction>

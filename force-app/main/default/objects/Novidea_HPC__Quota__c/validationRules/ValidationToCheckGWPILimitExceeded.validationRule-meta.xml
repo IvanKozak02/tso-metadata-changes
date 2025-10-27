@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ValidationToCheckGWPILimitExceeded</fullName>
+    <active>true</active>
+    <description>f-PBI83760-HIBLADO-829-HIBL-2159_PBI_Split_R1_Demo_Ability_to_alert_the_user_that_GPI_limits_were_exceeded_and_prevent_approving_transactions</description>
+    <errorConditionFormula>AND(
+$Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+Novidea_HPC__Premium_Income_To_Date__c &lt;&gt; PRIORVALUE(Novidea_HPC__Premium_Income_To_Date__c),
+Novidea_HPC__Premium_Income_To_Date__c  &gt; PRIORVALUE(Novidea_HPC__Premium_Income_To_Date__c),
+Novidea_HPC__GWPI_Limit_Exceeded__c = TRUE,
+OR(
+Novidea_HPC__Policy__r.RecordType.DeveloperName = &apos;Binder_Multi_Section&apos;,
+Novidea_HPC__Policy__r.RecordType.DeveloperName = &apos;Binder_Section&apos;
+)
+)</errorConditionFormula>
+    <errorMessage>The Transaction cannot be approved - at least one Limit record has exceeded its GPI limit.</errorMessage>
+</ValidationRule>

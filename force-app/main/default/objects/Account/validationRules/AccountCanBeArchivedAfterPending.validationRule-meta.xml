@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AccountCanBeArchivedAfterPending</fullName>
+    <active>true</active>
+    <description>f-PBI46443-HIBLADO-57-HIBL-113-Ability_to_archive_an_account_instead_of_delete</description>
+    <errorConditionFormula>AND(
+ISCHANGED(Novidea_HPC__Status__c), 
+TEXT(PRIORVALUE(Novidea_HPC__Status__c)) != &apos;Pending&apos;,
+ISPICKVAL(Novidea_HPC__Status__c, &apos;Archived&apos;),
+$Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True
+)</errorConditionFormula>
+    <errorMessage>You can only Archive pending Accounts</errorMessage>
+</ValidationRule>

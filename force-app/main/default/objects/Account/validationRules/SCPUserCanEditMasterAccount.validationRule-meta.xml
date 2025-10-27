@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SCPUserCanEditMasterAccount</fullName>
+    <active>false</active>
+    <description>f-PBI-HIBLADO-41-HIBL-121-Master_account_set_up</description>
+    <errorConditionFormula>AND(
+
+ISCHANGED(Master_Account__c),
+
+AND(
+$UserRole.DeveloperName != &apos;SCP_Approver&apos;,
+$UserRole.DeveloperName != &apos;SCP_Handler&apos;,
+$Profile.Name != &apos;System Administrator&apos;,
+$Profile.Name != &apos;System Admin&apos;),
+
+Master_Account__c = True,
+
+$Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True
+)</errorConditionFormula>
+    <errorMessage>Only S&amp;CP users can setup Account as Master</errorMessage>
+</ValidationRule>

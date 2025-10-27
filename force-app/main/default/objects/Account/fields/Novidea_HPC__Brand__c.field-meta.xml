@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Novidea_HPC__Brand__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <deprecated>false</deprecated>
+    <description>Determines association between child Stamp and parent Brand accounts.</description>
+    <inlineHelpText>Determines association between child Stamp and parent Brand accounts.</inlineHelpText>
+    <label>Brand</label>
+    <lookupFilter>
+        <active>true</active>
+        <filterItems>
+            <field>Account.Novidea_HPC__Re_Insurer_Type__c</field>
+            <operation>equals</operation>
+            <value>Brand</value>
+        </filterItems>
+        <isOptional>false</isOptional>
+    </lookupFilter>
+    <referenceTo>Account</referenceTo>
+    <relationshipLabel>Stamp Carriers</relationshipLabel>
+    <relationshipName>Stamp_Carriers</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Lookup</type>
+</CustomField>

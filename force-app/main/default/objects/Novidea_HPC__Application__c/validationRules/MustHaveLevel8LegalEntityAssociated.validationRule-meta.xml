@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MustHaveLevel8LegalEntityAssociated</fullName>
+    <active>false</active>
+    <description>HIBL-2899. Each record needs to have a Level-8 Legal Entity associated with it to be created.</description>
+    <errorConditionFormula>AND (
+    $Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+    ISNEW(),
+    NOT(ISPICKVAL(Novidea_HPC__Legal_Entity__r.Legal_Entity_Type__c, &quot;Level 8 - Legal Entity Branch&quot;))
+)</errorConditionFormula>
+    <errorMessage>We need to associate new record with a &apos;Level-8&apos; Legal entity.</errorMessage>
+</ValidationRule>

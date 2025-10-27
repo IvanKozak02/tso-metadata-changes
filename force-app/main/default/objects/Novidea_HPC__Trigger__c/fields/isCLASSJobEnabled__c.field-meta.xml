@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>isCLASSJobEnabled__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>According to https://novidea.atlassian.net/browse/UKP-16113</description>
+    <label>isCLASSJobEnabled</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account_Status__c</fullName>
+    <description>f-PBI66716-HIBLADO-464-HIBL-833-S_T_Feedback__Warning_on_qualification_status_to_apply_for_all_account_types</description>
+    <externalId>false</externalId>
+    <formula>IF(
+TEXT(nclaim__Account__r.Novidea_HPC__Status__c) = &apos;Active&apos;,
+&apos;Approved&apos;,
+TEXT(nclaim__Account__r.Novidea_HPC__Status__c)
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Account Status</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

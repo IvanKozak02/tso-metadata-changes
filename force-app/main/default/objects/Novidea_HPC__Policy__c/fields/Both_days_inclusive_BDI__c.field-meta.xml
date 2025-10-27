@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Both_days_inclusive_BDI__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>f-PBI-1067-HIBLADO-84006-HIBL-2643-Inception and Expiry_Timezones_and_Timezone_Qualifiers</description>
+    <label>Both days inclusive (BDI)</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

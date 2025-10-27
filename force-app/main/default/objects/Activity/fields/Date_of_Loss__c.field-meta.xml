@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Date_of_Loss__c</fullName>
+    <description>f-PBI97973-HIBLADO-1196-HIBL-3000-Claim_Create_FNOL</description>
+    <label>Date of Loss</label>
+    <required>false</required>
+    <type>Date</type>
+</CustomField>

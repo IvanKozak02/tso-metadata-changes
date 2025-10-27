@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Managing_Agent_required_when_BT_Lloyds</fullName>
+    <active>false</active>
+    <description>f-PBI46087-HIBLADO-52-HIBL-123-Account_types</description>
+    <errorConditionFormula>AND(
+$Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+RecordType.DeveloperName=&apos;Carrier&apos;,
+ISBLANK( Novidea_HPC__Managing_Agent__c ),
+ISPICKVAL( Novidea_HPC__Bureau__r.Novidea_HPC__Bureau_Type__c, &quot;Lloyd&apos;s&quot; )
+)</errorConditionFormula>
+    <errorMessage>Managing Agent should be filled when Bureau Type is Lloyd&apos;s</errorMessage>
+</ValidationRule>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Processing Type --></label>
+    <name>Processing_Type__c</name>
+    <picklistValues>
+        <masterLabel>Advice only</masterLabel>
+        <translation><!-- Advice only --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Direct settlements</masterLabel>
+        <translation><!-- Direct settlements --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fast Claims Payment</masterLabel>
+        <translation><!-- Fast Claims Payment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fees only</masterLabel>
+        <translation><!-- Fees only --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Non-Financial</masterLabel>
+        <translation><!-- Non-Financial --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rate of Exchange difference</masterLabel>
+        <translation><!-- Rate of Exchange difference --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Settlement Advice</masterLabel>
+        <translation><!-- Settlement Advice --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,23 @@
+<template>
+	<div class="slds-file-selector slds-file-selector_files">
+		<div class="slds-file-selector__dropzone ">
+			<input type="file" 
+				class="file-upload slds-file-selector__input slds-assistive-text" 
+				accept={acceptedFormats}
+				onchange={handleFileUpload}
+				onclick={onInputClick}
+				id="file-upload-input-107" 
+				aria-labelledby="file-selector-primary-label-105 file-selector-secondary-label106" 
+				disabled={disableButton}
+				/>
+			<label class="slds-file-selector__body" for="file-upload-input-107" id="file-selector-secondary-label106">
+				<span class="slds-file-selector__button slds-button slds-button_neutral">
+					<svg class="slds-button__icon slds-button__icon_left" aria-hidden="true">
+						<use xlink:href="/apexpages/slds/latest/assets/icons/utility-sprite/svg/symbols.svg#upload"></use>
+					</svg>
+					{label.uploadFile}
+				</span>
+			</label>
+		</div>
+	</div>
+</template>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Underwriters Agreement to Make Payment --></label>
+    <name>Underwriters_Agreement_to_Make_Payment__c</name>
+</CustomFieldTranslation>

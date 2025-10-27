@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Next_Review_Date_Cant_Be_In_The_Past</fullName>
+    <active>false</active>
+    <errorConditionFormula>Next_Review_Date__c  &lt;=  TODAY()-1</errorConditionFormula>
+    <errorMessage>This field can only be completed with future dates</errorMessage>
+</ValidationRule>

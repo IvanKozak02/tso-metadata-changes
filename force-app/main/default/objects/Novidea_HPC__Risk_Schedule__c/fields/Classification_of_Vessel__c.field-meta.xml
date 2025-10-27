@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Classification_of_Vessel__c</fullName>
+    <label>Classification of Vessel</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>American Bureau of Shipping</fullName>
+                <default>false</default>
+                <label>American Bureau of Shipping</label>
+            </value>
+            <value>
+                <fullName>Bureau Veritas</fullName>
+                <default>false</default>
+                <label>Bureau Veritas</label>
+            </value>
+            <value>
+                <fullName>Croatian Register of Shipping</fullName>
+                <default>false</default>
+                <label>Croatian Register of Shipping</label>
+            </value>
+            <value>
+                <fullName>China Classification Society</fullName>
+                <default>false</default>
+                <label>China Classification Society</label>
+            </value>
+            <value>
+                <fullName>DNV</fullName>
+                <default>false</default>
+                <label>DNV</label>
+            </value>
+            <value>
+                <fullName>Indian Register of Shipping</fullName>
+                <default>false</default>
+                <label>Indian Register of Shipping</label>
+            </value>
+            <value>
+                <fullName>Lloyd&apos;s Register</fullName>
+                <default>false</default>
+                <label>Lloyd&apos;s Register</label>
+            </value>
+            <value>
+                <fullName>Korean Register of Shipping</fullName>
+                <default>false</default>
+                <label>Korean Register of Shipping</label>
+            </value>
+            <value>
+                <fullName>Nippon Kaiji Kyokai</fullName>
+                <default>false</default>
+                <label>Nippon Kaiji Kyokai</label>
+            </value>
+            <value>
+                <fullName>Polish Register of Shipping</fullName>
+                <default>false</default>
+                <label>Polish Register of Shipping</label>
+            </value>
+            <value>
+                <fullName>Registro Italiano Navale</fullName>
+                <default>false</default>
+                <label>Registro Italiano Navale</label>
+            </value>
+            <value>
+                <fullName>Türk Loydu</fullName>
+                <default>false</default>
+                <label>Türk Loydu</label>
+            </value>
+            <value>
+                <fullName>Russian Maritime Register of Shipping (RMRS) (formerly IACS member)</fullName>
+                <default>false</default>
+                <label>Russian Maritime Register of Shipping (RMRS) (formerly IACS member)</label>
+            </value>
+            <value>
+                <fullName>Vietnam Register (VR)</fullName>
+                <default>false</default>
+                <label>Vietnam Register (VR)</label>
+            </value>
+            <value>
+                <fullName>Hellenic Register of Shipping (HRS)</fullName>
+                <default>false</default>
+                <label>Hellenic Register of Shipping (HRS)</label>
+            </value>
+            <value>
+                <fullName>Other / Unknown</fullName>
+                <default>false</default>
+                <label>Other / Unknown</label>
+            </value>
+            <value>
+                <fullName>Unclassified</fullName>
+                <default>false</default>
+                <label>Unclassified</label>
+            </value>
+            <value>
+                <fullName>Pending Classification</fullName>
+                <default>false</default>
+                <label>Pending Classification</label>
+            </value>
+            <value>
+                <fullName>Multiple Classifications</fullName>
+                <default>false</default>
+                <label>Multiple Classifications</label>
+            </value>
+            <value>
+                <fullName>The Emirates Classification Society (TASNEEF) - UAE</fullName>
+                <default>false</default>
+                <label>The Emirates Classification Society (TASNEEF) - UAE</label>
+            </value>
+            <value>
+                <fullName>Isthmus Bureau of Shipping (IBS) – Panama</fullName>
+                <default>false</default>
+                <label>Isthmus Bureau of Shipping (IBS) – Panama</label>
+            </value>
+            <value>
+                <fullName>US Coast Gard</fullName>
+                <default>false</default>
+                <label>US Coast Gard</label>
+            </value>
+            <value>
+                <fullName>American Bureau of Shipping (ABS)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>American Bureau of Shipping (ABS)</label>
+            </value>
+            <value>
+                <fullName>DNV Vessel Register</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>DNV Vessel Register</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

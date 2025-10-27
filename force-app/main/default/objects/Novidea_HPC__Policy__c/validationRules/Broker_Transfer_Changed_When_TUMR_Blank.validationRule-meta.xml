@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Broker_Transfer_Changed_When_TUMR_Blank</fullName>
+    <active>true</active>
+    <description>f-PBI17528-HIBLADO-916-HIBL-2339-Overriding_the_automated_UMR_reference_generated_for_the_renewal_binder_Lineslip_record</description>
+    <errorConditionFormula>AND(
+$Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+ISCHANGED(Broker_Transfer__c),
+Broker_Transfer__c = False,
+NOT(ISBLANK(Transferred_Unique_Market_Reference__c))
+)</errorConditionFormula>
+    <errorMessage>The Broker Transfer flag cannot be changed on records with manually overridden UMR</errorMessage>
+</ValidationRule>

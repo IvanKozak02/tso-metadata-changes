@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Screening Matches --></label>
+    <name>Screening_Matches__c</name>
+    <picklistValues>
+        <masterLabel>No Matches</masterLabel>
+        <translation><!-- No Matches --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PEP / Positive material match(es)</masterLabel>
+        <translation><!-- PEP / Positive material match(es) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Positive general media match(es) only, but not material</masterLabel>
+        <translation><!-- Positive general media match(es) only, but not material --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Positive match(es), but not material</masterLabel>
+        <translation><!-- Positive match(es), but not material --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

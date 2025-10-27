@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Primary_Contact_Required_TESTVERSION</fullName>
+    <active>false</active>
+    <errorConditionFormula>ISPICKVAL(Wholesale_or_Retail__c, &quot;Retail&quot;) &amp;&amp; ( Primary_Insured_Contact__c = null || Primary_Reinsured_Contact__c = null)</errorConditionFormula>
+    <errorMessage>Primary Contact field should be populated</errorMessage>
+</ValidationRule>

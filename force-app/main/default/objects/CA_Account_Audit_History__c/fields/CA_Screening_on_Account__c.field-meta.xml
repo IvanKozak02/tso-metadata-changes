@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CA_Screening_on_Account__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <label>CA Screening on Account</label>
+    <referenceTo>CA_Screening_on_Account__c</referenceTo>
+    <relationshipLabel>CA Account Audit History</relationshipLabel>
+    <relationshipName>CA_Account_Audit_History</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

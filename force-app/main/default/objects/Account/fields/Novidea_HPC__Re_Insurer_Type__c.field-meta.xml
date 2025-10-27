@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Novidea_HPC__Re_Insurer_Type__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The sub types of &apos;(Re)Insurer&apos; Account Type</description>
+    <label>(Re)Insurer Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>Novidea_HPC__Re_Insurer_Type</valueSetName>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Represents &apos;Is firm authorised to hold client money?&apos; on Account. --></help>
+    <label><!-- Account Is Firm Authorized? --></label>
+    <name>Account_Is_Firm_Authorized__c</name>
+</CustomFieldTranslation>

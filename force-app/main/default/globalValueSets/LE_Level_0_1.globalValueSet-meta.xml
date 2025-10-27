@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>L01</fullName>
+        <default>false</default>
+        <label>Howden Specialty Luxembourg sarl (HSLS)</label>
+    </customValue>
+    <customValue>
+        <fullName>B01</fullName>
+        <default>false</default>
+        <label>Howden Insurance Brokers Limited</label>
+    </customValue>
+    <customValue>
+        <fullName>T01</fullName>
+        <default>false</default>
+        <label>Rethink Transact Solutions</label>
+    </customValue>
+    <customValue>
+        <fullName>000</fullName>
+        <default>false</default>
+        <label>HIBL Group</label>
+    </customValue>
+    <customValue>
+        <fullName>HIBL Group</fullName>
+        <default>false</default>
+        <label>HIBL Group (Data Tools)</label>
+    </customValue>
+    <customValue>
+        <fullName>N00</fullName>
+        <default>false</default>
+        <label>Novidea Group</label>
+    </customValue>
+    <customValue>
+        <fullName>N01</fullName>
+        <default>false</default>
+        <label>Novidea London Market NLM</label>
+    </customValue>
+    <description>f-PBI46869-HIBLADO-59-HIBL-110-Review_agreements</description>
+    <masterLabel>LE Level 0-1</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

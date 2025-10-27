@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Hull_Design__c</fullName>
+    <label>Hull Design</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Flat Bottom</fullName>
+                <default>false</default>
+                <label>Flat Bottom</label>
+            </value>
+            <value>
+                <fullName>Round Bottom</fullName>
+                <default>false</default>
+                <label>Round Bottom</label>
+            </value>
+            <value>
+                <fullName>Vee Bottom</fullName>
+                <default>false</default>
+                <label>Vee Bottom</label>
+            </value>
+            <value>
+                <fullName>Catamaran</fullName>
+                <default>false</default>
+                <label>Catamaran</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

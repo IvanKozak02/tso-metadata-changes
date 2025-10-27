@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>HWK</fullName>
+        <default>false</default>
+        <label>HWK International</label>
+    </customValue>
+    <customValue>
+        <fullName>U00</fullName>
+        <default>false</default>
+        <label>UKI</label>
+    </customValue>
+    <customValue>
+        <fullName>U01</fullName>
+        <default>false</default>
+        <label>Burns &amp; Wilcox Global Solutions</label>
+    </customValue>
+    <customValue>
+        <fullName>U02</fullName>
+        <default>false</default>
+        <label>Burns &amp; Wilcox Global Solutions Limited</label>
+    </customValue>
+    <customValue>
+        <fullName>U03</fullName>
+        <default>false</default>
+        <label>Delegated Authority</label>
+    </customValue>
+    <customValue>
+        <fullName>U04</fullName>
+        <default>false</default>
+        <label>Personal Lines</label>
+    </customValue>
+    <customValue>
+        <fullName>U05</fullName>
+        <default>false</default>
+        <label>Commercial</label>
+    </customValue>
+    <customValue>
+        <fullName>U06</fullName>
+        <default>false</default>
+        <label>Property</label>
+    </customValue>
+    <customValue>
+        <fullName>U07</fullName>
+        <default>false</default>
+        <label>North American Property</label>
+    </customValue>
+    <customValue>
+        <fullName>U08</fullName>
+        <default>false</default>
+        <label>International Property</label>
+    </customValue>
+    <customValue>
+        <fullName>U09</fullName>
+        <default>false</default>
+        <label>Transportation</label>
+    </customValue>
+    <customValue>
+        <fullName>U10</fullName>
+        <default>false</default>
+        <label>Casualty</label>
+    </customValue>
+    <customValue>
+        <fullName>U11</fullName>
+        <default>false</default>
+        <label>North American Casualty</label>
+    </customValue>
+    <customValue>
+        <fullName>U12</fullName>
+        <default>false</default>
+        <label>International Casualty</label>
+    </customValue>
+    <customValue>
+        <fullName>U13</fullName>
+        <default>false</default>
+        <label>Financial Lines</label>
+    </customValue>
+    <customValue>
+        <fullName>U14</fullName>
+        <default>false</default>
+        <label>North American Financial Lines</label>
+    </customValue>
+    <customValue>
+        <fullName>U15</fullName>
+        <default>false</default>
+        <label>International Financial Lines</label>
+    </customValue>
+    <customValue>
+        <fullName>U16</fullName>
+        <default>false</default>
+        <label>Medical Malpractice</label>
+    </customValue>
+    <customValue>
+        <fullName>U17</fullName>
+        <default>false</default>
+        <label>Specialty Lines</label>
+    </customValue>
+    <customValue>
+        <fullName>U18</fullName>
+        <default>false</default>
+        <label>Media</label>
+    </customValue>
+    <customValue>
+        <fullName>U19</fullName>
+        <default>false</default>
+        <label>Accident &amp; Health</label>
+    </customValue>
+    <customValue>
+        <fullName>U20</fullName>
+        <default>false</default>
+        <label>Construction</label>
+    </customValue>
+    <customValue>
+        <fullName>U21</fullName>
+        <default>false</default>
+        <label>Political Violence / Terrorism</label>
+    </customValue>
+    <customValue>
+        <fullName>U22</fullName>
+        <default>false</default>
+        <label>Other</label>
+    </customValue>
+    <customValue>
+        <fullName>U23</fullName>
+        <default>false</default>
+        <label>B&amp;W Pet &amp; Health</label>
+    </customValue>
+    <customValue>
+        <fullName>U24</fullName>
+        <default>false</default>
+        <label>Pet &amp; Health</label>
+    </customValue>
+    <customValue>
+        <fullName>U25</fullName>
+        <default>false</default>
+        <label>NODE</label>
+    </customValue>
+    <customValue>
+        <fullName>U26</fullName>
+        <default>false</default>
+        <label>Cyber</label>
+    </customValue>
+    <customValue>
+        <fullName>U27</fullName>
+        <default>false</default>
+        <label>Lochain Patrick Insurance Brokers</label>
+    </customValue>
+    <customValue>
+        <fullName>U28</fullName>
+        <default>false</default>
+        <label>LP Marine</label>
+    </customValue>
+    <customValue>
+        <fullName>U29</fullName>
+        <default>false</default>
+        <label>Marine</label>
+    </customValue>
+    <customValue>
+        <fullName>E00</fullName>
+        <default>false</default>
+        <label>EU</label>
+    </customValue>
+    <customValue>
+        <fullName>E01</fullName>
+        <default>false</default>
+        <label>Burns &amp; Wilcox Global Solutions Europe</label>
+    </customValue>
+    <customValue>
+        <fullName>E02</fullName>
+        <default>false</default>
+        <label>Burns &amp; WIlcox Global Solutions Europe B.V.</label>
+    </customValue>
+    <customValue>
+        <fullName>E03</fullName>
+        <default>false</default>
+        <label>Delegated Authority (EU)</label>
+    </customValue>
+    <customValue>
+        <fullName>E04</fullName>
+        <default>false</default>
+        <label>Personal Lines (EU)</label>
+    </customValue>
+    <customValue>
+        <fullName>E05</fullName>
+        <default>false</default>
+        <label>Commercial (EU)</label>
+    </customValue>
+    <customValue>
+        <fullName>E06</fullName>
+        <default>false</default>
+        <label>Property (EU)</label>
+    </customValue>
+    <customValue>
+        <fullName>E07</fullName>
+        <default>false</default>
+        <label>North American Property (EU)</label>
+    </customValue>
+    <customValue>
+        <fullName>E08</fullName>
+        <default>false</default>
+        <label>International Property (EU)</label>
+    </customValue>
+    <customValue>
+        <fullName>E09</fullName>
+        <default>false</default>
+        <label>Transportation (EU)</label>
+    </customValue>
+    <customValue>
+        <fullName>E10</fullName>
+        <default>false</default>
+        <label>Casualty (EU)</label>
+    </customValue>
+    <customValue>
+        <fullName>E11</fullName>
+        <default>false</default>
+        <label>North American Casualty (EU)</label>
+    </customValue>
+    <customValue>
+        <fullName>E12</fullName>
+        <default>false</default>
+        <label>International Casualty (EU)</label>
+    </customValue>
+    <customValue>
+        <fullName>E13</fullName>
+        <default>false</default>
+        <label>Financial Lines (EU)</label>
+    </customValue>
+    <customValue>
+        <fullName>E14</fullName>
+        <default>false</default>
+        <label>North American Financial Lines (EU)</label>
+    </customValue>
+    <customValue>
+        <fullName>E15</fullName>
+        <default>false</default>
+        <label>International Financial Lines (EU)</label>
+    </customValue>
+    <customValue>
+        <fullName>E16</fullName>
+        <default>false</default>
+        <label>Medical Malpractice (EU)</label>
+    </customValue>
+    <customValue>
+        <fullName>E17</fullName>
+        <default>false</default>
+        <label>Specialty Lines (EU)</label>
+    </customValue>
+    <customValue>
+        <fullName>E18</fullName>
+        <default>false</default>
+        <label>Media (EU)</label>
+    </customValue>
+    <customValue>
+        <fullName>E19</fullName>
+        <default>false</default>
+        <label>Accident &amp; Health (EU)</label>
+    </customValue>
+    <customValue>
+        <fullName>E20</fullName>
+        <default>false</default>
+        <label>Construction (EU)</label>
+    </customValue>
+    <customValue>
+        <fullName>E21</fullName>
+        <default>false</default>
+        <label>Political Violence / Terrorism (EU)</label>
+    </customValue>
+    <customValue>
+        <fullName>E22</fullName>
+        <default>false</default>
+        <label>Other (EU)</label>
+    </customValue>
+    <customValue>
+        <fullName>E23</fullName>
+        <default>false</default>
+        <label>B&amp;W Pet &amp; Health (EU)</label>
+    </customValue>
+    <customValue>
+        <fullName>E24</fullName>
+        <default>false</default>
+        <label>Pet &amp; Health (EU)</label>
+    </customValue>
+    <customValue>
+        <fullName>E25</fullName>
+        <default>false</default>
+        <label>B&amp;W Marine (EU)</label>
+    </customValue>
+    <customValue>
+        <fullName>E26</fullName>
+        <default>false</default>
+        <label>Marine (EU)</label>
+    </customValue>
+    <customValue>
+        <fullName>International Property</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>International Property</label>
+    </customValue>
+    <description>f-HIBL-580_Add_Fields_To_Support_MLE_Structure</description>
+    <masterLabel>Legal Entities_locale</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

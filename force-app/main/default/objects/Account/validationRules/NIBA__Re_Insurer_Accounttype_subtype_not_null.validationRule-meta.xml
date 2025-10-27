@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NIBA__Re_Insurer_Accounttype_subtype_not_null</fullName>
+    <active>false</active>
+    <description>Checks NIBA__Re_Insurer_type__c not null in case when NIBA__Account_Type__c=&apos;(Re)Insurer&apos;</description>
+    <errorConditionFormula>AND( 
+NOT( $Setup.NIBA__General_Settings__c.NIBA__Stop_Validation_Rules__c ), 
+ISPICKVAL(NIBA__Account_Type__c , &quot;(Re)Insurer&quot;), 
+ISBLANK(TEXT(NIBA__Re_Insurer_type__c )))</errorConditionFormula>
+    <errorMessage>The &apos;(Re)Insurer type&apos; can not be Null in case of  &apos;(Re)Insurer&apos; Account type</errorMessage>
+</ValidationRule>

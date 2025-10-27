@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Represents the &apos;Name of (lead) insurer appointing expert&apos; field on the Account. --></help>
+    <label><!-- Account Name of (lead) insurer --></label>
+    <name>Account_Name_of_lead_insurer__c</name>
+</CustomFieldTranslation>

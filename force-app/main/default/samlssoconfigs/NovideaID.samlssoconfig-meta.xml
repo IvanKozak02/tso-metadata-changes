@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SamlSsoConfig xmlns="http://soap.sforce.com/2006/04/metadata">
+    <attributeName>NovideaIDPEmail</attributeName>
+    <identityLocation>Attribute</identityLocation>
+    <identityMapping>FederationId</identityMapping>
+    <issuer>https://accounts.google.com/o/saml2?idpid=C03ako5sg</issuer>
+    <loginUrl>https://accounts.google.com/o/saml2/idp?idpid=C03ako5sg</loginUrl>
+    <name>Novidea ID</name>
+    <oauthTokenEndpoint>https://lmspriuktso--devsb05dec.sandbox.my.salesforce.com/services/oauth2/token</oauthTokenEndpoint>
+    <redirectBinding>true</redirectBinding>
+    <requestSignatureMethod>1</requestSignatureMethod>
+    <requestSigningCertId>0P1Pu000000MUVh</requestSigningCertId>
+    <salesforceLoginUrl>https://lmspriuktso--devsb05dec.sandbox.my.salesforce.com</salesforceLoginUrl>
+    <samlEntityId>https://lmspriuktso--devsb05dec.sandbox.my.salesforce.com</samlEntityId>
+    <samlVersion>SAML2_0</samlVersion>
+    <useConfigRequestMethod>true</useConfigRequestMethod>
+    <useSameDigestAlgoForSigning>true</useSameDigestAlgoForSigning>
+    <userProvisioning>false</userProvisioning>
+    <validationCert>MIIDdjCCAl6gAwIBAgIGAZYa3c2vMA0GCSqGSIb3DQEBCwUAMHwxFDASBgNVBAoTC0dvb2dsZSBJbmMuMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MQ8wDQYDVQQDEwZHb29nbGUxGTAXBgNVBAsTEEdvb2dsZSBXb3Jrc3BhY2UxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMB4XDTI1MDQwOTE0MDQyNVoXDTMwMDQwODE0MDQyNVowfDEUMBIGA1UEChMLR29vZ2xlIEluYy4xFjAUBgNVBAcTDU1vdW50YWluIFZpZXcxDzANBgNVBAMTBkdvb2dsZTEZMBcGA1UECxMQR29vZ2xlIFdvcmtzcGFjZTELMAkGA1UEBhMCVVMxEzARBgNVBAgTCkNhbGlmb3JuaWEwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDb3lXNYgsD7nSSaNCZMp9j4iI/O2AYJqDIVnHvh1JL//MlEoTTzwsl65D2n/RU11Tzf9IfR2xxUakqW8NIEoZ4qpEFQjgNUymUFQgcA50leTWqRHXeHQmGtEtIrRCIIwCm8fCh4DsuZfrcqnJQHgmvrQ3YKR3xE3SSJDAME8d23Kq6/TAAZkibXQxwwTeJ5VLRE0JO/dgp0V972XbomT0xgHab86viuv4dE84xRCWuzQUDp6VaDKC5I2828XLZXoB81BzqMc6zyimKJ9HhyIsBlWwMJFjEv4pssIHr4eqnrCBok/DxVcrx0kp0/z8LTDY3x3o6Sr++/0+8gImAwmo/AgMBAAEwDQYJKoZIhvcNAQELBQADggEBABsd5Z9zWC4j3/+0Tbt0dMvZSDbFpIOkqLEsqK7nl8kHj/TAay0FWHiT7FAV0LNYZJYr29O7pAWZQiYV74hbsW5YVmtPCdp1LR7uMRrQDyRTuV+lTw8opUA+DZ/uKZTlsH10Lr3KhlsDrNjXLOFh797nlSdg1jdJ0EPEgfqwB2bt4Ysdc+pJIfcw6ptuD0WkYlqM825OFzHRKo5eZSzFpKX2shNLz1nrbh4fZEKPWA8SiVWOILdWdPSibzcnOXIFyuguAGMqBGnOW3JASHSI5h6jJgl/TMYFTmTCqnDMl1rxhQaJ9mwDKLmkNHC6XZ9AywZeySJ4cCVlOIkirJAdEUA=</validationCert>
+</SamlSsoConfig>

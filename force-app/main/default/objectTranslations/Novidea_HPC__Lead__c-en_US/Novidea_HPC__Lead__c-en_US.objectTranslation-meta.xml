@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Enquiry</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Enquiries</value>
+    </caseValues>
+    <layouts>
+        <layout>Enquiry - Business Clients</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Existing Details --></label>
+            <section>Existing Details</section>
+        </sections>
+        <sections>
+            <label><!-- Policy Dates --></label>
+            <section>Policy Dates</section>
+        </sections>
+        <sections>
+            <label><!-- Product Managment --></label>
+            <section>Product Managment</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Individual Layout_Non_Package</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Requested Product --></label>
+            <section>Requested Product</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Retail Enquiry Page Layout</layout>
+        <sections>
+            <label><!-- Current arrangements --></label>
+            <section>Current arrangements</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Wholesale Enquiry Page Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Enquiry Details --></label>
+            <section>Enquiry Details</section>
+        </sections>
+        <sections>
+            <label><!-- Existing Details --></label>
+            <section>Existing Details</section>
+        </sections>
+        <sections>
+            <label><!-- Policy Details --></label>
+            <section>Policy Details</section>
+        </sections>
+        <sections>
+            <label><!-- Policy dates --></label>
+            <section>Policy dates</section>
+        </sections>
+    </layouts>
+    <nameFieldLabel>Enquiry Name</nameFieldLabel>
+    <quickActions>
+        <label><!-- Closed --></label>
+        <name>Closed</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Inactive --></label>
+        <name>Inactive</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Resume --></label>
+        <name>Resume</name>
+    </quickActions>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- Value does not exist or does not match filter criteria. --></errorMessage>
+        <name>Account_of_Primary_Insured_Contact</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Value does not exist or does not match filter criteria. --></errorMessage>
+        <name>Account_of_Primary_Reinsured_Contact</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Value does not exist or does not match filter criteria. --></errorMessage>
+        <name>Account_of_Producing_Intermediary_Contac</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Primary Contact field should be populated --></errorMessage>
+        <name>Primary_Contact_Required_TESTVERSION</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Potential Revenue, Currency, Recurring Opportunity?, Expected Inception Date, Expected Expiration Date, and Class of Business should be populated --></errorMessage>
+        <name>Progress_to_Placement_Validation</name>
+    </validationRules>
+    <webLinks>
+        <label><!-- New_Enquiry --></label>
+        <name>New_Enquiry</name>
+    </webLinks>
+</CustomObjectTranslation>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Incidental Introducer</fullName>
+        <default>false</default>
+        <label>Incidental Introducer</label>
+    </customValue>
+    <customValue>
+        <fullName>Other</fullName>
+        <default>false</default>
+        <label>Other</label>
+    </customValue>
+    <customValue>
+        <fullName>Overseas Introducer</fullName>
+        <default>false</default>
+        <label>Overseas Introducer</label>
+    </customValue>
+    <customValue>
+        <fullName>Regulated Introducer</fullName>
+        <default>false</default>
+        <label>Regulated Introducer</label>
+    </customValue>
+    <description>f-PBI46085-HIBLADO-140-HIBL-161-HIBL-520-Create_new_fields_on_Account_object</description>
+    <masterLabel>Introducer Type</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

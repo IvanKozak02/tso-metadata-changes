@@ -1,0 +1,2061 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NFILING__Category_2__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Category 2</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>NFILING__Category_1__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>true</sorted>
+            <value>
+                <fullName>Acknowledgement</fullName>
+                <default>false</default>
+                <label>Acknowledgement</label>
+            </value>
+            <value>
+                <fullName>ACORD Statement/Schedule of values</fullName>
+                <default>false</default>
+                <label>ACORD Statement/Schedule of values</label>
+            </value>
+            <value>
+                <fullName>Adjuster Report</fullName>
+                <default>false</default>
+                <label>Adjuster Report</label>
+            </value>
+            <value>
+                <fullName>Adjustment Premium calculation</fullName>
+                <default>false</default>
+                <label>Adjustment Premium calculation</label>
+            </value>
+            <value>
+                <fullName>Aggregate deductible calculation</fullName>
+                <default>false</default>
+                <label>Aggregate deductible calculation</label>
+            </value>
+            <value>
+                <fullName>Agreed Placing Endorsement</fullName>
+                <default>false</default>
+                <label>Agreed Placing Endorsement</label>
+            </value>
+            <value>
+                <fullName>Agreed Placing Slip</fullName>
+                <default>false</default>
+                <label>Agreed Placing Slip</label>
+            </value>
+            <value>
+                <fullName>Agreed wording</fullName>
+                <default>false</default>
+                <label>Agreed wording</label>
+            </value>
+            <value>
+                <fullName>Attorney&apos;s Billing Recommendation</fullName>
+                <default>false</default>
+                <label>Attorney&apos;s Billing Recommendation</label>
+            </value>
+            <value>
+                <fullName>Attorney Correspondence</fullName>
+                <default>false</default>
+                <label>Attorney Correspondence</label>
+            </value>
+            <value>
+                <fullName>Bank Correspondence</fullName>
+                <default>false</default>
+                <label>Bank Correspondence</label>
+            </value>
+            <value>
+                <fullName>Bank Document</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Bank Document</label>
+            </value>
+            <value>
+                <fullName>Billing/Aggregate Deductible</fullName>
+                <default>false</default>
+                <label>Billing/Aggregate Deductible</label>
+            </value>
+            <value>
+                <fullName>Billing/initial Proof of Loss</fullName>
+                <default>false</default>
+                <label>Billing/initial Proof of Loss</label>
+            </value>
+            <value>
+                <fullName>Billing/Subsequent</fullName>
+                <default>false</default>
+                <label>Billing/Subsequent</label>
+            </value>
+            <value>
+                <fullName>Billing/Subsequent/Aggregate Deductible</fullName>
+                <default>false</default>
+                <label>Billing/Subsequent/Aggregate Deductible</label>
+            </value>
+            <value>
+                <fullName>Billing Partial Proof of Loss</fullName>
+                <default>false</default>
+                <label>Billing Partial Proof of Loss</label>
+            </value>
+            <value>
+                <fullName>Booklet</fullName>
+                <default>false</default>
+                <label>Booklet</label>
+            </value>
+            <value>
+                <fullName>Booklet: Insurance Policy</fullName>
+                <default>false</default>
+                <label>Booklet: Insurance Policy</label>
+            </value>
+            <value>
+                <fullName>Booklet: Product</fullName>
+                <default>false</default>
+                <label>Booklet: Product</label>
+            </value>
+            <value>
+                <fullName>Booklet: Reinsurance Contract</fullName>
+                <default>false</default>
+                <label>Booklet: Reinsurance Contract</label>
+            </value>
+            <value>
+                <fullName>Bordereau message</fullName>
+                <default>false</default>
+                <label>Bordereau message</label>
+            </value>
+            <value>
+                <fullName>Broker Account</fullName>
+                <default>false</default>
+                <label>Broker Account</label>
+            </value>
+            <value>
+                <fullName>Broker Invoice</fullName>
+                <default>false</default>
+                <label>Broker Invoice</label>
+            </value>
+            <value>
+                <fullName>Bureau endorsement London Market</fullName>
+                <default>false</default>
+                <label>Bureau endorsement London Market</label>
+            </value>
+            <value>
+                <fullName>Calculation</fullName>
+                <default>false</default>
+                <label>Calculation</label>
+            </value>
+            <value>
+                <fullName>Calculation document</fullName>
+                <default>false</default>
+                <label>Calculation document</label>
+            </value>
+            <value>
+                <fullName>Carrier Response</fullName>
+                <default>false</default>
+                <label>Carrier Response</label>
+            </value>
+            <value>
+                <fullName>Cash Loss Advance Billing</fullName>
+                <default>false</default>
+                <label>Cash Loss Advance Billing</label>
+            </value>
+            <value>
+                <fullName>Catastrophe Report</fullName>
+                <default>false</default>
+                <label>Catastrophe Report</label>
+            </value>
+            <value>
+                <fullName>Claim, correspondence</fullName>
+                <default>false</default>
+                <label>Claim, correspondence</label>
+            </value>
+            <value>
+                <fullName>Claim Close Aggregate Deductible</fullName>
+                <default>false</default>
+                <label>Claim Close Aggregate Deductible</label>
+            </value>
+            <value>
+                <fullName>Claim Closing Notice</fullName>
+                <default>false</default>
+                <label>Claim Closing Notice</label>
+            </value>
+            <value>
+                <fullName>Claim Enquiry Client</fullName>
+                <default>false</default>
+                <label>Claim Enquiry Client</label>
+            </value>
+            <value>
+                <fullName>Claim Grouping Instruction Sheet</fullName>
+                <default>false</default>
+                <label>Claim Grouping Instruction Sheet</label>
+            </value>
+            <value>
+                <fullName>Claim movement advice</fullName>
+                <default>false</default>
+                <label>Claim movement advice</label>
+            </value>
+            <value>
+                <fullName>Claim movement advice, seen</fullName>
+                <default>false</default>
+                <label>Claim movement advice, seen</label>
+            </value>
+            <value>
+                <fullName>Claim movement message</fullName>
+                <default>false</default>
+                <label>Claim movement message</label>
+            </value>
+            <value>
+                <fullName>Claim Reserve calculation</fullName>
+                <default>false</default>
+                <label>Claim Reserve calculation</label>
+            </value>
+            <value>
+                <fullName>Claims Information</fullName>
+                <default>false</default>
+                <label>Claims Information</label>
+            </value>
+            <value>
+                <fullName>Claims paid breakdown</fullName>
+                <default>false</default>
+                <label>Claims paid breakdown</label>
+            </value>
+            <value>
+                <fullName>Claim statistics</fullName>
+                <default>false</default>
+                <label>Claim statistics</label>
+            </value>
+            <value>
+                <fullName>Client Correspondence</fullName>
+                <default>false</default>
+                <label>Client Correspondence</label>
+            </value>
+            <value>
+                <fullName>Client quote instructions</fullName>
+                <default>false</default>
+                <label>Client quote instructions</label>
+            </value>
+            <value>
+                <fullName>Co-broker correspondence</fullName>
+                <default>false</default>
+                <label>Co-broker correspondence</label>
+            </value>
+            <value>
+                <fullName>Collection Enquiry</fullName>
+                <default>false</default>
+                <label>Collection Enquiry</label>
+            </value>
+            <value>
+                <fullName>Collection update</fullName>
+                <default>false</default>
+                <label>Collection update</label>
+            </value>
+            <value>
+                <fullName>Commission advice</fullName>
+                <default>false</default>
+                <label>Commission advice</label>
+            </value>
+            <value>
+                <fullName>Company closing</fullName>
+                <default>false</default>
+                <label>Company closing</label>
+            </value>
+            <value>
+                <fullName>Complaint</fullName>
+                <default>false</default>
+                <label>Complaint</label>
+            </value>
+            <value>
+                <fullName>Contingent Liability Report</fullName>
+                <default>false</default>
+                <label>Contingent Liability Report</label>
+            </value>
+            <value>
+                <fullName>Contract Information</fullName>
+                <default>false</default>
+                <label>Contract Information</label>
+            </value>
+            <value>
+                <fullName>Correction form</fullName>
+                <default>false</default>
+                <label>Correction form</label>
+            </value>
+            <value>
+                <fullName>Correspondence</fullName>
+                <default>false</default>
+                <label>Correspondence</label>
+            </value>
+            <value>
+                <fullName>Coverage Counsel Correspondence</fullName>
+                <default>false</default>
+                <label>Coverage Counsel Correspondence</label>
+            </value>
+            <value>
+                <fullName>Defense Counsel Report</fullName>
+                <default>false</default>
+                <label>Defense Counsel Report</label>
+            </value>
+            <value>
+                <fullName>Deposit Premium advice</fullName>
+                <default>false</default>
+                <label>Deposit Premium advice</label>
+            </value>
+            <value>
+                <fullName>Description of Operations</fullName>
+                <default>false</default>
+                <label>Description of Operations</label>
+            </value>
+            <value>
+                <fullName>Disbursement notification</fullName>
+                <default>false</default>
+                <label>Disbursement notification</label>
+            </value>
+            <value>
+                <fullName>DJ - Declaratory Judgement Billing</fullName>
+                <default>false</default>
+                <label>DJ - Declaratory Judgement Billing</label>
+            </value>
+            <value>
+                <fullName>Document</fullName>
+                <default>false</default>
+                <label>Document</label>
+            </value>
+            <value>
+                <fullName>Document: Binder</fullName>
+                <default>false</default>
+                <label>Document: Binder</label>
+            </value>
+            <value>
+                <fullName>Document: Certificate</fullName>
+                <default>false</default>
+                <label>Document: Certificate</label>
+            </value>
+            <value>
+                <fullName>Document: Cover Note</fullName>
+                <default>false</default>
+                <label>Document: Cover Note</label>
+            </value>
+            <value>
+                <fullName>Document: Cover Note Addenda</fullName>
+                <default>false</default>
+                <label>Document: Cover Note Addenda</label>
+            </value>
+            <value>
+                <fullName>Document: Slip</fullName>
+                <default>false</default>
+                <label>Document: Slip</label>
+            </value>
+            <value>
+                <fullName>Document claim denial notice</fullName>
+                <default>false</default>
+                <label>Document claim denial notice</label>
+            </value>
+            <value>
+                <fullName>Document various loss breakdown</fullName>
+                <default>false</default>
+                <label>Document various loss breakdown</label>
+            </value>
+            <value>
+                <fullName>ECO - Extra Contractual Obligations Billing</fullName>
+                <default>false</default>
+                <label>ECO - Extra Contractual Obligations Billing</label>
+            </value>
+            <value>
+                <fullName>Enquiry</fullName>
+                <default>false</default>
+                <label>Enquiry</label>
+            </value>
+            <value>
+                <fullName>Enquiry Response</fullName>
+                <default>false</default>
+                <label>Enquiry Response</label>
+            </value>
+            <value>
+                <fullName>Experience Adjustment Calculation</fullName>
+                <default>false</default>
+                <label>Experience Adjustment Calculation</label>
+            </value>
+            <value>
+                <fullName>Exposure Information</fullName>
+                <default>false</default>
+                <label>Exposure Information</label>
+            </value>
+            <value>
+                <fullName>Fee bill</fullName>
+                <default>false</default>
+                <label>Fee bill</label>
+            </value>
+            <value>
+                <fullName>File note document</fullName>
+                <default>false</default>
+                <label>File note document</label>
+            </value>
+            <value>
+                <fullName>Final Billing Proof of Loss</fullName>
+                <default>false</default>
+                <label>Final Billing Proof of Loss</label>
+            </value>
+            <value>
+                <fullName>First/Final Billing</fullName>
+                <default>false</default>
+                <label>First/Final Billing</label>
+            </value>
+            <value>
+                <fullName>First/Final Notice</fullName>
+                <default>false</default>
+                <label>First/Final Notice</label>
+            </value>
+            <value>
+                <fullName>First Notice Client Acknowledgement</fullName>
+                <default>false</default>
+                <label>First Notice Client Acknowledgement</label>
+            </value>
+            <value>
+                <fullName>Form</fullName>
+                <default>false</default>
+                <label>Form</label>
+            </value>
+            <value>
+                <fullName>Form: Broker Instructions</fullName>
+                <default>false</default>
+                <label>Form: Broker Instructions</label>
+            </value>
+            <value>
+                <fullName>Form: Declaration</fullName>
+                <default>false</default>
+                <label>Form: Declaration</label>
+            </value>
+            <value>
+                <fullName>Form: Insurance Policy</fullName>
+                <default>false</default>
+                <label>Form: Insurance Policy</label>
+            </value>
+            <value>
+                <fullName>Form: Quotation Request</fullName>
+                <default>false</default>
+                <label>Form: Quotation Request</label>
+            </value>
+            <value>
+                <fullName>Form: Reinsurance Contract</fullName>
+                <default>false</default>
+                <label>Form: Reinsurance Contract</label>
+            </value>
+            <value>
+                <fullName>Form: Statutory declaration</fullName>
+                <default>false</default>
+                <label>Form: Statutory declaration</label>
+            </value>
+            <value>
+                <fullName>General Account Information</fullName>
+                <default>false</default>
+                <label>General Account Information</label>
+            </value>
+            <value>
+                <fullName>General Correspondence Cedent</fullName>
+                <default>false</default>
+                <label>General Correspondence Cedent</label>
+            </value>
+            <value>
+                <fullName>General Correspondence Reinsurer</fullName>
+                <default>false</default>
+                <label>General Correspondence Reinsurer</label>
+            </value>
+            <value>
+                <fullName>Information</fullName>
+                <default>false</default>
+                <label>Information</label>
+            </value>
+            <value>
+                <fullName>Initial Notice</fullName>
+                <default>false</default>
+                <label>Initial Notice</label>
+            </value>
+            <value>
+                <fullName>Initial Notice - Precautionary</fullName>
+                <default>false</default>
+                <label>Initial Notice - Precautionary</label>
+            </value>
+            <value>
+                <fullName>Initial Reserve</fullName>
+                <default>false</default>
+                <label>Initial Reserve</label>
+            </value>
+            <value>
+                <fullName>Initial Reserve - Aggregate Deductible</fullName>
+                <default>false</default>
+                <label>Initial Reserve - Aggregate Deductible</label>
+            </value>
+            <value>
+                <fullName>Insurance policy endorsement form</fullName>
+                <default>false</default>
+                <label>Insurance policy endorsement form</label>
+            </value>
+            <value>
+                <fullName>Internal Use Only</fullName>
+                <default>false</default>
+                <label>Internal Use Only</label>
+            </value>
+            <value>
+                <fullName>Large loss report</fullName>
+                <default>false</default>
+                <label>Large loss report</label>
+            </value>
+            <value>
+                <fullName>LCCF London Claim Collection Form</fullName>
+                <default>false</default>
+                <label>LCCF London Claim Collection Form</label>
+            </value>
+            <value>
+                <fullName>Letter of credit</fullName>
+                <default>false</default>
+                <label>Letter of credit</label>
+            </value>
+            <value>
+                <fullName>License Referral Submission</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>License Referral Submission</label>
+            </value>
+            <value>
+                <fullName>Life Care Plans</fullName>
+                <default>false</default>
+                <label>Life Care Plans</label>
+            </value>
+            <value>
+                <fullName>Line of Business Detail US general classification breakdown</fullName>
+                <default>false</default>
+                <label>Line of Business Detail US general classification breakdown</label>
+            </value>
+            <value>
+                <fullName>Line Size</fullName>
+                <default>false</default>
+                <label>Line Size</label>
+            </value>
+            <value>
+                <fullName>LOC/OCA Acknowledgement</fullName>
+                <default>false</default>
+                <label>LOC/OCA Acknowledgement</label>
+            </value>
+            <value>
+                <fullName>LOC/OCA Draw Request</fullName>
+                <default>false</default>
+                <label>LOC/OCA Draw Request</label>
+            </value>
+            <value>
+                <fullName>London Premium advice note (LPAN)</fullName>
+                <default>false</default>
+                <label>London Premium advice note (LPAN)</label>
+            </value>
+            <value>
+                <fullName>Loss History</fullName>
+                <default>false</default>
+                <label>Loss History</label>
+            </value>
+            <value>
+                <fullName>LPO 208 London Market</fullName>
+                <default>false</default>
+                <label>LPO 208 London Market</label>
+            </value>
+            <value>
+                <fullName>map of collection</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>map of collection</label>
+            </value>
+            <value>
+                <fullName>Market Acknowledgement</fullName>
+                <default>false</default>
+                <label>Market Acknowledgement</label>
+            </value>
+            <value>
+                <fullName>Market Enquiry Acknowledgement</fullName>
+                <default>false</default>
+                <label>Market Enquiry Acknowledgement</label>
+            </value>
+            <value>
+                <fullName>Market Presentation</fullName>
+                <default>false</default>
+                <label>Market Presentation</label>
+            </value>
+            <value>
+                <fullName>Multi-section Slip</fullName>
+                <default>false</default>
+                <label>Multi-section Slip</label>
+            </value>
+            <value>
+                <fullName>Notification of Security</fullName>
+                <default>false</default>
+                <label>Notification of Security</label>
+            </value>
+            <value>
+                <fullName>Other Documentation</fullName>
+                <default>false</default>
+                <label>Other Documentation</label>
+            </value>
+            <value>
+                <fullName>Outstanding Loss and Loss Adjustment Expense (LAE) Reserve Bordereau</fullName>
+                <default>false</default>
+                <label>Outstanding Loss and Loss Adjustment Expense (LAE) Reserve Bordereau</label>
+            </value>
+            <value>
+                <fullName>Paid Loss and LAE and Outstanding Loss and LAE Reserve Bordereau</fullName>
+                <default>false</default>
+                <label>Paid Loss and LAE and Outstanding Loss and LAE Reserve Bordereau</label>
+            </value>
+            <value>
+                <fullName>Paid Loss and Loss Adjustment Expense (LAE) Bordereau</fullName>
+                <default>false</default>
+                <label>Paid Loss and Loss Adjustment Expense (LAE) Bordereau</label>
+            </value>
+            <value>
+                <fullName>Pass-alongs</fullName>
+                <default>false</default>
+                <label>Pass-alongs</label>
+            </value>
+            <value>
+                <fullName>Payment Receipt</fullName>
+                <default>false</default>
+                <label>Payment Receipt</label>
+            </value>
+            <value>
+                <fullName>Payment Request</fullName>
+                <default>false</default>
+                <label>Payment Request</label>
+            </value>
+            <value>
+                <fullName>Photographs</fullName>
+                <default>false</default>
+                <label>Photographs</label>
+            </value>
+            <value>
+                <fullName>Placing endorsement document</fullName>
+                <default>false</default>
+                <label>Placing endorsement document</label>
+            </value>
+            <value>
+                <fullName>Placing Endorsement Unsigned</fullName>
+                <default>false</default>
+                <label>Placing Endorsement Unsigned</label>
+            </value>
+            <value>
+                <fullName>Placing message</fullName>
+                <default>false</default>
+                <label>Placing message</label>
+            </value>
+            <value>
+                <fullName>Placing Slip</fullName>
+                <default>false</default>
+                <label>Placing Slip</label>
+            </value>
+            <value>
+                <fullName>Plan</fullName>
+                <default>false</default>
+                <label>Plan</label>
+            </value>
+            <value>
+                <fullName>Plan: Building</fullName>
+                <default>false</default>
+                <label>Plan: Building</label>
+            </value>
+            <value>
+                <fullName>Plan: Maintenance</fullName>
+                <default>false</default>
+                <label>Plan: Maintenance</label>
+            </value>
+            <value>
+                <fullName>Plan: Product Recall</fullName>
+                <default>false</default>
+                <label>Plan: Product Recall</label>
+            </value>
+            <value>
+                <fullName>Plan: Project</fullName>
+                <default>false</default>
+                <label>Plan: Project</label>
+            </value>
+            <value>
+                <fullName>Pleadings</fullName>
+                <default>false</default>
+                <label>Pleadings</label>
+            </value>
+            <value>
+                <fullName>Policy</fullName>
+                <default>false</default>
+                <label>Policy</label>
+            </value>
+            <value>
+                <fullName>Policy Control Form</fullName>
+                <default>false</default>
+                <label>Policy Control Form</label>
+            </value>
+            <value>
+                <fullName>Portfolio report</fullName>
+                <default>false</default>
+                <label>Portfolio report</label>
+            </value>
+            <value>
+                <fullName>Portfolio Split</fullName>
+                <default>false</default>
+                <label>Portfolio Split</label>
+            </value>
+            <value>
+                <fullName>Portfolio Split: per Catastrophe Zone</fullName>
+                <default>false</default>
+                <label>Portfolio Split: per Catastrophe Zone</label>
+            </value>
+            <value>
+                <fullName>Portfolio Split: per Geographical Zone</fullName>
+                <default>false</default>
+                <label>Portfolio Split: per Geographical Zone</label>
+            </value>
+            <value>
+                <fullName>PPL Document</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>PPL Document</label>
+            </value>
+            <value>
+                <fullName>Premium advice</fullName>
+                <default>false</default>
+                <label>Premium advice</label>
+            </value>
+            <value>
+                <fullName>Premium and Loss Bordereau</fullName>
+                <default>false</default>
+                <label>Premium and Loss Bordereau</label>
+            </value>
+            <value>
+                <fullName>Premium Bordereau</fullName>
+                <default>false</default>
+                <label>Premium Bordereau</label>
+            </value>
+            <value>
+                <fullName>Premium Correspondence</fullName>
+                <default>false</default>
+                <label>Premium Correspondence</label>
+            </value>
+            <value>
+                <fullName>Premium Information</fullName>
+                <default>false</default>
+                <label>Premium Information</label>
+            </value>
+            <value>
+                <fullName>Previous Documentation</fullName>
+                <default>false</default>
+                <label>Previous Documentation</label>
+            </value>
+            <value>
+                <fullName>Privacy Notice</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Privacy Notice</label>
+            </value>
+            <value>
+                <fullName>Profit Commission calculation</fullName>
+                <default>false</default>
+                <label>Profit Commission calculation</label>
+            </value>
+            <value>
+                <fullName>Projected Medical Cost Reports</fullName>
+                <default>false</default>
+                <label>Projected Medical Cost Reports</label>
+            </value>
+            <value>
+                <fullName>Query Response Form</fullName>
+                <default>false</default>
+                <label>Query Response Form</label>
+            </value>
+            <value>
+                <fullName>Questionnaire</fullName>
+                <default>false</default>
+                <label>Questionnaire</label>
+            </value>
+            <value>
+                <fullName>Questionnaire: Protection Devices</fullName>
+                <default>false</default>
+                <label>Questionnaire: Protection Devices</label>
+            </value>
+            <value>
+                <fullName>Questionnaire: Quality Control Procedures</fullName>
+                <default>false</default>
+                <label>Questionnaire: Quality Control Procedures</label>
+            </value>
+            <value>
+                <fullName>Questionnaire: Security Measures</fullName>
+                <default>false</default>
+                <label>Questionnaire: Security Measures</label>
+            </value>
+            <value>
+                <fullName>Quotation</fullName>
+                <default>false</default>
+                <label>Quotation</label>
+            </value>
+            <value>
+                <fullName>Quote Sheet</fullName>
+                <default>false</default>
+                <label>Quote Sheet</label>
+            </value>
+            <value>
+                <fullName>Quote Slip Document</fullName>
+                <default>false</default>
+                <label>Quote Slip Document</label>
+            </value>
+            <value>
+                <fullName>Regulatory Reporting message</fullName>
+                <default>false</default>
+                <label>Regulatory Reporting message</label>
+            </value>
+            <value>
+                <fullName>Reinstatement calculation</fullName>
+                <default>false</default>
+                <label>Reinstatement calculation</label>
+            </value>
+            <value>
+                <fullName>Reinstatement of Premium</fullName>
+                <default>false</default>
+                <label>Reinstatement of Premium</label>
+            </value>
+            <value>
+                <fullName>Reinstatement premium calculation</fullName>
+                <default>false</default>
+                <label>Reinstatement premium calculation</label>
+            </value>
+            <value>
+                <fullName>Reinsurance contract endorsement</fullName>
+                <default>false</default>
+                <label>Reinsurance contract endorsement</label>
+            </value>
+            <value>
+                <fullName>Reinsurer - Specific Request</fullName>
+                <default>false</default>
+                <label>Reinsurer - Specific Request</label>
+            </value>
+            <value>
+                <fullName>Reinsurer Status Request</fullName>
+                <default>false</default>
+                <label>Reinsurer Status Request</label>
+            </value>
+            <value>
+                <fullName>Reinsurer Status Update</fullName>
+                <default>false</default>
+                <label>Reinsurer Status Update</label>
+            </value>
+            <value>
+                <fullName>Renewal information</fullName>
+                <default>false</default>
+                <label>Renewal information</label>
+            </value>
+            <value>
+                <fullName>Re-open Notice</fullName>
+                <default>false</default>
+                <label>Re-open Notice</label>
+            </value>
+            <value>
+                <fullName>Report</fullName>
+                <default>false</default>
+                <label>Report</label>
+            </value>
+            <value>
+                <fullName>Report: Balance Sheet</fullName>
+                <default>false</default>
+                <label>Report: Balance Sheet</label>
+            </value>
+            <value>
+                <fullName>Report: Credit Rating</fullName>
+                <default>false</default>
+                <label>Report: Credit Rating</label>
+            </value>
+            <value>
+                <fullName>Report: Income Statement</fullName>
+                <default>false</default>
+                <label>Report: Income Statement</label>
+            </value>
+            <value>
+                <fullName>Report: Inspection</fullName>
+                <default>false</default>
+                <label>Report: Inspection</label>
+            </value>
+            <value>
+                <fullName>Report: Medical</fullName>
+                <default>false</default>
+                <label>Report: Medical</label>
+            </value>
+            <value>
+                <fullName>Report: Outstanding Loss</fullName>
+                <default>false</default>
+                <label>Report: Outstanding Loss</label>
+            </value>
+            <value>
+                <fullName>Report: Soil Analysis</fullName>
+                <default>false</default>
+                <label>Report: Soil Analysis</label>
+            </value>
+            <value>
+                <fullName>Report: Survey</fullName>
+                <default>false</default>
+                <label>Report: Survey</label>
+            </value>
+            <value>
+                <fullName>Reservation of Rights</fullName>
+                <default>false</default>
+                <label>Reservation of Rights</label>
+            </value>
+            <value>
+                <fullName>Reserve Change Notice</fullName>
+                <default>false</default>
+                <label>Reserve Change Notice</label>
+            </value>
+            <value>
+                <fullName>Reversal Notice</fullName>
+                <default>false</default>
+                <label>Reversal Notice</label>
+            </value>
+            <value>
+                <fullName>Salvage/Subrogation Refund Notification</fullName>
+                <default>false</default>
+                <label>Salvage/Subrogation Refund Notification</label>
+            </value>
+            <value>
+                <fullName>Salvage/Subrogation Request for Payment</fullName>
+                <default>false</default>
+                <label>Salvage/Subrogation Request for Payment</label>
+            </value>
+            <value>
+                <fullName>Salvage Billing</fullName>
+                <default>false</default>
+                <label>Salvage Billing</label>
+            </value>
+            <value>
+                <fullName>Salvage Notice</fullName>
+                <default>false</default>
+                <label>Salvage Notice</label>
+            </value>
+            <value>
+                <fullName>sample Category_2</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>sample Category_2</label>
+            </value>
+            <value>
+                <fullName>Sample Category 2</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Sample Category 2</label>
+            </value>
+            <value>
+                <fullName>Schedule</fullName>
+                <default>false</default>
+                <label>Schedule</label>
+            </value>
+            <value>
+                <fullName>Schedule: Insurance Policy</fullName>
+                <default>false</default>
+                <label>Schedule: Insurance Policy</label>
+            </value>
+            <value>
+                <fullName>Schedule: Maintenance</fullName>
+                <default>false</default>
+                <label>Schedule: Maintenance</label>
+            </value>
+            <value>
+                <fullName>Schedule: Project</fullName>
+                <default>false</default>
+                <label>Schedule: Project</label>
+            </value>
+            <value>
+                <fullName>Schedule: Reinsurance Contract</fullName>
+                <default>false</default>
+                <label>Schedule: Reinsurance Contract</label>
+            </value>
+            <value>
+                <fullName>Security Details</fullName>
+                <default>false</default>
+                <label>Security Details</label>
+            </value>
+            <value>
+                <fullName>Settlement Documentation</fullName>
+                <default>false</default>
+                <label>Settlement Documentation</label>
+            </value>
+            <value>
+                <fullName>Settlement of accounts message</fullName>
+                <default>false</default>
+                <label>Settlement of accounts message</label>
+            </value>
+            <value>
+                <fullName>Signed Contract</fullName>
+                <default>false</default>
+                <label>Signed Contract</label>
+            </value>
+            <value>
+                <fullName>Signed electronic Policy Document</fullName>
+                <default>false</default>
+                <label>Signed electronic Policy Document</label>
+            </value>
+            <value>
+                <fullName>Signed electronic policy endorsement document</fullName>
+                <default>false</default>
+                <label>Signed electronic policy endorsement document</label>
+            </value>
+            <value>
+                <fullName>Signed placing endorsement</fullName>
+                <default>false</default>
+                <label>Signed placing endorsement</label>
+            </value>
+            <value>
+                <fullName>Signed placing slip</fullName>
+                <default>false</default>
+                <label>Signed placing slip</label>
+            </value>
+            <value>
+                <fullName>Statistics</fullName>
+                <default>false</default>
+                <label>Statistics</label>
+            </value>
+            <value>
+                <fullName>Statistics: per Accounting Year</fullName>
+                <default>false</default>
+                <label>Statistics: per Accounting Year</label>
+            </value>
+            <value>
+                <fullName>Statistics: per Underwriting Year</fullName>
+                <default>false</default>
+                <label>Statistics: per Underwriting Year</label>
+            </value>
+            <value>
+                <fullName>Statistics: Triangular</fullName>
+                <default>false</default>
+                <label>Statistics: Triangular</label>
+            </value>
+            <value>
+                <fullName>Status Supplemental Notice No Reserve Change</fullName>
+                <default>false</default>
+                <label>Status Supplemental Notice No Reserve Change</label>
+            </value>
+            <value>
+                <fullName>Subsequent Precautionary</fullName>
+                <default>false</default>
+                <label>Subsequent Precautionary</label>
+            </value>
+            <value>
+                <fullName>Subsequent Proof of Loss</fullName>
+                <default>false</default>
+                <label>Subsequent Proof of Loss</label>
+            </value>
+            <value>
+                <fullName>Subsequent Reserve</fullName>
+                <default>false</default>
+                <label>Subsequent Reserve</label>
+            </value>
+            <value>
+                <fullName>Subsequent Reserve - Aggregate Deductible</fullName>
+                <default>false</default>
+                <label>Subsequent Reserve - Aggregate Deductible</label>
+            </value>
+            <value>
+                <fullName>Summary Report</fullName>
+                <default>false</default>
+                <label>Summary Report</label>
+            </value>
+            <value>
+                <fullName>Surveyor Report</fullName>
+                <default>false</default>
+                <label>Surveyor Report</label>
+            </value>
+            <value>
+                <fullName>Table of limits</fullName>
+                <default>false</default>
+                <label>Table of limits</label>
+            </value>
+            <value>
+                <fullName>Technical account message</fullName>
+                <default>false</default>
+                <label>Technical account message</label>
+            </value>
+            <value>
+                <fullName>Term Adjustment Calculation</fullName>
+                <default>false</default>
+                <label>Term Adjustment Calculation</label>
+            </value>
+            <value>
+                <fullName>test Category_2</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>test Category_2</label>
+            </value>
+            <value>
+                <fullName>Trial Report</fullName>
+                <default>false</default>
+                <label>Trial Report</label>
+            </value>
+            <value>
+                <fullName>true Category_2</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>true Category_2</label>
+            </value>
+            <value>
+                <fullName>Underwriter correspondence</fullName>
+                <default>false</default>
+                <label>Underwriter correspondence</label>
+            </value>
+            <value>
+                <fullName>Underwriting Information</fullName>
+                <default>false</default>
+                <label>Underwriting Information</label>
+            </value>
+            <value>
+                <fullName>Unearned Premium Bordereau</fullName>
+                <default>false</default>
+                <label>Unearned Premium Bordereau</label>
+            </value>
+            <value>
+                <fullName>Void</fullName>
+                <default>false</default>
+                <label>Void</label>
+            </value>
+            <value>
+                <fullName>Wording</fullName>
+                <default>false</default>
+                <label>Wording</label>
+            </value>
+            <value>
+                <fullName>Wording: Construction Contract</fullName>
+                <default>false</default>
+                <label>Wording: Construction Contract</label>
+            </value>
+            <value>
+                <fullName>Wording: Insurance Policy</fullName>
+                <default>false</default>
+                <label>Wording: Insurance Policy</label>
+            </value>
+            <value>
+                <fullName>Wording: Maintenance Contract</fullName>
+                <default>false</default>
+                <label>Wording: Maintenance Contract</label>
+            </value>
+            <value>
+                <fullName>Wording: Reinsurance Contract</fullName>
+                <default>false</default>
+                <label>Wording: Reinsurance Contract</label>
+            </value>
+            <value>
+                <fullName>Wording addenda</fullName>
+                <default>false</default>
+                <label>Wording addenda</label>
+            </value>
+            <value>
+                <fullName>Work Order</fullName>
+                <default>false</default>
+                <label>Work Order</label>
+            </value>
+            <value>
+                <fullName>XPL - Excess of Policy Limit Billing</fullName>
+                <default>false</default>
+                <label>XPL - Excess of Policy Limit Billing</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <valueName>Bank Correspondence</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <valueName>Booklet</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <valueName>Booklet: Insurance Policy</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <valueName>Booklet: Product</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <valueName>Booklet: Reinsurance Contract</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <valueName>Broker Account</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Client quote instructions</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Contingent Liability Report</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Description of Operations</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <valueName>Document</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <valueName>Document: Binder</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <valueName>Document: Certificate</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <valueName>Document: Cover Note</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <valueName>Document: Cover Note Addenda</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>File note document</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Form</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Form: Declaration</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <valueName>Form: Insurance Policy</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Form: Quotation Request</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Form: Reinsurance Contract</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Form: Statutory declaration</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Information</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Life Care Plans</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <valueName>Line of Business Detail US general classification breakdown</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Market Presentation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <valueName>Other Documentation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Pass-alongs</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Photographs</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <controllingFieldValue>LM Quote MRC</controllingFieldValue>
+            <valueName>Plan</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Plan: Building</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Plan: Maintenance</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Plan: Product Recall</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Plan: Project</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <valueName>Policy</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Portfolio report</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Portfolio Split</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Portfolio Split: per Catastrophe Zone</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Portfolio Split: per Geographical Zone</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <valueName>Previous Documentation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Projected Medical Cost Reports</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Questionnaire</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Questionnaire: Protection Devices</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Questionnaire: Quality Control Procedures</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Questionnaire: Security Measures</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Report</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Report: Balance Sheet</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Report: Credit Rating</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Report: Income Statement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Report: Inspection</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Report: Medical</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Report: Soil Analysis</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Report: Survey</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <valueName>Reservation of Rights</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Reserve Change Notice</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Statistics</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Statistics: per Accounting Year</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Statistics: per Underwriting Year</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <valueName>Statistics: Triangular</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Summary Report</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <valueName>Surveyor Report</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy</controllingFieldValue>
+            <valueName>Void</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy MRC</controllingFieldValue>
+            <controllingFieldValue>LM Quote MRC</controllingFieldValue>
+            <valueName>ACORD Statement/Schedule of values</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy MRC</controllingFieldValue>
+            <valueName>Agreed Placing Slip</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy MRC</controllingFieldValue>
+            <controllingFieldValue>LM Quote MRC</controllingFieldValue>
+            <valueName>Agreed wording</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy MRC</controllingFieldValue>
+            <controllingFieldValue>LM Quote MRC</controllingFieldValue>
+            <valueName>Document: Slip</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy MRC</controllingFieldValue>
+            <valueName>Form: Broker Instructions</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy MRC</controllingFieldValue>
+            <valueName>Multi-section Slip</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy MRC</controllingFieldValue>
+            <controllingFieldValue>LM Quote MRC</controllingFieldValue>
+            <valueName>Placing Slip</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy MRC</controllingFieldValue>
+            <valueName>Policy Control Form</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy MRC</controllingFieldValue>
+            <valueName>Renewal information</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy MRC</controllingFieldValue>
+            <controllingFieldValue>LM Quote MRC</controllingFieldValue>
+            <valueName>Schedule</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy MRC</controllingFieldValue>
+            <controllingFieldValue>LM Quote MRC</controllingFieldValue>
+            <valueName>Schedule: Insurance Policy</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy MRC</controllingFieldValue>
+            <controllingFieldValue>LM Quote MRC</controllingFieldValue>
+            <valueName>Schedule: Maintenance</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy MRC</controllingFieldValue>
+            <controllingFieldValue>LM Quote MRC</controllingFieldValue>
+            <valueName>Schedule: Project</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy MRC</controllingFieldValue>
+            <controllingFieldValue>LM Quote MRC</controllingFieldValue>
+            <valueName>Schedule: Reinsurance Contract</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy MRC</controllingFieldValue>
+            <valueName>Security Details</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy MRC</controllingFieldValue>
+            <valueName>Signed Contract</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy MRC</controllingFieldValue>
+            <valueName>Signed electronic Policy Document</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy MRC</controllingFieldValue>
+            <valueName>Signed placing slip</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy MRC</controllingFieldValue>
+            <controllingFieldValue>LM Quote MRC</controllingFieldValue>
+            <valueName>Table of limits</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy MRC</controllingFieldValue>
+            <controllingFieldValue>LM Quote MRC</controllingFieldValue>
+            <valueName>Wording</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy MRC</controllingFieldValue>
+            <controllingFieldValue>LM Quote MRC</controllingFieldValue>
+            <valueName>Wording: Construction Contract</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy MRC</controllingFieldValue>
+            <controllingFieldValue>LM Quote MRC</controllingFieldValue>
+            <valueName>Wording: Insurance Policy</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy MRC</controllingFieldValue>
+            <controllingFieldValue>LM Quote MRC</controllingFieldValue>
+            <valueName>Wording: Maintenance Contract</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy MRC</controllingFieldValue>
+            <controllingFieldValue>LM Quote MRC</controllingFieldValue>
+            <valueName>Wording: Reinsurance Contract</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Policy MRC</controllingFieldValue>
+            <controllingFieldValue>LM Quote MRC</controllingFieldValue>
+            <valueName>Wording addenda</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Premiums</controllingFieldValue>
+            <valueName>Adjustment Premium calculation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Premiums</controllingFieldValue>
+            <valueName>Aggregate deductible calculation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Premiums</controllingFieldValue>
+            <valueName>Bordereau message</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Premiums</controllingFieldValue>
+            <valueName>Broker Invoice</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Premiums</controllingFieldValue>
+            <valueName>Calculation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Premiums</controllingFieldValue>
+            <valueName>Calculation document</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Premiums</controllingFieldValue>
+            <valueName>Commission advice</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Premiums</controllingFieldValue>
+            <valueName>Company closing</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Premiums</controllingFieldValue>
+            <valueName>Correction form</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Premiums</controllingFieldValue>
+            <valueName>Deposit Premium advice</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Premiums</controllingFieldValue>
+            <valueName>Experience Adjustment Calculation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Premiums</controllingFieldValue>
+            <valueName>London Premium advice note (LPAN)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Premiums</controllingFieldValue>
+            <valueName>LPO 208 London Market</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Premiums</controllingFieldValue>
+            <valueName>Premium advice</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Premiums</controllingFieldValue>
+            <valueName>Premium and Loss Bordereau</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Premiums</controllingFieldValue>
+            <valueName>Premium Bordereau</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Premiums</controllingFieldValue>
+            <valueName>Premium Correspondence</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Premiums</controllingFieldValue>
+            <valueName>Profit Commission calculation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Premiums</controllingFieldValue>
+            <valueName>Query Response Form</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Premiums</controllingFieldValue>
+            <valueName>Reinstatement calculation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Premiums</controllingFieldValue>
+            <valueName>Reinstatement of Premium</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Premiums</controllingFieldValue>
+            <valueName>Reinstatement premium calculation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Premiums</controllingFieldValue>
+            <valueName>Settlement of accounts message</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Premiums</controllingFieldValue>
+            <valueName>Technical account message</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Premiums</controllingFieldValue>
+            <valueName>Term Adjustment Calculation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Premiums</controllingFieldValue>
+            <valueName>Unearned Premium Bordereau</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Premiums</controllingFieldValue>
+            <valueName>Work Order</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IBA and Finance</controllingFieldValue>
+            <valueName>Payment Receipt</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IBA and Finance</controllingFieldValue>
+            <valueName>Payment Request</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Quote</controllingFieldValue>
+            <controllingFieldValue>LM Quote MRC</controllingFieldValue>
+            <controllingFieldValue>Internal Use Only</controllingFieldValue>
+            <controllingFieldValue>LM Account</controllingFieldValue>
+            <valueName>Internal Use Only</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Quote MRC</controllingFieldValue>
+            <valueName>Carrier Response</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Quote MRC</controllingFieldValue>
+            <valueName>Claims Information</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Quote MRC</controllingFieldValue>
+            <valueName>Contract Information</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Quote MRC</controllingFieldValue>
+            <valueName>Exposure Information</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Quote MRC</controllingFieldValue>
+            <valueName>Line Size</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Quote MRC</controllingFieldValue>
+            <valueName>Premium Information</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Quote MRC</controllingFieldValue>
+            <valueName>Quotation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Quote MRC</controllingFieldValue>
+            <valueName>Quote Sheet</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Quote MRC</controllingFieldValue>
+            <valueName>Quote Slip Document</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Account</controllingFieldValue>
+            <valueName>Client Correspondence</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Account</controllingFieldValue>
+            <valueName>Co-broker correspondence</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Account</controllingFieldValue>
+            <valueName>Complaint</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Account</controllingFieldValue>
+            <valueName>General Account Information</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Account</controllingFieldValue>
+            <valueName>General Correspondence Cedent</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Account</controllingFieldValue>
+            <valueName>General Correspondence Reinsurer</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Account</controllingFieldValue>
+            <valueName>Regulatory Reporting message</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Account</controllingFieldValue>
+            <valueName>Reinsurer - Specific Request</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Account</controllingFieldValue>
+            <valueName>Reinsurer Status Request</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Account</controllingFieldValue>
+            <valueName>Reinsurer Status Update</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Account</controllingFieldValue>
+            <valueName>Underwriter correspondence</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Account</controllingFieldValue>
+            <valueName>Underwriting Information</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Acknowledgement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Adjuster Report</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Attorney&apos;s Billing Recommendation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Attorney Correspondence</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Billing/Aggregate Deductible</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Billing/initial Proof of Loss</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Billing/Subsequent</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Billing/Subsequent/Aggregate Deductible</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Billing Partial Proof of Loss</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Cash Loss Advance Billing</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Catastrophe Report</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Claim, correspondence</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Claim Close Aggregate Deductible</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Claim Closing Notice</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Claim Enquiry Client</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Claim Grouping Instruction Sheet</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Claim movement advice</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Claim movement advice, seen</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Claim movement message</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Claim Reserve calculation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Claims paid breakdown</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Collection Enquiry</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Collection update</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Coverage Counsel Correspondence</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Defense Counsel Report</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Disbursement notification</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>DJ - Declaratory Judgement Billing</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Document claim denial notice</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Document various loss breakdown</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>ECO - Extra Contractual Obligations Billing</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Enquiry</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Enquiry Response</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Fee bill</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Final Billing Proof of Loss</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>First/Final Billing</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>First/Final Notice</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>First Notice Client Acknowledgement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Initial Notice</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Initial Notice - Precautionary</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Initial Reserve</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Initial Reserve - Aggregate Deductible</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Large loss report</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>LCCF London Claim Collection Form</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Letter of credit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>LOC/OCA Acknowledgement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>LOC/OCA Draw Request</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Loss History</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Market Acknowledgement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Market Enquiry Acknowledgement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Outstanding Loss and Loss Adjustment Expense (LAE) Reserve Bordereau</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Paid Loss and LAE and Outstanding Loss and LAE Reserve Bordereau</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Paid Loss and Loss Adjustment Expense (LAE) Bordereau</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Pleadings</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Re-open Notice</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Reversal Notice</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Salvage/Subrogation Refund Notification</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Salvage/Subrogation Request for Payment</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Salvage Billing</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Salvage Notice</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Settlement Documentation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Status Supplemental Notice No Reserve Change</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Subsequent Precautionary</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Subsequent Proof of Loss</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Subsequent Reserve</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Subsequent Reserve - Aggregate Deductible</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Claims</controllingFieldValue>
+            <valueName>Trial Report</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Endorsement MRCe</controllingFieldValue>
+            <valueName>Agreed Placing Endorsement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Endorsement MRCe</controllingFieldValue>
+            <valueName>Bureau endorsement London Market</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Endorsement MRCe</controllingFieldValue>
+            <valueName>Insurance policy endorsement form</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Endorsement MRCe</controllingFieldValue>
+            <valueName>Placing endorsement document</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Endorsement MRCe</controllingFieldValue>
+            <valueName>Placing Endorsement Unsigned</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Endorsement MRCe</controllingFieldValue>
+            <valueName>Reinsurance contract endorsement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Endorsement MRCe</controllingFieldValue>
+            <valueName>Signed electronic policy endorsement document</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>LM Endorsement MRCe</controllingFieldValue>
+            <valueName>Signed placing endorsement</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

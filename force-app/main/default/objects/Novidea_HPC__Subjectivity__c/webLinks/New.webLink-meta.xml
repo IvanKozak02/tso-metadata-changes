@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>New</fullName>
+    <availability>online</availability>
+    <description>TSO-1680; TSO-2085</description>
+    <displayType>massActionButton</displayType>
+    <encodingKey>UTF-8</encodingKey>
+    <height>600</height>
+    <linkType>url</linkType>
+    <masterLabel>New</masterLabel>
+    <openType>sidebar</openType>
+    <protected>false</protected>
+    <requireRowSelection>false</requireRowSelection>
+    <url>/lightning/o/Novidea_HPC__Subjectivity__c/new?defaultFieldValues=Novidea_HPC__Subjectivity_Type__c={!$Label.Default_Subjectivity_Type_of_Required_to_Bind},Novidea_HPC__Application__c={!Novidea_HPC__Application__c.Id},Novidea_HPC__Request_for_Proposal__c={!Novidea_HPC__Request_for_Proposal__c.Id},Novidea_HPC__Proposal__c={!Novidea_HPC__Proposal__c.Id},Novidea_HPC__Policy__c={!Novidea_HPC__Policy__c.Id}</url>
+</WebLink>

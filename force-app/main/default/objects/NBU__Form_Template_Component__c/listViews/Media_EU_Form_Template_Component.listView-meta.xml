@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Media_EU_Form_Template_Component</fullName>
+    <filterScope>Queue</filterScope>
+    <label>Media (EU)</label>
+    <queue>Media_EU</queue>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

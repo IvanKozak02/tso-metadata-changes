@@ -1,0 +1,7 @@
+<template>
+    <lightning-spinner 
+        if:false={isAppLoaded}
+        alternative-text="Loading"></lightning-spinner>
+
+    <iframe style="width: 100%; border: none" height={height} src={src}></iframe>
+</template>

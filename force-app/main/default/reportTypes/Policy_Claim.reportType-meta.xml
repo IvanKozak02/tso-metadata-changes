@@ -1,0 +1,3344 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReportType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <baseObject>Novidea_HPC__Policy__c</baseObject>
+    <category>other</category>
+    <deployed>true</deployed>
+    <description>sum of claim for each policy</description>
+    <join>
+        <outerJoin>false</outerJoin>
+        <relationship>Novidea_HPC__Claims__r</relationship>
+    </join>
+    <label>Policy Claim</label>
+    <sections>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Policy ID</displayNameOverride>
+            <field>Id</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Owner</displayNameOverride>
+            <field>Owner</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <displayNameOverride>Policy Name</displayNameOverride>
+            <field>Name</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Currency</displayNameOverride>
+            <field>CurrencyIsoCode</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Record Type</displayNameOverride>
+            <field>RecordType</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Created Date</displayNameOverride>
+            <field>CreatedDate</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Created By</displayNameOverride>
+            <field>CreatedBy</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Last Modified Date</displayNameOverride>
+            <field>LastModifiedDate</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Last Modified By</displayNameOverride>
+            <field>LastModifiedBy</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Last Activity Date</displayNameOverride>
+            <field>LastActivityDate</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Action reason</displayNameOverride>
+            <field>Novidea_HPC__Action_Reason__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Action target date</displayNameOverride>
+            <field>Novidea_HPC__Action_Target_Date__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Stage</displayNameOverride>
+            <field>Novidea_HPC__Action__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Agency fee</displayNameOverride>
+            <field>Novidea_HPC__Agency_Fee__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Deprecated</displayNameOverride>
+            <field>Novidea_HPC__Agency_Fees_Currency__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Agent discount from production</displayNameOverride>
+            <field>Novidea_HPC__Agent_Discount_From_Production__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Sub Broker Commission Percentage</displayNameOverride>
+            <field>Novidea_HPC__Agent_Discount_Percentage__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Sub Broker Commission</displayNameOverride>
+            <field>Novidea_HPC__Agent_Discount__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Agreement</displayNameOverride>
+            <field>Novidea_HPC__Agreement__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Annualized Premium</displayNameOverride>
+            <field>Novidea_HPC__Annualized_Premium__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Application When Reverted</displayNameOverride>
+            <field>Novidea_HPC__Application_When_Reverted__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Quotation</displayNameOverride>
+            <field>Novidea_HPC__Application__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Apportionment</displayNameOverride>
+            <field>Novidea_HPC__Apportionment__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Automatic renewal deletion grouping key</displayNameOverride>
+            <field>Novidea_HPC__Automatic_Renewal_Deletion_Grouping_Key__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Basis Of Written Lines</displayNameOverride>
+            <field>Novidea_HPC__Basis_Of_Written_Lines__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Binder DCOM Reference</displayNameOverride>
+            <field>Novidea_HPC__Binder_DCOM_Reference__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Binder Section</displayNameOverride>
+            <field>Novidea_HPC__Binder_Section__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Broker Number</displayNameOverride>
+            <field>Novidea_HPC__Broker_In_Carrier__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Cancellation date</displayNameOverride>
+            <field>Novidea_HPC__Cancelation_Date__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Cancelation Reason</displayNameOverride>
+            <field>Novidea_HPC__Cancelation_Reason__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Car number</displayNameOverride>
+            <field>Novidea_HPC__Car_Number__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Insurer Product Number</displayNameOverride>
+            <field>Novidea_HPC__Carrier_Product_Number__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Insurer</displayNameOverride>
+            <field>Novidea_HPC__Carrier__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Cedant retention %</displayNameOverride>
+            <field>Novidea_HPC__Cedant_Retention__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Evidence Of Cover Sent</displayNameOverride>
+            <field>Novidea_HPC__Certainty_Date_Sent__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Certainty Due Date</displayNameOverride>
+            <field>Novidea_HPC__Certainty_Due_Date__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Certainty Failure Reason</displayNameOverride>
+            <field>Novidea_HPC__Certainty_Failure_Reason__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Date Firm Order Received</displayNameOverride>
+            <field>Novidea_HPC__Certainty_Firm_Order_Received_Date__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Certainty Market Placement Date</displayNameOverride>
+            <field>Novidea_HPC__Certainty_Market_Placement_Date__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>CoverHolder Signing Date</displayNameOverride>
+            <field>Novidea_HPC__Certainty_Signing_Date__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Certainty Status</displayNameOverride>
+            <field>Novidea_HPC__Certainty_Status__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Claims Authority Amount</displayNameOverride>
+            <field>Novidea_HPC__Claims_Authority_Amount__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Claims Authority Currency</displayNameOverride>
+            <field>Novidea_HPC__Claims_Authority_Currency__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Claims Authority Level</displayNameOverride>
+            <field>Novidea_HPC__Claims_Authority_Level__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Claims Reference</displayNameOverride>
+            <field>Novidea_HPC__Claims_Reference__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Class SubClass</displayNameOverride>
+            <field>Novidea_HPC__Class_SubClass__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Class</displayNameOverride>
+            <field>Novidea_HPC__Class__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Client Payment Terms</displayNameOverride>
+            <field>Novidea_HPC__Client_Payment_Terms__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Invoiced Entity</displayNameOverride>
+            <field>Novidea_HPC__Client__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Collection manager</displayNameOverride>
+            <field>Novidea_HPC__Collection_Manager__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Commission Amount AgentB From Production</displayNameOverride>
+            <field>Novidea_HPC__Commission_Amount_AgentB_From_Production__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Commission Amount</displayNameOverride>
+            <field>Novidea_HPC__Commission_Amount_Editable__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Commission currency</displayNameOverride>
+            <field>Novidea_HPC__Commission_Currency__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Brokerage Commission</displayNameOverride>
+            <field>Novidea_HPC__Commission__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Complex policy</displayNameOverride>
+            <field>Novidea_HPC__Complex_Policy__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Conditions</displayNameOverride>
+            <field>Novidea_HPC__Conditions__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Continuous Risk</displayNameOverride>
+            <field>Novidea_HPC__Continuous_Risk__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Converted</displayNameOverride>
+            <field>Novidea_HPC__Converted__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>(Deprecated) Country Of Origin</displayNameOverride>
+            <field>Novidea_HPC__Country_Of_Origin__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Country Of Origin</displayNameOverride>
+            <field>Novidea_HPC__Country_of_Origin_New__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Cover Amount</displayNameOverride>
+            <field>Novidea_HPC__Cover_Amount__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Coverholder Commission Amount</displayNameOverride>
+            <field>Novidea_HPC__Coverholder_Commission_Amount__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Coverholder Commission</displayNameOverride>
+            <field>Novidea_HPC__Coverholder_Commission__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Coverholder</displayNameOverride>
+            <field>Novidea_HPC__Coverholder__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Credit fee currency</displayNameOverride>
+            <field>Novidea_HPC__Credit_Fee_Currency__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Credit fee</displayNameOverride>
+            <field>Novidea_HPC__Credit_Fee__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Credit fee from production</displayNameOverride>
+            <field>Novidea_HPC__Credit_Fees_From_Production__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Current Policy Risk</displayNameOverride>
+            <field>Novidea_HPC__Current_Policy_Product__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Date received</displayNameOverride>
+            <field>Novidea_HPC__Date_Received__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Date transfer to broker</displayNameOverride>
+            <field>Novidea_HPC__Date_Transfer_To_Broker__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Date written</displayNameOverride>
+            <field>Novidea_HPC__Date_Written__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Days covered</displayNameOverride>
+            <field>Novidea_HPC__Days_Covered__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Days NTU</displayNameOverride>
+            <field>Novidea_HPC__Days_NTU__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Deductibles percentage</displayNameOverride>
+            <field>Novidea_HPC__Deductibles_Percentage__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Distance Marketing Directive</displayNameOverride>
+            <field>Novidea_HPC__Distance_Marketing_Directive__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Division Code</displayNameOverride>
+            <field>Novidea_HPC__Division_Code__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Inception Date</displayNameOverride>
+            <field>Novidea_HPC__Effective_Date__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Endorsement number</displayNameOverride>
+            <field>Novidea_HPC__Endorsement_Number__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Endorsement</displayNameOverride>
+            <field>Novidea_HPC__Endorsement__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Errors Description</displayNameOverride>
+            <field>Novidea_HPC__Errors_Description__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Expiration date</displayNameOverride>
+            <field>Novidea_HPC__Expiration_Date__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>FATCA Applies</displayNameOverride>
+            <field>Novidea_HPC__FATCA_Applies__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>FCA Classification</displayNameOverride>
+            <field>Novidea_HPC__FCA_Classification__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Fee currency</displayNameOverride>
+            <field>Novidea_HPC__Fee_Currency__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Fees</displayNameOverride>
+            <field>Novidea_HPC__Fees__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>First effective date</displayNameOverride>
+            <field>Novidea_HPC__First_Effective_Date__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>First payment date</displayNameOverride>
+            <field>Novidea_HPC__First_Payment_Date__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Franchise amount</displayNameOverride>
+            <field>Novidea_HPC__Franchise_Amount__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Group Master</displayNameOverride>
+            <field>Novidea_HPC__Group_Master__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>ILU Warranty Days</displayNameOverride>
+            <field>Novidea_HPC__ILU_Warranty_Days__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Incidents</displayNameOverride>
+            <field>Novidea_HPC__Incidents__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>IncludeCreditFees</displayNameOverride>
+            <field>Novidea_HPC__IncludeCreditFees__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Income Summary To Policy Config</displayNameOverride>
+            <field>Novidea_HPC__Income_Summary_To_Policy_Config__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Insurance type</displayNameOverride>
+            <field>Novidea_HPC__Insurance_Type__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Insured person</displayNameOverride>
+            <field>Novidea_HPC__Insured_Person__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Interest</displayNameOverride>
+            <field>Novidea_HPC__Interest__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Is agency fee payment complete</displayNameOverride>
+            <field>Novidea_HPC__Is_Agency_Fee_Payments_Complete__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Is Cancel Candidate</displayNameOverride>
+            <field>Novidea_HPC__Is_Cancel_Candidate__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Is canceled</displayNameOverride>
+            <field>Novidea_HPC__Is_Canceled__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Is commission collection done</displayNameOverride>
+            <field>Novidea_HPC__Is_Commission_Collection_Done__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Is late reporting</displayNameOverride>
+            <field>Novidea_HPC__Is_Late_Reporting__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Is Latest</displayNameOverride>
+            <field>Novidea_HPC__Is_Latest__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Is PPW</displayNameOverride>
+            <field>Novidea_HPC__Is_PPW__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Is paid country</displayNameOverride>
+            <field>Novidea_HPC__Is_Paid_in_Country__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Is Policy Version Active</displayNameOverride>
+            <field>Novidea_HPC__Is_Policy_Version_Active__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Is premium payment complete</displayNameOverride>
+            <field>Novidea_HPC__Is_Premium_Payment_Complete__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>LIRMA Warranty Days</displayNameOverride>
+            <field>Novidea_HPC__LIRMA_Warranty_Days__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Lead</displayNameOverride>
+            <field>Novidea_HPC__Lead__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Legal Entities</displayNameOverride>
+            <field>Novidea_HPC__Legal_Entities__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Legal Entity Branch</displayNameOverride>
+            <field>Novidea_HPC__Legal_Entity__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Deprecated</displayNameOverride>
+            <field>Novidea_HPC__Liability_Limit_Currency__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Liability limit per case</displayNameOverride>
+            <field>Novidea_HPC__Liability_Limit_Per_Case__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Lloyd’s Warranty Days</displayNameOverride>
+            <field>Novidea_HPC__Lloyds_Warranty_Days__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Local tax percentage</displayNameOverride>
+            <field>Novidea_HPC__Local_Tax_Percentage__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Local tax %</displayNameOverride>
+            <field>Novidea_HPC__Local_Tax__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Lower limit of liability</displayNameOverride>
+            <field>Novidea_HPC__Lower_Limit_of_Liability__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Main Policy</displayNameOverride>
+            <field>Novidea_HPC__Main_Policy__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Master policy</displayNameOverride>
+            <field>Novidea_HPC__Master_Policy__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Maximum Commission</displayNameOverride>
+            <field>Novidea_HPC__Maximum_Commission__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Maximum deductibles</displayNameOverride>
+            <field>Novidea_HPC__Maximum_Deductibles__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Minimum deductibles</displayNameOverride>
+            <field>Novidea_HPC__Minimum_Deductibles__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Policyholder Industrial Sector Code</displayNameOverride>
+            <field>Novidea_HPC__NAIC_Codes__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Next collection date</displayNameOverride>
+            <field>Novidea_HPC__Next_Collection_Date__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Next payment date</displayNameOverride>
+            <field>Novidea_HPC__Next_Payment_Date__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>No automatic income</displayNameOverride>
+            <field>Novidea_HPC__No_Automatic_Income__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Non-Bureau Warranty Days</displayNameOverride>
+            <field>Novidea_HPC__Non_Bureau_Warranty_Days__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Basis of Signed Lines</displayNameOverride>
+            <field>Novidea_HPC__Order_Calculation_Type__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Order Hereon</displayNameOverride>
+            <field>Novidea_HPC__Order_Hereon__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Original type</displayNameOverride>
+            <field>Novidea_HPC__Original_Type__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Deprecated</displayNameOverride>
+            <field>Novidea_HPC__Other_Commission_Currency__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Other commission</displayNameOverride>
+            <field>Novidea_HPC__Other_Commission__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Override Process Assigned Recordtype</displayNameOverride>
+            <field>Novidea_HPC__Override_Process_Assigned_Recordtype__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Overseas Broker</displayNameOverride>
+            <field>Novidea_HPC__Overseas_Broker__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Deprecated</displayNameOverride>
+            <field>Novidea_HPC__Payment_Currency__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Payment number</displayNameOverride>
+            <field>Novidea_HPC__Payments_Number__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Period between payments</displayNameOverride>
+            <field>Novidea_HPC__Period_Between_Payments__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Period comments</displayNameOverride>
+            <field>Novidea_HPC__Period_comments__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Policy Header</displayNameOverride>
+            <field>Novidea_HPC__Policy_Header__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Policy number</displayNameOverride>
+            <field>Novidea_HPC__Policy_Number__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Policy source</displayNameOverride>
+            <field>Novidea_HPC__Policy_Source__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Pot Account</displayNameOverride>
+            <field>Novidea_HPC__Pot_Account__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Premium amount currency</displayNameOverride>
+            <field>Novidea_HPC__Premium_Amount_Currency__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Premium amount</displayNameOverride>
+            <field>Novidea_HPC__Premium_Amount__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Premium To Pay With Credit Fee</displayNameOverride>
+            <field>Novidea_HPC__Premium_To_Pay_With_Credit_Fee__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Premium type</displayNameOverride>
+            <field>Novidea_HPC__Premium_Type__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Premium to pay</displayNameOverride>
+            <field>Novidea_HPC__Premium_to_Pay__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Previous Policy</displayNameOverride>
+            <field>Novidea_HPC__Previous_Policy__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Prior Commission</displayNameOverride>
+            <field>Novidea_HPC__Prior_Commission__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Process</displayNameOverride>
+            <field>Novidea_HPC__Process__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Product definition</displayNameOverride>
+            <field>Novidea_HPC__Product_Definition__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Product</displayNameOverride>
+            <field>Novidea_HPC__Product__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Profit Commission</displayNameOverride>
+            <field>Novidea_HPC__Profit_Commission__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Received copy</displayNameOverride>
+            <field>Novidea_HPC__Received_Copy__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Referral Decision Date</displayNameOverride>
+            <field>Novidea_HPC__Referral_Decision_Date__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Referral Description</displayNameOverride>
+            <field>Novidea_HPC__Referral_Description__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Referral Reasons</displayNameOverride>
+            <field>Novidea_HPC__Referral_Reasons__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Referral Status</displayNameOverride>
+            <field>Novidea_HPC__Referral_Status__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Referral Type Flag</displayNameOverride>
+            <field>Novidea_HPC__Referral_Type_Flag__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Regulatory Region</displayNameOverride>
+            <field>Novidea_HPC__Regulatory_Region__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Remarks</displayNameOverride>
+            <field>Novidea_HPC__Remarks__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Renew Child Policies</displayNameOverride>
+            <field>Novidea_HPC__Renew_Child_Policies__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Renewal commission</displayNameOverride>
+            <field>Novidea_HPC__Renewal_Commission__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Renewal date</displayNameOverride>
+            <field>Novidea_HPC__Renewal_Date__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Renewal Fee</displayNameOverride>
+            <field>Novidea_HPC__Renewal_Fee__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Renewal grouping key</displayNameOverride>
+            <field>Novidea_HPC__Renewal_Grouping_Key__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Renewal type</displayNameOverride>
+            <field>Novidea_HPC__Renewal_Type__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Renewed</displayNameOverride>
+            <field>Novidea_HPC__Renewed__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Require Ccy Match for Carrier Split</displayNameOverride>
+            <field>Novidea_HPC__Require_Ccy_Match_for_Carrier_Split__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Retroceded Risk reference</displayNameOverride>
+            <field>Novidea_HPC__Retroceded_Risk_reference__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Risk Category</displayNameOverride>
+            <field>Novidea_HPC__Risk_Category__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Policy Reference</displayNameOverride>
+            <field>Novidea_HPC__Risk_Reference__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Policy type / Layer type</displayNameOverride>
+            <field>Novidea_HPC__Risk_Type_Description__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Policy / Facility Classification</displayNameOverride>
+            <field>Novidea_HPC__Risk_Type__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Section Id</displayNameOverride>
+            <field>Novidea_HPC__Section_Id__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Section Reference</displayNameOverride>
+            <field>Novidea_HPC__Section_Reference__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Seller Broker Commission Amount</displayNameOverride>
+            <field>Novidea_HPC__Seller_Broker_Commission_Amount__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Settlement Agent Discount</displayNameOverride>
+            <field>Novidea_HPC__Settlement_Agent_Discount__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Settlement Commission Amount</displayNameOverride>
+            <field>Novidea_HPC__Settlement_Commission_Amount__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Settlement Currency</displayNameOverride>
+            <field>Novidea_HPC__Settlement_Currency__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Settlement Premium Amount</displayNameOverride>
+            <field>Novidea_HPC__Settlement_Premium_Amount__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Share Percentage</displayNameOverride>
+            <field>Novidea_HPC__Share_Percentage__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Sharing Criteria</displayNameOverride>
+            <field>Novidea_HPC__Sharing_Criteria__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Source of payment details</displayNameOverride>
+            <field>Novidea_HPC__Source_Of_Payment_Details__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>(Deprecated) State Of Filing</displayNameOverride>
+            <field>Novidea_HPC__State_Of_Filing__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>State Of Filing</displayNameOverride>
+            <field>Novidea_HPC__State_of_Filing_New__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Status</displayNameOverride>
+            <field>Novidea_HPC__Status__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Surplus Line Broker</displayNameOverride>
+            <field>Novidea_HPC__Surplus_Line_Broker__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Terms of Trade</displayNameOverride>
+            <field>Novidea_HPC__Terms_of_Trade__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Lloyd’s Classification</displayNameOverride>
+            <field>Novidea_HPC__US_Classification__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Underwriter</displayNameOverride>
+            <field>Novidea_HPC__Underwriter__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Underwriting Authority Level</displayNameOverride>
+            <field>Novidea_HPC__Underwriting_Authority_Level__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Unique Market Reference</displayNameOverride>
+            <field>Novidea_HPC__Unique_Market_Reference__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Upper limit of liability</displayNameOverride>
+            <field>Novidea_HPC__Upper_Limit_of_Liability__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Validation Control</displayNameOverride>
+            <field>Novidea_HPC__Validation_Control__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Vehicle manufacturer</displayNameOverride>
+            <field>Novidea_HPC__Vehicle_Manufacturer__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Vehicle model</displayNameOverride>
+            <field>Novidea_HPC__Vehicle_Model__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Vehicle production year</displayNameOverride>
+            <field>Novidea_HPC__Vehicle_Production_Year__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Version Number</displayNameOverride>
+            <field>Novidea_HPC__Version_Number__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Year</displayNameOverride>
+            <field>Novidea_HPC__Year__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Agency fee paid</displayNameOverride>
+            <field>Novidea_HPC__Agency_Fees_Paid__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Commission from production</displayNameOverride>
+            <field>Novidea_HPC__Commission_From_Production__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Commission paid</displayNameOverride>
+            <field>Novidea_HPC__Commission_Paid__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Fees from production</displayNameOverride>
+            <field>Novidea_HPC__Fees_From_Production__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>premium from production</displayNameOverride>
+            <field>Novidea_HPC__Premium_From_Poduction__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Premium paid</displayNameOverride>
+            <field>Novidea_HPC__Premium_Paid__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Underwriter commission</displayNameOverride>
+            <field>Novidea_HPC__Underwriter_Commission__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Insurer Name</displayNameOverride>
+            <field>Novidea_HPC__Carrier_Name__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Commission amount</displayNameOverride>
+            <field>Novidea_HPC__Commission_Amount__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Commission paid premium</displayNameOverride>
+            <field>Novidea_HPC__Commission_to_Paid_Premium__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Date To NTU</displayNameOverride>
+            <field>Novidea_HPC__Date_To_NTU__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Days agency fees payment late</displayNameOverride>
+            <field>Novidea_HPC__Days_Agency_Fees_Payment_Late__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Day commission payment late</displayNameOverride>
+            <field>Novidea_HPC__Days_Commission_Payment_Late__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Days in effect</displayNameOverride>
+            <field>Novidea_HPC__Days_In_Effect__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Days premium payment late</displayNameOverride>
+            <field>Novidea_HPC__Days_Premium_Payment_Late__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Inception Date Formula</displayNameOverride>
+            <field>Novidea_HPC__Effective_Date_Formula__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Endorsement Reason</displayNameOverride>
+            <field>Novidea_HPC__Endorsement_Reason__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Endorsement Type</displayNameOverride>
+            <field>Novidea_HPC__Endorsement_Type__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>First master policy effective date</displayNameOverride>
+            <field>Novidea_HPC__First_Master_Policy_Effective_Date__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Inception Year</displayNameOverride>
+            <field>Novidea_HPC__Inception_Year_Text__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Income amount</displayNameOverride>
+            <field>Novidea_HPC__Income_Amount__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Needs renewal according to process</displayNameOverride>
+            <field>Novidea_HPC__Needs_Renewal_According_to_Process__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Net Premium</displayNameOverride>
+            <field>Novidea_HPC__Net_Premiumium__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Product Definition Category</displayNameOverride>
+            <field>Novidea_HPC__ProductDef_Category__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Product def name</displayNameOverride>
+            <field>Novidea_HPC__Product_Def_Name__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Renewal advanced grouping key</displayNameOverride>
+            <field>Novidea_HPC__Renewal_Advanced_Grouping_Key__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Renewal Date According To Process</displayNameOverride>
+            <field>Novidea_HPC__Renewal_Date_According_To_Process__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Renewal deletion grouping key</displayNameOverride>
+            <field>Novidea_HPC__Renewal_Deletion_Grouping_Key__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Should Have Been Renewed</displayNameOverride>
+            <field>Novidea_HPC__Should_Have_Been_Renewed__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Source payment details from client</displayNameOverride>
+            <field>Novidea_HPC__Source_Payment_Details_From_Client__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Unpaid agency fee</displayNameOverride>
+            <field>Novidea_HPC__Unpaid_Agency_Fee__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Unpaid commission</displayNameOverride>
+            <field>Novidea_HPC__Unpaid_Commission__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Unpaid premium</displayNameOverride>
+            <field>Novidea_HPC__Unpaid_Premium__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Value date</displayNameOverride>
+            <field>Novidea_HPC__Value_Date__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Profit Commission Count</displayNameOverride>
+            <field>Novidea_HPC__Profit_Commission_Count__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Agreement Default Commission</displayNameOverride>
+            <field>HPC_Collection__Agreement_Default_Commission__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Beneficiaries</displayNameOverride>
+            <field>HPC_Collection__Beneficiaries__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Calculate Premium</displayNameOverride>
+            <field>HPC_Collection__Calculate_Premium__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Collection Target</displayNameOverride>
+            <field>HPC_Collection__Collection_Target__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Collection Type</displayNameOverride>
+            <field>HPC_Collection__Collection_Type__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Covered Percentage</displayNameOverride>
+            <field>HPC_Collection__Covered_Percentage__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Expect Census Contact Correspondence  De</displayNameOverride>
+            <field>HPC_Collection__Expect_Census_Contact_Correspondence_Det__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Expect Census Contact DOB</displayNameOverride>
+            <field>HPC_Collection__Expect_Census_Contact_DOB__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Expect Census Contact Gender</displayNameOverride>
+            <field>HPC_Collection__Expect_Census_Contact_Gender__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Expect Census Contact Payment Details</displayNameOverride>
+            <field>HPC_Collection__Expect_Census_Contact_Payment_Details__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Group Population Type</displayNameOverride>
+            <field>HPC_Collection__Group_Population_Type__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Is Provision</displayNameOverride>
+            <field>HPC_Collection__Is_Provision__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Manual Commission Override</displayNameOverride>
+            <field>HPC_Collection__Manual_Commission_Override__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Minimum Premium Amount</displayNameOverride>
+            <field>HPC_Collection__Minimum_Premium_Amount__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Next Year Commission</displayNameOverride>
+            <field>HPC_Collection__Next_Year_Commission__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Outward Reinsurance Premium</displayNameOverride>
+            <field>HPC_Collection__Outward_Reinsurance_Premium__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Payment Schedule</displayNameOverride>
+            <field>HPC_Collection__Payment_Schedule__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Premium Calculation Type</displayNameOverride>
+            <field>HPC_Collection__Premium_Calculation_Type__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Premium Collector</displayNameOverride>
+            <field>HPC_Collection__Premium_Collector__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Receipt Production Method</displayNameOverride>
+            <field>HPC_Collection__Receipt_Production_Method__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Reinsurance Commission Percentage</displayNameOverride>
+            <field>HPC_Collection__Reinsurance_Commission_Percentage__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Retail Premium</displayNameOverride>
+            <field>HPC_Collection__Retail_Premium__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Retention</displayNameOverride>
+            <field>HPC_Collection__Retention__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Insured</displayNameOverride>
+            <field>HPC_Collection__Seller_Broker__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Volume</displayNameOverride>
+            <field>HPC_Collection__Volume__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Broker Number Group</displayNameOverride>
+            <field>HPC_Collection__Broker_Number_Group__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Original Premium Paid Date</displayNameOverride>
+            <field>NIHC__Original_Premium_Paid_Date__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Original Premium PPW Violated</displayNameOverride>
+            <field>NIHC__Original_Premium_PPW_Violated__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Clause Rule Categories</displayNameOverride>
+            <field>NWNC__Clause_Categories__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Account Status Objects Validation</displayNameOverride>
+            <field>Account_Status_Objects_Validation__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Both days inclusive (BDI)</displayNameOverride>
+            <field>Both_days_inclusive_BDI__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Broker Transfer</displayNameOverride>
+            <field>Broker_Transfer__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Deprecated</displayNameOverride>
+            <field>Count_Section_UWR_Trans__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Direct Insured</displayNameOverride>
+            <field>Direct_Insured__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Effective Date Matching Rule</displayNameOverride>
+            <field>Effective_Date_Matching_Rule__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Expiry timezone</displayNameOverride>
+            <field>Expiry_timezone__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Expiry timezone qualifier</displayNameOverride>
+            <field>Expiry_timezone_qualifier__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Inception timezone</displayNameOverride>
+            <field>Inception_timezone__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Inception timezone qualifier</displayNameOverride>
+            <field>Inception_timezone_qualifier__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Account Risk Names</displayNameOverride>
+            <field>Novidea_Vanilla_Account_Risk_Names__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Count Section UWR Trans</displayNameOverride>
+            <field>Novidea_Vanilla_Count_Section_UWR_Trans__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Count Sections</displayNameOverride>
+            <field>Novidea_Vanilla_Count_Sections__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Coverholder Name</displayNameOverride>
+            <field>Novidea_Vanilla_Coverholder_Name__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Policy Record Type</displayNameOverride>
+            <field>Policy_Record_Type__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Transferred Unique Market Reference</displayNameOverride>
+            <field>Transferred_Unique_Market_Reference__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Deprecated</displayNameOverride>
+            <field>Count_Not_Approved_UWR_Trans__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Large Risk</displayNameOverride>
+            <field>Large_Risk__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Status Reason</displayNameOverride>
+            <field>Status_Reason__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Account Risk Warning</displayNameOverride>
+            <field>Account_Risk_Warning_Policy__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Contract Certainty Achieved Date</displayNameOverride>
+            <field>Contract_Certainty_Achieved_Date__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Risk Sequential Number</displayNameOverride>
+            <field>Risk_Sequential_Number__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Coverholder Name (Duplicated)</displayNameOverride>
+            <field>Coverholder_Name__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Data Tool Source Id</displayNameOverride>
+            <field>Data_Tool_Source_Id__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>DeclarationAnd3rdParty</displayNameOverride>
+            <field>DeclarationAnd3rdParty__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Description</displayNameOverride>
+            <field>Description__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>HSLS Cargo Counter</displayNameOverride>
+            <field>HSLS_Cargo_Counter__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>HSLS Cargo Non Binder Counter</displayNameOverride>
+            <field>HSLS_Cargo_Non_Binder_Counter__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Introducer Fee</displayNameOverride>
+            <field>Introducer_Fee__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Invoice Date</displayNameOverride>
+            <field>Invoice_Date__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Involved Party Percentage</displayNameOverride>
+            <field>InvolvedPartyPercentage__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Involved Party Amount</displayNameOverride>
+            <field>Involved_Party_Amount__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Is Active in Filing Criteria</displayNameOverride>
+            <field>Is_Active_in_Filing_Criteria__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Is policy created less than a minute ago</displayNameOverride>
+            <field>Is_policy_created_less_than_a_minute_ago__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Legacy Policy Reference</displayNameOverride>
+            <field>Legacy_Policy_Reference__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>MTC</displayNameOverride>
+            <field>MTC__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Main Policy Brokerage Commission</displayNameOverride>
+            <field>Main_Policy_Brokerage_Commission__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Main Policy Coverholder Commission</displayNameOverride>
+            <field>Main_Policy_Coverholder_Commission__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Colon Formula</displayNameOverride>
+            <field>Novidea_Vanilla_Colon_Formula__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Days Formula</displayNameOverride>
+            <field>Novidea_Vanilla_Days_Formula__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Insured Name</displayNameOverride>
+            <field>Novidea_Vanilla_Insured_Name__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Is Period Changed</displayNameOverride>
+            <field>Novidea_Vanilla_Is_Period_Changed__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Lead Carrier Name</displayNameOverride>
+            <field>Novidea_Vanilla_Lead_Carrier_Name__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Main Policy Status</displayNameOverride>
+            <field>Novidea_Vanilla_Main_Policy_Status__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Percentage Formula</displayNameOverride>
+            <field>Novidea_Vanilla_Percentage_Formula__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Section Policy Formula</displayNameOverride>
+            <field>Novidea_Vanilla_Section_Policy_Formula__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Open Market / Certificate</displayNameOverride>
+            <field>Open_Market_Certificate__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Other reason for failure</displayNameOverride>
+            <field>Other_reason_for_failure__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Premium Payment Amount</displayNameOverride>
+            <field>Premium_Payment_Amount__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Premium Payment Date</displayNameOverride>
+            <field>Premium_Payment_Date__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Quote Terms Provided to Client</displayNameOverride>
+            <field>Quote_Terms_Provided_to_Client__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Rethink Counter</displayNameOverride>
+            <field>Rethink_Counter__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Rethink Non Binder Counter</displayNameOverride>
+            <field>Rethink_Non_Binder_Counter__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>RiskReference_NotNull</displayNameOverride>
+            <field>RiskReference_NotNull__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Signed Lines Advised to Market</displayNameOverride>
+            <field>Signed_Lines_Advised_to_Market__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Test MP</displayNameOverride>
+            <field>Test_MP__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Total All Commissions</displayNameOverride>
+            <field>Total_All_Commissions__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Section Name</displayNameOverride>
+            <field>Section_Name__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Amex</displayNameOverride>
+            <field>Amex__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Broker Fees</displayNameOverride>
+            <field>Broker_Fees__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Commission Paid</displayNameOverride>
+            <field>Commission_Paid_Tmp__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Commission Paid To Involved Party</displayNameOverride>
+            <field>Commission_Paid_To_Involved_Party__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Deprecated</displayNameOverride>
+            <field>Count_Not_Approved_Client_Trans__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Credit Card Fee</displayNameOverride>
+            <field>Credit_Card_Fee__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>IPT Amount</displayNameOverride>
+            <field>IPT_Amount__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Count Not Approved Client Trans</displayNameOverride>
+            <field>Novidea_Vanilla_Count_Not_Approved_Clien__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Count Not Approved UWR Trans</displayNameOverride>
+            <field>Novidea_Vanilla_Count_Not_Approved_UWR__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Total Commission Amount</displayNameOverride>
+            <field>Total_Commission_Amount__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Total Commission</displayNameOverride>
+            <field>Total_Commission__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Total Premium To Pay</displayNameOverride>
+            <field>Total_Premium_To_Pay__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Section Name</displayNameOverride>
+            <field>Section_Name2__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Revised Policy Period</displayNameOverride>
+            <field>Novidea_Vanilla_Revised_Policy_Period__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Outstanding Premium</displayNameOverride>
+            <field>Outstanding_Premium__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Total Commission Of Involved Party</displayNameOverride>
+            <field>TotalCommissionOfInvolvedParty__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Total Commission Paid To Involved Party</displayNameOverride>
+            <field>Total_Commission_Paid_To_InvolvedParty__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Unpaid Commission</displayNameOverride>
+            <field>Unpaid_Commission_NEW_Tmp__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Unpaid Commission To Involved Party</displayNameOverride>
+            <field>Unpaid_Commission_To_Involved_Party__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Combined Product</displayNameOverride>
+            <field>Combined_Product__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Involved Party</displayNameOverride>
+            <field>InvolvedParty__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Source</displayNameOverride>
+            <field>Source__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Adjustable Premium Applies</displayNameOverride>
+            <field>Novidea_HPC__Adjustable_Premium_Applies__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Adjustment Premium Period of Credit</displayNameOverride>
+            <field>Novidea_HPC__Adjustment_Premium_Period_of_Credit__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>BIPAR</displayNameOverride>
+            <field>Novidea_HPC__BIPAR__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Broker Order Percentage</displayNameOverride>
+            <field>Novidea_HPC__Broker_Order_Percentage__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Continuity Date</displayNameOverride>
+            <field>Novidea_HPC__Continuity_Date__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Date Inclusive/Exclusive Indicator</displayNameOverride>
+            <field>Novidea_HPC__Date_Inclusive_Exclusive_Indicator__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>External Id Non Unique</displayNameOverride>
+            <field>Novidea_HPC__External_Id_Non_Unique__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Ins Period - End Time Zone Qualifier</displayNameOverride>
+            <field>Novidea_HPC__Ins_Period_End_Time_Zone_Qualifier__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Ins Period - Start Time Zone Qualifier</displayNameOverride>
+            <field>Novidea_HPC__Ins_Period_Start_Time_Zone_Qualifier__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Insurance or Reinsurance</displayNameOverride>
+            <field>Novidea_HPC__Insurance_or_Reinsurance__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Period Date Status</displayNameOverride>
+            <field>Novidea_HPC__Period_Date_Status__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Policyholder Industrial Sector Code Set</displayNameOverride>
+            <field>Novidea_HPC__Policyholder_Industrial_Sector_Code_Set__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Prior and Pending Litigation Date</displayNameOverride>
+            <field>Novidea_HPC__Prior_and_Pending_Litigation_Date__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Proportional or  Non-Proportional</displayNameOverride>
+            <field>Novidea_HPC__Proportional_or_Non_Proportional__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>(Re)Insurance Period - End Time Zone</displayNameOverride>
+            <field>Novidea_HPC__Re_Insurance_Period_End_Time_Zone__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>(Re)Insurance Period - End Time</displayNameOverride>
+            <field>Novidea_HPC__Re_Insurance_Period_End_Time__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>(Re)Insurance Period - Start Time Zone</displayNameOverride>
+            <field>Novidea_HPC__Re_Insurance_Period_Start_Time_Zone__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>(Re)Insurance Period - Start Time</displayNameOverride>
+            <field>Novidea_HPC__Re_Insurance_Period_Start_Time__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Retained Brokerage Percentage</displayNameOverride>
+            <field>Novidea_HPC__Retained_Brokerage_Percentage__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Retroactive Date</displayNameOverride>
+            <field>Novidea_HPC__Retroactive_Date__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Retrocession</displayNameOverride>
+            <field>Novidea_HPC__Retrocession__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Treaty or Facultative</displayNameOverride>
+            <field>Novidea_HPC__Treaty_or_Facultative__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Reinsurance Type</displayNameOverride>
+            <field>Novidea_HPC__Reinsurance_Type__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Attachment Point Generated</displayNameOverride>
+            <field>Attachment_Point_Generated__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Attachment Point</displayNameOverride>
+            <field>Attachment_Point__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Data Tool Source Org Id</displayNameOverride>
+            <field>Data_Tool_Source_Org_Id__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Heathwood Commission</displayNameOverride>
+            <field>Heathwood_Commission__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Lapsed for Client</displayNameOverride>
+            <field>Lapsed_for_Client__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Lapsed for Insurer</displayNameOverride>
+            <field>Lapsed_for_Insurer__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Binder Section Reference</displayNameOverride>
+            <field>Novidea_Vanilla_Binder_Section_Reference__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Binder Section UMR</displayNameOverride>
+            <field>Novidea_Vanilla_Binder_Section_UMR__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Prevent Debt Chasing</displayNameOverride>
+            <field>Prevent_Debt_Chasing__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Reminder Task was created</displayNameOverride>
+            <field>Reminder_Task_was_created__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>UMR_NotNull</displayNameOverride>
+            <field>UMR_NotNull__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Section Copy</displayNameOverride>
+            <field>Section_Copy__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>PPW Partially Paid</displayNameOverride>
+            <field>ppw_partially_paid__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Number of Days Overdue PPW</displayNameOverride>
+            <field>Number_of_days_overdue_ppw__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Compliance_Policy_Review_Status__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Backloaded__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Backloaded_Reason__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Legacy_System_Backloaded_From__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Legacy_UMR__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Legacy_System_Renewed_From__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Legacy_Renewed_From_Reference__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Invoiced_Entity_Contact__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Temporary_Endorsement__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Outgoing_BOR__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Type_Description__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Loss_Payee__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Interest__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Agreed_Insured_Value_s__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Sum_Insured__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Deductibles__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Re_Insured_Narrative__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Period_Narrative__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Conditions__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Payment_Due_Date__c</field>
+            <table>Novidea_HPC__Policy__c</table>
+        </columns>
+        <masterLabel>Policies</masterLabel>
+    </sections>
+    <sections>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Claim ID</displayNameOverride>
+            <field>Id</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Owner</displayNameOverride>
+            <field>Owner</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <displayNameOverride>Claim Name</displayNameOverride>
+            <field>Name</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Currency</displayNameOverride>
+            <field>CurrencyIsoCode</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Record Type</displayNameOverride>
+            <field>RecordType</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Created Date</displayNameOverride>
+            <field>CreatedDate</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Created By</displayNameOverride>
+            <field>CreatedBy</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Last Modified Date</displayNameOverride>
+            <field>LastModifiedDate</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Last Modified By</displayNameOverride>
+            <field>LastModifiedBy</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Last Activity Date</displayNameOverride>
+            <field>LastActivityDate</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Accident address</displayNameOverride>
+            <field>Novidea_HPC__Accident_Address__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Active Movement</displayNameOverride>
+            <field>Novidea_HPC__Active_Movement__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Agency</displayNameOverride>
+            <field>Novidea_HPC__Agency__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Amount claimed currency</displayNameOverride>
+            <field>Novidea_HPC__Amount_Claimed_Currency__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Amount claimed</displayNameOverride>
+            <field>Novidea_HPC__Amount_Claimed__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Binder Expiry Date</displayNameOverride>
+            <field>Novidea_HPC__Binder_Expiry_Date__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Binder Inception Date</displayNameOverride>
+            <field>Novidea_HPC__Binder_Inception_Date__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Block Claim</displayNameOverride>
+            <field>Novidea_HPC__Block_Claim__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Bordereau</displayNameOverride>
+            <field>Novidea_HPC__Bordereau__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Bulk Claim</displayNameOverride>
+            <field>Novidea_HPC__Bulk_Claim__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Car accessories damage</displayNameOverride>
+            <field>Novidea_HPC__Car_Accessories_Damage_del__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Car license number</displayNameOverride>
+            <field>Novidea_HPC__Car_License_Number__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Carrier</displayNameOverride>
+            <field>Novidea_HPC__Carrier__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Claim date</displayNameOverride>
+            <field>Novidea_HPC__Claim_Date__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Claim Group Ref</displayNameOverride>
+            <field>Novidea_HPC__Claim_Group_Reference__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Claim Group</displayNameOverride>
+            <field>Novidea_HPC__Claim_Group__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Claim Handler</displayNameOverride>
+            <field>Novidea_HPC__Claim_Handler__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Claim number at carrier</displayNameOverride>
+            <field>Novidea_HPC__Claim_Number_At_Carrier__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Claim number</displayNameOverride>
+            <field>Novidea_HPC__Claim_Number__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Claim payment amount</displayNameOverride>
+            <field>Novidea_HPC__Claim_Payment_Amount__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Claim reference No</displayNameOverride>
+            <field>Novidea_HPC__Claim_Reference_No__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Claim Reference</displayNameOverride>
+            <field>Novidea_HPC__Claim_Reference__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Claim Register</displayNameOverride>
+            <field>Novidea_HPC__Claim_Register__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Claim type</displayNameOverride>
+            <field>Novidea_HPC__Claim_Type__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Claimant foreign name</displayNameOverride>
+            <field>Novidea_HPC__Claimant_Foreign_Name__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Claimant name</displayNameOverride>
+            <field>Novidea_HPC__Claimant_Name__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Insured person</displayNameOverride>
+            <field>Novidea_HPC__Claimed_Person__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Client</displayNameOverride>
+            <field>Novidea_HPC__Client__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Date Claim Closed</displayNameOverride>
+            <field>Novidea_HPC__Close_Date__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Contractual Obligation</displayNameOverride>
+            <field>Novidea_HPC__Contractual_Agreement_Code__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Damage description</displayNameOverride>
+            <field>Novidea_HPC__Damage_Description__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Date Claim Denied</displayNameOverride>
+            <field>Novidea_HPC__Date_Claim_Denied__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Date Claim Opened</displayNameOverride>
+            <field>Novidea_HPC__Date_Claim_Opened__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Date Claim Reopened</displayNameOverride>
+            <field>Novidea_HPC__Date_Claim_Reopened__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Date Message Received</displayNameOverride>
+            <field>Novidea_HPC__Date_Message_Recieved__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Date Of Loss From</displayNameOverride>
+            <field>Novidea_HPC__Date_Of_Loss_From__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Date Of Loss Narrative</displayNameOverride>
+            <field>Novidea_HPC__Date_Of_Loss_Narrative__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Date Of Loss To</displayNameOverride>
+            <field>Novidea_HPC__Date_Of_Loss_To__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Decrease value</displayNameOverride>
+            <field>Novidea_HPC__Decrease_Value__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Denial</displayNameOverride>
+            <field>Novidea_HPC__Denial__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Event date and time</displayNameOverride>
+            <field>Novidea_HPC__Event_Date_and_Time__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Event description</displayNameOverride>
+            <field>Novidea_HPC__Event_Description__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>In Litigation</displayNameOverride>
+            <field>Novidea_HPC__In_Litigation__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Incidents</displayNameOverride>
+            <field>Novidea_HPC__Incidents__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Insured Country</displayNameOverride>
+            <field>Novidea_HPC__Insured_Country__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Insured</displayNameOverride>
+            <field>Novidea_HPC__Insured__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Insurer Claims Handler</displayNameOverride>
+            <field>Novidea_HPC__Insurer_Claims_Handler__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Interest</displayNameOverride>
+            <field>Novidea_HPC__Interest__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Internal Notes</displayNameOverride>
+            <field>Novidea_HPC__Internal_Notes__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Bordereaux</displayNameOverride>
+            <field>Novidea_HPC__Is_Bordereau_Reportable__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Is claimant a client</displayNameOverride>
+            <field>Novidea_HPC__Is_Claimant_A_Client__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Is malus</displayNameOverride>
+            <field>Novidea_HPC__Is_Malus__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Legal Entities</displayNameOverride>
+            <field>Novidea_HPC__Legal_Entities__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Legal Entity</displayNameOverride>
+            <field>Novidea_HPC__Legal_Entity__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Liability limit restoration amount</displayNameOverride>
+            <field>Novidea_HPC__Liability_Limit_Restoration_Amount__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Liability limit</displayNameOverride>
+            <field>Novidea_HPC__Liability_Limit__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Location / Voyage</displayNameOverride>
+            <field>Novidea_HPC__Location_Voyage__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>London Market CAT Code</displayNameOverride>
+            <field>Novidea_HPC__London_Market_CAT_Code__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Loss Country</displayNameOverride>
+            <field>Novidea_HPC__Loss_Country__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Loss Details</displayNameOverride>
+            <field>Novidea_HPC__Loss_Details1__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Loss Details Old</displayNameOverride>
+            <field>Novidea_HPC__Loss_Details__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Loss Fund</displayNameOverride>
+            <field>Novidea_HPC__Loss_Fund__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Loss Location</displayNameOverride>
+            <field>Novidea_HPC__Loss_Location__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Loss Name</displayNameOverride>
+            <field>Novidea_HPC__Loss_Name__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Maximum deducctible</displayNameOverride>
+            <field>Novidea_HPC__Maximum_Deductible__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Class Details</displayNameOverride>
+            <field>Novidea_HPC__Message__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Notified / Received</displayNameOverride>
+            <field>Novidea_HPC__Notified_Advised__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Notified By</displayNameOverride>
+            <field>Novidea_HPC__Notified_By__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Original Insured</displayNameOverride>
+            <field>Novidea_HPC__Original_Insured__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Percent damage</displayNameOverride>
+            <field>Novidea_HPC__Percent_Damage__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Perils Conditions</displayNameOverride>
+            <field>Novidea_HPC__Perils_Conditions__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Policy effective date</displayNameOverride>
+            <field>Novidea_HPC__Policy_Effective_Date__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Policy expiration date</displayNameOverride>
+            <field>Novidea_HPC__Policy_Expiration_Date__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Policy Header</displayNameOverride>
+            <field>Novidea_HPC__Policy_Header__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Priority</displayNameOverride>
+            <field>Novidea_HPC__Priority__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Product definition</displayNameOverride>
+            <field>Novidea_HPC__Product_Definition__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Property Claims Services Code</displayNameOverride>
+            <field>Novidea_HPC__Property_Claims_Services_Code__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Reason for Denial</displayNameOverride>
+            <field>Novidea_HPC__Reason_for_Denial__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Recommendation for subrogation</displayNameOverride>
+            <field>Novidea_HPC__Recommendation_For_Subrogation__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Refer To Underwriters</displayNameOverride>
+            <field>Novidea_HPC__Refer_To_Underwriters__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Reinsured</displayNameOverride>
+            <field>Novidea_HPC__Reinsured__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Related UCRs</displayNameOverride>
+            <field>Novidea_HPC__Related_UCRs__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Remarks</displayNameOverride>
+            <field>Novidea_HPC__Remarks__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Replacement car</displayNameOverride>
+            <field>Novidea_HPC__Replacement_Car__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Risk Location</displayNameOverride>
+            <field>Novidea_HPC__Risk_Location__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Sharing Criteria</displayNameOverride>
+            <field>Novidea_HPC__Sharing_Criteria__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>State</displayNameOverride>
+            <field>Novidea_HPC__State_Code__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Statistics Exists</displayNameOverride>
+            <field>Novidea_HPC__Statistics_Exists__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Status</displayNameOverride>
+            <field>Novidea_HPC__Status__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Status Description</displayNameOverride>
+            <field>Novidea_HPC__Sub_Status_Description__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Territory / Country</displayNameOverride>
+            <field>Novidea_HPC__Territory_Code__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Total Loss Indicator</displayNameOverride>
+            <field>Novidea_HPC__Total_Loss_Indicator__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>UCR</displayNameOverride>
+            <field>Novidea_HPC__Unique_Claim_Reference__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>UMR</displayNameOverride>
+            <field>Novidea_HPC__Unique_Market_Reference__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Validation Control</displayNameOverride>
+            <field>Novidea_HPC__Validation_Control__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Vessel/Aircraft</displayNameOverride>
+            <field>Novidea_HPC__Vessel_Aircraft__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>War Indicator</displayNameOverride>
+            <field>Novidea_HPC__War_Indicator__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Year Of Account</displayNameOverride>
+            <field>Novidea_HPC__Year_Of_Account__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Count expenss</displayNameOverride>
+            <field>Novidea_HPC__Court_Expenses__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Total Payment Movements</displayNameOverride>
+            <field>Novidea_HPC__Total_Payment_Movements__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Total Recovery Movements</displayNameOverride>
+            <field>Novidea_HPC__Total_Recovery_Movements__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Total reimbursement</displayNameOverride>
+            <field>Novidea_HPC__Total_Reimbursement__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Total Reserve Movements</displayNameOverride>
+            <field>Novidea_HPC__Total_Reserve_Movements__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Amount to be paid by carrier</displayNameOverride>
+            <field>Novidea_HPC__Amount_To_be_Paid_by_Carrier__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Bordereaux Claim Status</displayNameOverride>
+            <field>Novidea_HPC__Bdx_Claim_Status__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Claim Group Name</displayNameOverride>
+            <field>Novidea_HPC__Claim_Group_Name__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Compensation</displayNameOverride>
+            <field>Novidea_HPC__Compensation__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Driver age</displayNameOverride>
+            <field>Novidea_HPC__Driver_Age__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Driver birth date</displayNameOverride>
+            <field>Novidea_HPC__Driver_Birth_date__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Driver SSN</displayNameOverride>
+            <field>Novidea_HPC__Driver_SSN__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Is Claim Reopened</displayNameOverride>
+            <field>Novidea_HPC__Is_Claim_Reopened__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Policy number</displayNameOverride>
+            <field>Novidea_HPC__Policy_Number__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Sub Status</displayNameOverride>
+            <field>Novidea_HPC__Sub_Status__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Total hours in claim</displayNameOverride>
+            <field>Novidea_HPC__Total_Hours_in_Claim__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Claim Account Status Validation</displayNameOverride>
+            <field>Claim_Account_Status_Validation__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Involved In Claim Warning</displayNameOverride>
+            <field>Involved_In_Claim_Warning__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Contentious/Sensitive Reason</displayNameOverride>
+            <field>Contentious_Sensitive_Reason__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Is SCAP</displayNameOverride>
+            <field>Is_SCAP__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Is claim contentious or sensitive?</displayNameOverride>
+            <field>Is_claim_contentious_or_sensitive__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Account_For_TimeMeasurement</displayNameOverride>
+            <field>Account_For_TimeMeasurement__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Data Tool Source Id</displayNameOverride>
+            <field>Data_Tool_Source_Id__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Is Active in Filing Criteria</displayNameOverride>
+            <field>Is_Active_in_Filing_Criteria__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Is Active in Filing Criteria</displayNameOverride>
+            <field>Novidea_Vanilla_Active_in_Filing_Criteri__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Police / Fire reference number</displayNameOverride>
+            <field>Police_Fire_reference_number__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Property Address</displayNameOverride>
+            <field>Property_Address__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>VAT recovarble</displayNameOverride>
+            <field>VAT_recovarble__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Cash Call</displayNameOverride>
+            <field>Novidea_HPC__Cash_Call__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Catastrophe</displayNameOverride>
+            <field>Novidea_HPC__Catastrophe__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Claim Group CAT Code (Search)</displayNameOverride>
+            <field>Novidea_HPC__Claim_Group_CAT_Code_Search__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Claim Group Code (Search)</displayNameOverride>
+            <field>Novidea_HPC__Claim_Group_Code_Search__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Claim Group Name (Search)</displayNameOverride>
+            <field>Novidea_HPC__Claim_Group_Name_Search__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Claim Group PCS Code (Search)</displayNameOverride>
+            <field>Novidea_HPC__Claim_Group_PCS_Code_Search__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Claim not paid as within excess</displayNameOverride>
+            <field>Novidea_HPC__Claim_not_paid_as_within_excess__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Date Time Qualifier</displayNameOverride>
+            <field>Novidea_HPC__Date_Time_Qualifier__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Loss Territory</displayNameOverride>
+            <field>Novidea_HPC__Loss_Territory__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Major casualty/related event code</displayNameOverride>
+            <field>Novidea_HPC__Major_casualty_related_event_code__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Original policy period Narrative</displayNameOverride>
+            <field>Novidea_HPC__Original_Policy_Period_Narrative__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Period of Policy Narrative</displayNameOverride>
+            <field>Novidea_HPC__Period_of_Policy_Narrative__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Policy Group</displayNameOverride>
+            <field>Novidea_HPC__Policy_Group_Link__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Catastrophe Name</displayNameOverride>
+            <field>Novidea_HPC__Catastrophe_Name__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Data Tool Source Org Id</displayNameOverride>
+            <field>Data_Tool_Source_Org_Id__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Claim Executive</displayNameOverride>
+            <field>Claim_Executive__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Claim Basis</displayNameOverride>
+            <field>Claim_Basis__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Amendment Narrative</displayNameOverride>
+            <field>Amendment_Narrative__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Amendment Narrative</displayNameOverride>
+            <field>Novidea_HPC__Amendment_Narrative__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Current Estimate FGU Narrative</displayNameOverride>
+            <field>Current_Estimate_FGU_Narrative__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Novidea_HPC__Current_Estimate_FGU_Narrative__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Novidea_HPC__Sum_Insured_Narrative__c</field>
+            <table>Novidea_HPC__Policy__c.Novidea_HPC__Claims__r</table>
+        </columns>
+        <masterLabel>Claims</masterLabel>
+    </sections>
+</ReportType>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Deprecated</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Deprecated</value>
+    </caseValues>
+    <layouts>
+        <layout>Claim Transaction Page Layout</layout>
+        <sections>
+            <label><!-- (DEPRECATED) Claim Transaction Details --></label>
+            <section>(DEPRECATED) Claim Transaction Details</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) Custom Links --></label>
+            <section>(DEPRECATED) Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) System Information --></label>
+            <section>(DEPRECATED) System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Payee Transaction</layout>
+        <sections>
+            <label><!-- (DEPRECATED) Custom Links --></label>
+            <section>(DEPRECATED) Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) Information --></label>
+            <section>(DEPRECATED) Information</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) System Information --></label>
+            <section>(DEPRECATED) System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Payee Transaction Layout</layout>
+        <sections>
+            <label><!-- (DEPRECATED) Custom Links --></label>
+            <section>(DEPRECATED) Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) Information --></label>
+            <section>(DEPRECATED) Information</section>
+        </sections>
+        <sections>
+            <label><!-- (DEPRECATED) System Information --></label>
+            <section>(DEPRECATED) System Information</section>
+        </sections>
+    </layouts>
+    <nameFieldLabel>Deprecated</nameFieldLabel>
+    <quickActions>
+        <label><!-- Update Claim Transaction for Posting --></label>
+        <name>Update_Claim_Transaction_for_Posting</name>
+    </quickActions>
+    <startsWith>Consonant</startsWith>
+    <webLinks>
+        <label><!-- New_Carrier_Transaction --></label>
+        <name>New_Carrier_Transaction</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- New_Payee_Txn --></label>
+        <name>New_Payee_Txn</name>
+    </webLinks>
+</CustomObjectTranslation>

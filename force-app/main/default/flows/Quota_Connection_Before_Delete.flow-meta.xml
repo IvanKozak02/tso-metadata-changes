@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>51.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <name>Change_Validation_Control_c</name>
+        <label>Change Validation_Control__c</label>
+        <locationX>472</locationX>
+        <locationY>309</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.Validation_Control_Delete__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>f_INVERT</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Fire_Validation</targetReference>
+        </connector>
+    </assignments>
+    <decisions>
+        <description>UKP-2351</description>
+        <name>Delete_or_NoGo</name>
+        <label>Delete or NoGo</label>
+        <locationX>467</locationX>
+        <locationY>119</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Main_Policy</name>
+            <conditionLogic>or</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Novidea_HPC__Policy__r.Novidea_HPC__Main_Policy__r.Novidea_HPC__Is_Policy_Version_Active__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Novidea_HPC__Policy__r.Novidea_HPC__Is_Policy_Version_Active__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Change_Validation_Control_c</targetReference>
+            </connector>
+            <label>Main Policy</label>
+        </rules>
+    </decisions>
+    <description>Prevent Quota Connection Delete</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>f_INVERT</name>
+        <dataType>Boolean</dataType>
+        <expression>IF ({!$Record.Validation_Control_Delete__c} = true, false, true)</expression>
+    </formulas>
+    <interviewLabel>Quota Connection Before Delete {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Quota Connection Before Delete</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>FREE_FORM_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>Fire_Validation</name>
+        <label>Fire Validation</label>
+        <locationX>474</locationX>
+        <locationY>490</locationY>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>50</locationX>
+        <locationY>49</locationY>
+        <connector>
+            <targetReference>Delete_or_NoGo</targetReference>
+        </connector>
+        <object>Novidea_HPC__Quota_Connection__c</object>
+        <recordTriggerType>Delete</recordTriggerType>
+        <triggerType>RecordBeforeDelete</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

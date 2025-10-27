@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CreationBasedOnRelatedAccounts</fullName>
+    <active>true</active>
+    <description>HIBL-108|HIBL-735 requirement 10 prevents creating Claims based on related Accounts status</description>
+    <errorConditionFormula>AND(
+$Setup.nclaim__Trigger__c.nclaim__Stop_Validation_Rule__c != True,
+Claim_Account_Status_Validation__c = TRUE
+)</errorConditionFormula>
+    <errorMessage>(DEPRECATED) This action cannot be performed. Check the related Account’s Status.</errorMessage>
+</ValidationRule>

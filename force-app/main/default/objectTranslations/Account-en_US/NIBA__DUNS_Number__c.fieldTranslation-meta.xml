@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- The unique code for the policyholder, which must be expressed using values aligned with the standard selected for the Policyholder Identification Code Set. --></help>
+    <label><!-- DUNS Number --></label>
+    <name>NIBA__DUNS_Number__c</name>
+</CustomFieldTranslation>

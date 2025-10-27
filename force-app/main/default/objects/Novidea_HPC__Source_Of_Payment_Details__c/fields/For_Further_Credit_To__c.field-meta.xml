@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>For_Further_Credit_To__c</fullName>
+    <description>f-PBI46987-HIBLADO-68-HIBL-132-Bank_account_details
+f-PBI78382-HIBLADO-1121-HIBL-2796-FT_001_It_should_be_possible_for_a_user_to_complete_a_Bank_Account_Verification_Request</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Including Payee Name &amp; Account Number, if applicable</inlineHelpText>
+    <label>For Further Credit To</label>
+    <length>100</length>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

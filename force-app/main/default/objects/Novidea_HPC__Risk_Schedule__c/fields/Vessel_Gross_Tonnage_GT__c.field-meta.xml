@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Vessel_Gross_Tonnage_GT__c</fullName>
+    <description>The gross tonnage of the insured vessel. Gross Tonnage is a measure of the cargo-carrying capacity of a ship.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>The gross tonnage of the insured vessel. Gross Tonnage is a measure of the cargo-carrying capacity of a ship.</inlineHelpText>
+    <label>Vessel Gross Tonnage (GT)</label>
+    <precision>16</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

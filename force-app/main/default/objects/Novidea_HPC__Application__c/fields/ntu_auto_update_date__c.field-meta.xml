@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ntu_auto_update_date__c</fullName>
+    <description>HIBL-2769. Monitor the date the scheduled automation updates the status to NTU.</description>
+    <label>ntu-auto-update-date</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Date</type>
+</CustomField>

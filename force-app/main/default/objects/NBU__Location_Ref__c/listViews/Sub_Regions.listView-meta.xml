@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sub_Regions</fullName>
+    <columns>NAME</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>NBU__Type__c</field>
+        <operation>equals</operation>
+        <value>Sub Region</value>
+    </filters>
+    <label>Sub Regions</label>
+</ListView>

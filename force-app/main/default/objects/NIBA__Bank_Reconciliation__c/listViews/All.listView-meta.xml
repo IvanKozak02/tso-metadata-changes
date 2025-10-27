@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All</fullName>
+    <columns>NAME</columns>
+    <columns>NIBA__Account__c</columns>
+    <columns>NIBA__Approved_By__c</columns>
+    <columns>NIBA__Approved_On__c</columns>
+    <columns>NIBA__Accounting_Period__c</columns>
+    <columns>NIBA__Status__c</columns>
+    <filterScope>Everything</filterScope>
+    <label>All</label>
+</ListView>

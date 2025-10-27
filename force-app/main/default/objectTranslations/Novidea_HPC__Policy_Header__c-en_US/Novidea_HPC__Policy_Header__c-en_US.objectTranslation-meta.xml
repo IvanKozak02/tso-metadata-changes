@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Policy Header</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Policy Headers</value>
+    </caseValues>
+    <layouts>
+        <layout>Policy Header Layout_Non_Package</layout>
+        <sections>
+            <label><!-- Contract Certainty --></label>
+            <section>Contract Certainty</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>

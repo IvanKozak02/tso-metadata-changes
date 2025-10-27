@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <description>motor_vehicle_physical_damage_and_third2</description>
+    <label>motor_vehicle_physical_damage_and_third2</label>
+    <protected>false</protected>
+    <values>
+        <field>NOVU__Filter__c</field>
+        <value xsi:type="xsd:string">ProductDefToRecordType</value>
+    </values>
+    <values>
+        <field>NOVU__Result__c</field>
+        <value xsi:type="xsd:string">General_Product</value>
+    </values>
+    <values>
+        <field>NOVU__sObjectType__c</field>
+        <value xsi:type="xsd:string">motor_vehicle_physical_damage_and_third_party_liab_commercial_fleet</value>
+    </values>
+</CustomMetadata>

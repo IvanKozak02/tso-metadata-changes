@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Initiated By --></label>
+    <name>Initiated_By__c</name>
+    <picklistValues>
+        <masterLabel>Carrier Initiated</masterLabel>
+        <translation><!-- Carrier Initiated --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Client Initiated</masterLabel>
+        <translation><!-- Client Initiated --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- If commission information has been left blank on the Policy Breakdown, then equivalent commission information specified on the Policy Section level (if such information has been provided) will be applied to transactions instead. --></help>
+    <label><!-- Policy Section Coverholder Commission --></label>
+    <name>Policy_Section_Coverholder_Commission__c</name>
+</CustomFieldTranslation>

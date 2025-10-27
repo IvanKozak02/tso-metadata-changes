@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Novidea_Vanilla_Transaction_Section_Vis__c</fullName>
+    <description>UKP-3271</description>
+    <label>Transaction Section Vis</label>
+    <summaryForeignKey>Novidea_HPC__Transaction_Section__c.Novidea_HPC__Income__c</summaryForeignKey>
+    <summaryOperation>count</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

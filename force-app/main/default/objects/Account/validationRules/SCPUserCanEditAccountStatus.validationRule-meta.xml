@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SCPUserCanEditAccountStatus</fullName>
+    <active>false</active>
+    <description>f-PBI46443-HIBLADO-57-HIBL-113-Ability_to_archive_an_account_instead_of_delete</description>
+    <errorConditionFormula>AND(
+
+ISCHANGED(Novidea_HPC__Status__c),
+
+AND(
+$UserRole.DeveloperName != &apos;SCP_Approver&apos;,
+$UserRole.DeveloperName != &apos;SCP_Handler&apos;,
+$Profile.Name != &apos;System Administrator&apos;,
+$Profile.Name != &apos;System Admin&apos;),
+
+ISPICKVAL(Novidea_HPC__Status__c,&apos;Archived&apos;),
+
+$Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True
+)</errorConditionFormula>
+    <errorMessage>Only S&amp;CP users can archive accounts</errorMessage>
+</ValidationRule>

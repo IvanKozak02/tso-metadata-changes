@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Payments_Returned_Reasons__c</fullName>
+    <description>f-PBI78038-HIBLADO-1084-HIBL-2666-Addition_of_reason_codes_to_recalled_receipts_or_returned_payments</description>
+    <label>Payments Returned Reasons</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Beneficiary Account Closed</fullName>
+                <default>false</default>
+                <label>Beneficiary Account Closed</label>
+            </value>
+            <value>
+                <fullName>Beneficiary unable to accept currency paid</fullName>
+                <default>false</default>
+                <label>Beneficiary unable to accept currency paid</label>
+            </value>
+            <value>
+                <fullName>Beneficiary bank unable to apply funds</fullName>
+                <default>false</default>
+                <label>Beneficiary bank unable to apply funds</label>
+            </value>
+            <value>
+                <fullName>Beneficiary returned funds</fullName>
+                <default>false</default>
+                <label>Beneficiary returned funds</label>
+            </value>
+            <value>
+                <fullName>Rejected due to Compliance</fullName>
+                <default>false</default>
+                <label>Rejected due to Compliance</label>
+            </value>
+            <value>
+                <fullName>Invalid account details</fullName>
+                <default>false</default>
+                <label>Invalid account details</label>
+            </value>
+            <value>
+                <fullName>Incorrect beneficiary account name</fullName>
+                <default>false</default>
+                <label>Incorrect beneficiary account name</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

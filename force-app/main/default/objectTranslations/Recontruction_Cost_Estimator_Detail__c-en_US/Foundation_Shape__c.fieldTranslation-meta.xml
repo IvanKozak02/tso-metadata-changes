@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Foundation Shape --></label>
+    <name>Foundation_Shape__c</name>
+    <picklistValues>
+        <masterLabel>11-12 Corners</masterLabel>
+        <translation><!-- 11-12 Corners --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>13+ Corners</masterLabel>
+        <translation><!-- 13+ Corners --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>4-5 Corners</masterLabel>
+        <translation><!-- 4-5 Corners --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>6-7 Corners</masterLabel>
+        <translation><!-- 6-7 Corners --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>8-10 Corners</masterLabel>
+        <translation><!-- 8-10 Corners --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

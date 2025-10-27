@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Unmatched_Cash</fullName>
+    <columns>NAME</columns>
+    <columns>NIBA__Account_Type__c</columns>
+    <columns>NIBA__Account__c</columns>
+    <columns>Account_Reference__c</columns>
+    <columns>NIBA__Posting_Type__c</columns>
+    <columns>NIBA__Original_Currency__c</columns>
+    <columns>NIBA__Original_Currency_Amount__c</columns>
+    <columns>NIBA__Settlement_Currency__c</columns>
+    <columns>NIBA__Description__c</columns>
+    <columns>CREATED_DATE</columns>
+    <columns>NIBA__Ledger_Entry__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>NIBA__Posting_Type__c</field>
+        <operation>equals</operation>
+        <value>Cash Receipt,Cash Payment</value>
+    </filters>
+    <filters>
+        <field>NIBA__Allocation_Ref__c</field>
+        <operation>equals</operation>
+    </filters>
+    <filters>
+        <field>NIBA__Account_Type__c</field>
+        <operation>equals</operation>
+        <value>Client,Insurer,Third Party</value>
+    </filters>
+    <filters>
+        <field>NIBA__Accounting_Period__c</field>
+        <operation>contains</operation>
+    </filters>
+    <filters>
+        <field>NIBA__Settlement_Currency__c</field>
+        <operation>contains</operation>
+    </filters>
+    <filters>
+        <field>NIBA__Original_Currency__c</field>
+        <operation>contains</operation>
+    </filters>
+    <filters>
+        <field>OWNER.LAST_NAME</field>
+        <operation>contains</operation>
+    </filters>
+    <filters>
+        <field>NIBA__Creation_Date__c</field>
+        <operation>greaterThan</operation>
+    </filters>
+    <filters>
+        <field>CREATED_DATE</field>
+        <operation>lessThan</operation>
+    </filters>
+    <filters>
+        <field>NAME</field>
+        <operation>contains</operation>
+    </filters>
+    <label>Unmatched Cash</label>
+</ListView>

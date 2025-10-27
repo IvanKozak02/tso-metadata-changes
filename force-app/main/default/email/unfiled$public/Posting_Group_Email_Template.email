@@ -1,0 +1,25 @@
+<table align="center" border="0" cellpadding="10" cellspacing="0" style="width:750px;">
+                <tbody>
+                                <tr>
+                                                <td style="width:553px;">
+                                                <p><span style="font-size:16px;"><span style="font-family: verdana, geneva, sans-serif; line-height: 1.6em;">Dear {!NIBA__Posting_Group__c.IBA_Counterparty__c},</span></span></p>
+
+                                             <p><span style="font-size:16px;"><span style="font-family: verdana, geneva, sans-serif; line-height: 1.6em;">Re: {!NIBA__Posting_Group__c.NIBA__Account__c} ({!NIBA__Posting_Group__c.Account_Ref__c})</span></span></p>
+ 
+                                                <p><span style="font-size:16px;"><span style="font-family: verdana, geneva, sans-serif; line-height: 1.6em;">Please find attached our statement of account showing balances totalling {!NIBA__Posting_Group__c.NIBA__Settlement_Currency__c} {!NIBA__Posting_Group__c.Sum_of_Settlement_Amount__c}.</span></span></p>
+
+ 
+                                                <p><span style="font-size:16px;"><span style="font-family: verdana, geneva, sans-serif; line-height: 22.4px;">Kind Regards,</span></span></p>
+ 
+                                                <p><span style="font-size:16px;"><span style="font-family: verdana, geneva, sans-serif; line-height: 22.4px;">Howden IBA</span></span></p>
+ 
+                                                </td>
+                                </tr>
+                                <tr>
+                                                <td style="width:553px;height:41px;">
+                                                <p><span style="font-size:12px;"><span style="font-family:verdana,geneva,sans-serif;"><a href="https://ibb.co/T1vSgdp"><img alt="Howden Banner" src="https://i.ibb.co/W0xw2jq/Howden-logo-no-white-space.png" style="width: 250px; height: 55px;" />
+                                                </p>
+                                                </td>
+                                </tr>
+                </tbody>
+</table>

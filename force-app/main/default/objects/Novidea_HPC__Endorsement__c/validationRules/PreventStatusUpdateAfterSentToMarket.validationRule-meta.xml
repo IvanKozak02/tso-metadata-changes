@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PreventStatusUpdateAfterSentToMarket</fullName>
+    <active>true</active>
+    <description>HIBL-2351. Prevent updating Novidea_HPC__Status__c after it was set to &apos;NTU - Distributed to market&apos;</description>
+    <errorConditionFormula>AND (
+    $Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+    ISCHANGED(Novidea_HPC__Status__c),
+    ISPICKVAL(PRIORVALUE(Novidea_HPC__Status__c), &quot;NTU - Distributed to market&quot;)
+)</errorConditionFormula>
+    <errorMessage>This Endorsement was distributed to the market and therefore the Status cannot be changed.</errorMessage>
+</ValidationRule>

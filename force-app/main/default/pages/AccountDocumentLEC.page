@@ -1,0 +1,16 @@
+<apex:page standardController="Account" extensions="NFILING.DocumentViewStdControllerExt" sidebar="false" showHeader="false" standardStylesheets="true">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"></meta>
+    <script>
+        var accountId = "{!Account.id}";
+        var contactId = "{!contactId}";
+        var defaultEmail = "{!JSENCODE(defaultEmail)}";
+        var entid = "{!Account.id}";
+        var entname = "{!JSENCODE(Account.name)}";
+        var entstype = "Account";
+        var defaultFaxNumber = "{!JSENCODE(defaultFaxNumber)}";
+        var defaultMobileSMS = "{!JSENCODE(defaultMobileSMS)}";
+    </script>
+    <div style="width:100%;">
+        <NFILING:DocumentSearch psearchparams="{!searchparams}" pdisplayFilter="false"/>
+    </div>
+</apex:page>

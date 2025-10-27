@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Status_Reason__c</fullName>
+    <description>HIBL-2776. Dependent on values in Novidea_HPC__Status__c.</description>
+    <label>Status Reason</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Novidea_HPC__Status__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Quote Too High</fullName>
+                <default>false</default>
+                <label>Quote Too High</label>
+            </value>
+            <value>
+                <fullName>Terms not acceptable</fullName>
+                <default>false</default>
+                <label>Terms not acceptable</label>
+            </value>
+            <value>
+                <fullName>Cover insufficient</fullName>
+                <default>false</default>
+                <label>Cover insufficient</label>
+            </value>
+            <value>
+                <fullName>Excess/Deductible too large</fullName>
+                <default>false</default>
+                <label>Excess/Deductible too large</label>
+            </value>
+            <value>
+                <fullName>Self Insurance</fullName>
+                <default>false</default>
+                <label>Self Insurance</label>
+            </value>
+            <value>
+                <fullName>Risk improvement too onerous</fullName>
+                <default>false</default>
+                <label>Risk improvement too onerous</label>
+            </value>
+            <value>
+                <fullName>Cover not necessary</fullName>
+                <default>false</default>
+                <label>Cover not necessary</label>
+            </value>
+            <value>
+                <fullName>Market unacceptable to client</fullName>
+                <default>false</default>
+                <label>Market unacceptable to client</label>
+            </value>
+            <value>
+                <fullName>Security requirements</fullName>
+                <default>false</default>
+                <label>Security requirements</label>
+            </value>
+            <value>
+                <fullName>Subjectivities not met</fullName>
+                <default>false</default>
+                <label>Subjectivities not met</label>
+            </value>
+            <value>
+                <fullName>Misrepresentation</fullName>
+                <default>false</default>
+                <label>Misrepresentation</label>
+            </value>
+            <value>
+                <fullName>Producer matched our terms</fullName>
+                <default>false</default>
+                <label>Producer matched our terms</label>
+            </value>
+            <value>
+                <fullName>Poor service</fullName>
+                <default>false</default>
+                <label>Poor service</label>
+            </value>
+            <value>
+                <fullName>Client relationship influenced decision</fullName>
+                <default>false</default>
+                <label>Client relationship influenced decision</label>
+            </value>
+            <value>
+                <fullName>Business lost by producer</fullName>
+                <default>false</default>
+                <label>Business lost by producer</label>
+            </value>
+            <value>
+                <fullName>Agency with producer cancelled</fullName>
+                <default>false</default>
+                <label>Agency with producer cancelled</label>
+            </value>
+            <value>
+                <fullName>Wholesale producer acquired</fullName>
+                <default>false</default>
+                <label>Wholesale producer acquired</label>
+            </value>
+            <value>
+                <fullName>Producer relationship influenced decision</fullName>
+                <default>false</default>
+                <label>Producer relationship influenced decision</label>
+            </value>
+            <value>
+                <fullName>Client ceased trading/taken over</fullName>
+                <default>false</default>
+                <label>Client ceased trading/taken over</label>
+            </value>
+            <value>
+                <fullName>Set up in error</fullName>
+                <default>false</default>
+                <label>Set up in error</label>
+            </value>
+            <value>
+                <fullName>No response received</fullName>
+                <default>false</default>
+                <label>No response received</label>
+            </value>
+            <value>
+                <fullName>No reason given</fullName>
+                <default>false</default>
+                <label>No reason given</label>
+            </value>
+            <value>
+                <fullName>Product too expensive</fullName>
+                <default>false</default>
+                <label>Product too expensive</label>
+            </value>
+            <value>
+                <fullName>Alternative product purchased</fullName>
+                <default>false</default>
+                <label>Alternative product purchased</label>
+            </value>
+            <value>
+                <fullName>Cover overlapped with pre-existing cover</fullName>
+                <default>false</default>
+                <label>Cover overlapped with pre-existing cover</label>
+            </value>
+            <value>
+                <fullName>Product cancelled within cooling off period</fullName>
+                <default>false</default>
+                <label>Product cancelled within cooling off period</label>
+            </value>
+            <value>
+                <fullName>Product cancelled by underwriter</fullName>
+                <default>false</default>
+                <label>Product cancelled by underwriter</label>
+            </value>
+            <value>
+                <fullName>Poor service/complaint</fullName>
+                <default>false</default>
+                <label>Poor service/complaint</label>
+            </value>
+            <value>
+                <fullName>Cover no longer required</fullName>
+                <default>false</default>
+                <label>Cover no longer required</label>
+            </value>
+            <value>
+                <fullName>Other (administrative reason)</fullName>
+                <default>false</default>
+                <label>Other (administrative reason)</label>
+            </value>
+            <value>
+                <fullName>Not known</fullName>
+                <default>false</default>
+                <label>Not known</label>
+            </value>
+            <value>
+                <fullName>Policy cancelled by insurer prior to inception</fullName>
+                <default>false</default>
+                <label>Policy cancelled by insurer prior to inception</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Not Progressed</controllingFieldValue>
+            <valueName>Policy cancelled by insurer prior to inception</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>NTU</controllingFieldValue>
+            <valueName>Quote Too High</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>NTU</controllingFieldValue>
+            <valueName>Terms not acceptable</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>NTU</controllingFieldValue>
+            <valueName>Cover insufficient</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>NTU</controllingFieldValue>
+            <valueName>Excess/Deductible too large</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>NTU</controllingFieldValue>
+            <valueName>Self Insurance</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>NTU</controllingFieldValue>
+            <valueName>Risk improvement too onerous</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>NTU</controllingFieldValue>
+            <valueName>Cover not necessary</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>NTU</controllingFieldValue>
+            <valueName>Market unacceptable to client</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>NTU</controllingFieldValue>
+            <valueName>Security requirements</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>NTU</controllingFieldValue>
+            <valueName>Subjectivities not met</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>NTU</controllingFieldValue>
+            <valueName>Misrepresentation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>NTU</controllingFieldValue>
+            <valueName>Producer matched our terms</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>NTU</controllingFieldValue>
+            <valueName>Poor service</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>NTU</controllingFieldValue>
+            <valueName>Client relationship influenced decision</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>NTU</controllingFieldValue>
+            <valueName>Business lost by producer</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>NTU</controllingFieldValue>
+            <valueName>Agency with producer cancelled</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>NTU</controllingFieldValue>
+            <valueName>Wholesale producer acquired</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>NTU</controllingFieldValue>
+            <valueName>Producer relationship influenced decision</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>NTU</controllingFieldValue>
+            <valueName>Client ceased trading/taken over</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>NTU</controllingFieldValue>
+            <valueName>Set up in error</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>NTU</controllingFieldValue>
+            <valueName>No response received</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>NTU</controllingFieldValue>
+            <valueName>No reason given</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

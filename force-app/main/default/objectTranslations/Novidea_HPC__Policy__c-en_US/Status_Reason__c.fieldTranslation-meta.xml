@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Status Reason --></label>
+    <name>Status_Reason__c</name>
+    <picklistValues>
+        <masterLabel>Agency with producer cancelled</masterLabel>
+        <translation><!-- Agency with producer cancelled --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Alternative product purchased</masterLabel>
+        <translation><!-- Alternative product purchased --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Business lost by producer</masterLabel>
+        <translation><!-- Business lost by producer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Client ceased trading/taken over</masterLabel>
+        <translation><!-- Client ceased trading/taken over --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Client relationship influenced decision</masterLabel>
+        <translation><!-- Client relationship influenced decision --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cover insufficient</masterLabel>
+        <translation><!-- Cover insufficient --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cover no longer required</masterLabel>
+        <translation><!-- Cover no longer required --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cover not necessary</masterLabel>
+        <translation><!-- Cover not necessary --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cover overlapped with pre-existing cover</masterLabel>
+        <translation><!-- Cover overlapped with pre-existing cover --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Excess/Deductible too large</masterLabel>
+        <translation><!-- Excess/Deductible too large --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Market unacceptable to client</masterLabel>
+        <translation><!-- Market unacceptable to client --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Misrepresentation</masterLabel>
+        <translation><!-- Misrepresentation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No reason given</masterLabel>
+        <translation><!-- No reason given --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No response received</masterLabel>
+        <translation><!-- No response received --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not known</masterLabel>
+        <translation><!-- Not known --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other (administrative reason)</masterLabel>
+        <translation><!-- Other (administrative reason) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Policy cancelled by insurer prior to inception</masterLabel>
+        <translation><!-- Policy cancelled by insurer prior to inception --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Poor service</masterLabel>
+        <translation><!-- Poor service --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Poor service/complaint</masterLabel>
+        <translation><!-- Poor service/complaint --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Producer matched our terms</masterLabel>
+        <translation><!-- Producer matched our terms --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Producer relationship influenced decision</masterLabel>
+        <translation><!-- Producer relationship influenced decision --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Product cancelled by underwriter</masterLabel>
+        <translation><!-- Product cancelled by underwriter --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Product cancelled within cooling off period</masterLabel>
+        <translation><!-- Product cancelled within cooling off period --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Product too expensive</masterLabel>
+        <translation><!-- Product too expensive --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Quote Too High</masterLabel>
+        <translation><!-- Quote Too High --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Risk improvement too onerous</masterLabel>
+        <translation><!-- Risk improvement too onerous --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Security requirements</masterLabel>
+        <translation><!-- Security requirements --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Self Insurance</masterLabel>
+        <translation><!-- Self Insurance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Set up in error</masterLabel>
+        <translation><!-- Set up in error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Subjectivities not met</masterLabel>
+        <translation><!-- Subjectivities not met --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Terms not acceptable</masterLabel>
+        <translation><!-- Terms not acceptable --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wholesale producer acquired</masterLabel>
+        <translation><!-- Wholesale producer acquired --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

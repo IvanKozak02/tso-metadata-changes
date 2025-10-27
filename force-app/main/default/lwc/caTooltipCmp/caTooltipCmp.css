@@ -1,0 +1,81 @@
+.THIS .datafontStyle
+{
+word-break: break-all;
+white-space: pre-line;
+border-bottom:1px solid lightgrey;
+}
+.THISS .classStyling
+{
+    word-break: break-all;
+    white-space: pre-line;
+}
+.slds-table_striped tbody tr:nth-of-type(even)>td, .slds-table_striped tbody tr:nth-of-type(even)>th, .slds-table--striped tbody tr:nth-of-type(even)>td, .slds-table--striped tbody tr:nth-of-type(even)>th {
+    white-space: pre-line;
+}
+.THIS .slds-p-around_medium, .slds-p-around--medium 
+{
+    overflow-y: scroll;
+
+}
+.THIS .slds-table th, .slds-table td {
+    white-space: pre-line;
+    text-align:center;
+    background-color:white;
+   
+}
+.THIS .h1, h2, h3, h4, h5, h6, p, ol, ul, dl, fieldset 
+{
+    white-space: pre-line;
+    word-break: break-all;
+    text-align:center;
+    padding: 0px;
+}
+.THIS .caption, th
+{
+    text-transform: none;
+    text-align:center;
+    /*font-family: sans-serif;*/
+}
+.THIS .slds-table_header-fixed tbody tr:first-child td, .slds-table_header-fixed tbody tr:first-child th, .slds-table--header-fixed tbody tr:first-child td, .slds-table--header-fixed tbody tr:first-child th 
+{
+    word-break: break-all;
+    white-space: pre-line ;
+    border-bottom: 1px solid lightgrey;
+}
+.NoCommentsStyle{
+text-align:center;
+}
+.tooltipStyle
+{
+  
+    display: inline-block;
+    position: relative;
+    padding-top: var(--lwc-spacingXxSmall,0.25rem);
+    vertical-align: bottom;
+    line-height: var(--lwc-lineHeightReset,1);
+    z-index: 1;
+    margin:0 0 1px 0;
+}
+.headerStyle
+{
+    text-transform: none;
+    background-color:white;
+    padding:14px;
+    border-bottom: 1px solid lightgrey;
+}
+.slds-table_cell-buffer tr>th:first-child, .slds-table_cell-buffer tr>td:first-child, .slds-table--cell-buffer tr>th:first-child, .slds-table--cell-buffer tr>td:first-child 
+{
+    padding:0;
+}
+.slds-table_cell-buffer tr>th:last-child, .slds-table_cell-buffer tr>td:last-child, .slds-table--cell-buffer tr>th:last-child, .slds-table--cell-buffer tr>td:last-child
+{
+    padding:0;
+}
+.slds-modal__container
+ {
+    margin: 20px auto;
+    width: 55%;
+    max-width: 52rem;
+min-width: 44rem;
+max-height: 80rem;
+ }

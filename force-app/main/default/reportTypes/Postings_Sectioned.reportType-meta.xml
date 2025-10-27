@@ -1,0 +1,871 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReportType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <baseObject>NIBA__Posting__c</baseObject>
+    <category>other</category>
+    <deployed>true</deployed>
+    <description>Postings (Sectioned) - report based on posting records with a section per each related object (through lookup fields)</description>
+    <label>Postings (Sectioned)</label>
+    <sections>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Account</displayNameOverride>
+            <field>NIBA__Account__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Accounting Period</displayNameOverride>
+            <field>NIBA__Accounting_Period__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Account Type</displayNameOverride>
+            <field>NIBA__Account_Type__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Allocation Ref</displayNameOverride>
+            <field>NIBA__Allocation_Ref__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Allocation Type</displayNameOverride>
+            <field>NIBA__Allocation_Type__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Anticipated Finance Provider Due Date</displayNameOverride>
+            <field>NIBA__Anticipated_Finance_Provider_Due_Date__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Assured</displayNameOverride>
+            <field>NIBA__Assured__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Available Brokerage In Original Currency</displayNameOverride>
+            <field>NIBA__Available_Brokerage_In_Original_Currency__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Available Brokerage In Original Currency</displayNameOverride>
+            <field>NIBA__Available_Brokerage_In_Orig_Currency__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Available Brokerage In Settl. Currency</displayNameOverride>
+            <field>NIBA__Available_Brokerage_In_Settl_Currency__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Available Brokerage In Settl. Currency</displayNameOverride>
+            <field>NIBA__Available_Brokerage_In_Settle_Currency__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Balance Paid Proportion</displayNameOverride>
+            <field>NIBA__Balance_Paid_Proportion__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Bank Reconciliation</displayNameOverride>
+            <field>NIBA__Bank_Reconciliation__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Bank Reference</displayNameOverride>
+            <field>NIBA__Bank_Reference__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Bank Statement</displayNameOverride>
+            <field>NIBA__Bank_Statement__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Bank Statement Date</displayNameOverride>
+            <field>NIBA__Bank_Statement_Date__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Base Currency</displayNameOverride>
+            <field>NIBA__Base_Currency__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Base Currency Amount</displayNameOverride>
+            <field>NIBA__Base_Currency_Amount__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Brokerage Drawn Down</displayNameOverride>
+            <field>NIBA__Brokerage_Drawn_Down__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Brokerage stage</displayNameOverride>
+            <field>NIBA__Brokerage_stage__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Carrier Group</displayNameOverride>
+            <field>NIBA__Carrier_Group__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Carrier Group Code</displayNameOverride>
+            <field>NIBA__Carrier_Group_Code__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Business Transaction - CM</displayNameOverride>
+            <field>NIHC__Claim_Movement__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Claim Statistics</displayNameOverride>
+            <field>NIHC__Claim_Statistics__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Claim Transaction</displayNameOverride>
+            <field>NIHC__Claim_Transaction__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Client Invoice</displayNameOverride>
+            <field>NIHC__Client_Invoice__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Connected Account</displayNameOverride>
+            <field>NIBA__Connected_Account__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Created By</displayNameOverride>
+            <field>CreatedBy</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Created Date</displayNameOverride>
+            <field>CreatedDate</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Creation Date</displayNameOverride>
+            <field>NIBA__Creation_Date__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Credit Amount in Base CCY</displayNameOverride>
+            <field>NIBA__Credit_Amount_in_Base_CCY__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Credit Amount In Original CCY</displayNameOverride>
+            <field>NIBA__Credit_Amount_In_Original_CCY__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Credit Amount In Settlement CCY</displayNameOverride>
+            <field>NIBA__Credit_Amount_In_Settlement_CCY__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Credit Paid Proportion</displayNameOverride>
+            <field>NIBA__Credit_Paid_Proportion__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Credit Remainder Proportion</displayNameOverride>
+            <field>NIBA__Credit_Remainder_Proportion__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Currency</displayNameOverride>
+            <field>CurrencyIsoCode</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Currency Combination</displayNameOverride>
+            <field>NIBA__Currency_Combination__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Days from Creation</displayNameOverride>
+            <field>NIBA__Days_from_Creation__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Debit Amount in Base CCY</displayNameOverride>
+            <field>NIBA__Debit_Amount_in_Base_CCY__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Debit Amount In Original CCY</displayNameOverride>
+            <field>NIBA__Debit_Amount_In_Original_CCY__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Debit Amount In Settlement CCY</displayNameOverride>
+            <field>NIBA__Debit_Amount_In_Settlement_CCY__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Delinked</displayNameOverride>
+            <field>NIBA__Delinked__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Description</displayNameOverride>
+            <field>NIBA__Description__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Endorsement Number</displayNameOverride>
+            <field>NIBA__Endorsement_Number__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>EOM</displayNameOverride>
+            <field>NIBA__EOM__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>EOY</displayNameOverride>
+            <field>NIBA__EOY__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Exchange Rate</displayNameOverride>
+            <field>NIBA__Exchange_Rate__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Exchange Rate Date</displayNameOverride>
+            <field>NIBA__Exchange_Rate_Date__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Exclude From CMC</displayNameOverride>
+            <field>NIBA__Exclude_From_CMC__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>External_Id</displayNameOverride>
+            <field>NIBA__External_Id__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>ExternalId</displayNameOverride>
+            <field>NIHC__ExternalId__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Fully Payable Date</displayNameOverride>
+            <field>NIBA__Fully_Payable_Date__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Funding Indicator</displayNameOverride>
+            <field>NIBA__Funding_Indicator__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Funds Returned Other Reason</displayNameOverride>
+            <field>Funds_Returned_Other_Reason__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Funds Returned Reasons</displayNameOverride>
+            <field>Funds_Returned_Reasons__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Generated From</displayNameOverride>
+            <field>NIBA__Generated_From__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Gross Premium</displayNameOverride>
+            <field>NIHC__Gross_Premium__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Group By</displayNameOverride>
+            <field>NIBA__Group_By__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Initial Original Amount</displayNameOverride>
+            <field>NIBA__Initial_Original_Amount__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Initial Settlement Amount</displayNameOverride>
+            <field>NIBA__Initial_Settlement_Amount__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Installment Effective Date</displayNameOverride>
+            <field>NIBA__Effective_Date__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Instalment Deduction</displayNameOverride>
+            <field>NIHC__Instalment_Deduction__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Instalment Number</displayNameOverride>
+            <field>NIHC__Instalment_Number__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Is Retroactive</displayNameOverride>
+            <field>NIBA__Is_Retroactive__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Is Year End Adjustment</displayNameOverride>
+            <field>NIBA__Is_Year_End_Adjustment__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Journal Reference</displayNameOverride>
+            <field>Journal_Reference__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Last Modified By</displayNameOverride>
+            <field>LastModifiedBy</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Last Modified Date</displayNameOverride>
+            <field>LastModifiedDate</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Last Transfer Date</displayNameOverride>
+            <field>NIBA__Last_Transfer_Date__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Ledger Entry</displayNameOverride>
+            <field>NIBA__Ledger_Entry__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Legal Entity</displayNameOverride>
+            <field>NIBA__Legal_Entity__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>LPAN Reference 1</displayNameOverride>
+            <field>NIBA__LPAN_Reference_1__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>LPAN Reference 2</displayNameOverride>
+            <field>NIBA__LPAN_Reference_2__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Marking Group</displayNameOverride>
+            <field>NIBA__Marking_Group__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Matching Key</displayNameOverride>
+            <field>NIBA__Matching_Key__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Open Amount in Original Currency</displayNameOverride>
+            <field>NIBA__Open_Amount_in_Original_Currency__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Open Amount in Settlement Currency</displayNameOverride>
+            <field>NIBA__Open_Amount_in_Settlement_Currency__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Open Original Amount Value</displayNameOverride>
+            <field>NIBA__Open_Original_Amount_Value__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Open Settlement Amount Value</displayNameOverride>
+            <field>NIBA__Open_Settlement_Amount_Value__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Original Base XR</displayNameOverride>
+            <field>NIBA__Original_Base_XR__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Original Currency</displayNameOverride>
+            <field>NIBA__Original_Currency__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Original Currency Amount</displayNameOverride>
+            <field>NIBA__Original_Currency_Amount__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Origin Reference</displayNameOverride>
+            <field>NIBA__Origin_Reference__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Owner</displayNameOverride>
+            <field>Owner</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Paid Amount Proportion</displayNameOverride>
+            <field>NIBA__Paid_Amount_Proportion__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Parent Account</displayNameOverride>
+            <field>NIBA__Parent_Account__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Parent Reference</displayNameOverride>
+            <field>NIBA__Parent_Reference__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Part-Allocation</displayNameOverride>
+            <field>NIBA__Part_Allocation__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Payment Date</displayNameOverride>
+            <field>NIBA__Payment_Date__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Payment Due Date</displayNameOverride>
+            <field>NIBA__Payment_Due_Date__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Payment Request</displayNameOverride>
+            <field>NIHC__Payment_Request__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Payments Returned Other Reason</displayNameOverride>
+            <field>Payments_Returned_Other_Reason__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Payments Returned Reasons</displayNameOverride>
+            <field>Payments_Returned_Reasons__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Policy Reference</displayNameOverride>
+            <field>Novidea_Vanilla_Policy_Reference__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Policy Reference</displayNameOverride>
+            <field>NIHC__Policy_Reference__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Posting ID</displayNameOverride>
+            <field>Id</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <displayNameOverride>Posting Name</displayNameOverride>
+            <field>Name</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Posting Type</displayNameOverride>
+            <field>NIBA__Posting_Type__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Posting Type,  Acronym</displayNameOverride>
+            <field>NIBA__Posting_Type_Acronym__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>PPC Indication</displayNameOverride>
+            <field>NIBA__PPC_Indication__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>PPW</displayNameOverride>
+            <field>NIBA__PPW__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>PPW/PPC Days</displayNameOverride>
+            <field>NIBA__PPW_PPC_Days__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>PPW indication</displayNameOverride>
+            <field>NIBA__PPW_indication__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Predictive Aux Cfc</displayNameOverride>
+            <field>NIHC__Predictive_Aux_Cfc__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Business Transaction - PM</displayNameOverride>
+            <field>NIHC__Receipt__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Reconciled</displayNameOverride>
+            <field>NIBA__Reconciled__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Reference 1</displayNameOverride>
+            <field>NIHC__Reference_1__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Reference 2</displayNameOverride>
+            <field>NIHC__Reference_2__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Related Account Type</displayNameOverride>
+            <field>NIBA__Related_Account_Type__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Risk Transfer</displayNameOverride>
+            <field>NIBA__Risk_Transfer__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Settlement Base XR</displayNameOverride>
+            <field>NIBA__Settlement_Base_XR__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Settlement Currency</displayNameOverride>
+            <field>NIBA__Settlement_Currency__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Settlement Currency Amount</displayNameOverride>
+            <field>NIBA__Settlement_Currency_Amount__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Signing</displayNameOverride>
+            <field>NIHC__Signing__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Signing Date (Deprecated)</displayNameOverride>
+            <field>NIBA__Signing_Date__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Signing Matching Key Hash</displayNameOverride>
+            <field>NIHC__Signing_Matching_Key_Hash__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Signing Number and Date</displayNameOverride>
+            <field>NIBA__Signing_Number__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Split From</displayNameOverride>
+            <field>NIBA__Splitted_From__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Syndicate Account</displayNameOverride>
+            <field>NIBA__Syndicate_Account__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>System Remarks</displayNameOverride>
+            <field>NIBA__System_Remarks__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>The Reconcilation date</displayNameOverride>
+            <field>NIBA__The_Reconcilation_date__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Transaction Date</displayNameOverride>
+            <field>NIBA__Transaction_Date__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Type of Query</displayNameOverride>
+            <field>NIBA__Type_of_Query__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Underwriter Reference</displayNameOverride>
+            <field>NIBA__Underwriter_Reference__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Unique Market Reference</displayNameOverride>
+            <field>Novidea_Vanilla_Unique_Market_Reference__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Unique Market Reference</displayNameOverride>
+            <field>NIHC__Unique_Market_Reference__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>UniqueRuleID</displayNameOverride>
+            <field>UniqueRuleID__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Unrealised Brokerage In Orig CCY</displayNameOverride>
+            <field>NIBA__Unrealised_Brokerage_Orig_Cur__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Unrealised Brokerage In Original CCY</displayNameOverride>
+            <field>NIBA__Unrealised_Brokerage_In_Original_CCY__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Unrealised Brokerage In Settl. CCY</displayNameOverride>
+            <field>NIBA__Unrealised_Brokerage_In_Settl_CCY__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Unrealised Brokerage In Settl CCY</displayNameOverride>
+            <field>NIBA__Unrealised_Brokerage_Settl_Cur__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Voucher Number</displayNameOverride>
+            <field>Voucher_Number__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Warranty</displayNameOverride>
+            <field>NIBA__Warranty__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Was Calculated In The Trial Balance</displayNameOverride>
+            <field>NIBA__Was_Calculated_In_The_Trial_Balance__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Account Reference</displayNameOverride>
+            <field>Account_Reference__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>Legal Entity Branch</displayNameOverride>
+            <field>Legal_Entity_Branch__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <displayNameOverride>CMC Balance</displayNameOverride>
+            <field>CMC_Balance__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>NIBA__Policy_Effective_Date__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Days_from_Due__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Sharing_Criteria__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>Legal_Entities__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <masterLabel>Postings</masterLabel>
+    </sections>
+    <sections>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>NIBA__Account__c.Name</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>NIBA__Account__c.NIBA__Accounting_Code__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>false</checkedByDefault>
+            <field>NIBA__Account__c.NIBA__Account_Type__c</field>
+            <table>NIBA__Posting__c</table>
+        </columns>
+        <masterLabel>Account</masterLabel>
+    </sections>
+</ReportType>

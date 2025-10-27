@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <article>None</article>
+        <plural>false</plural>
+        <value><!-- Inbound Document --></value>
+    </caseValues>
+    <caseValues>
+        <article>Definite</article>
+        <plural>false</plural>
+        <value><!-- הInbound Document --></value>
+    </caseValues>
+    <caseValues>
+        <article>None</article>
+        <plural>true</plural>
+        <value><!-- Inbound Document --></value>
+    </caseValues>
+    <caseValues>
+        <article>Definite</article>
+        <plural>true</plural>
+        <value><!-- הInbound Document --></value>
+    </caseValues>
+    <fieldSets>
+        <label><!-- Filing Field Set --></label>
+        <name>Filing_Field_Set</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- HeaderField --></label>
+        <name>HeaderField</name>
+    </fieldSets>
+    <gender><!-- Masculine --></gender>
+    <nameFieldLabel><!-- Document Name --></nameFieldLabel>
+</CustomObjectTranslation>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Instalment</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Instalments</value>
+    </caseValues>
+    <layouts>
+        <layout>Receipt_Non_Package</layout>
+        <sections>
+            <label><!-- Adjustment --></label>
+            <section>Adjustment</section>
+        </sections>
+        <sections>
+            <label><!-- Cancellation --></label>
+            <section>Cancellation</section>
+        </sections>
+        <sections>
+            <label><!-- Commission --></label>
+            <section>Commission</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Dates --></label>
+            <section>Dates</section>
+        </sections>
+        <sections>
+            <label><!-- Deduction --></label>
+            <section>Deduction</section>
+        </sections>
+        <sections>
+            <label><!-- Premium --></label>
+            <section>Premium</section>
+        </sections>
+    </layouts>
+    <quickActions>
+        <label><!-- Update Instalment for Posting --></label>
+        <name>Update_Instalment_for_Posting</name>
+    </quickActions>
+    <startsWith>Consonant</startsWith>
+    <webLinks>
+        <label><!-- Query_Instalment --></label>
+        <name>Query_Instalment</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Query_Selected --></label>
+        <name>Query_Selected</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Remove_Instalment_from_Bdx --></label>
+        <name>Remove_Instalment_from_Bdx</name>
+    </webLinks>
+</CustomObjectTranslation>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help>Describe la condición del negocio, es decir, activo, cerrado, etc.</help>
+    <label><!-- Status --></label>
+    <name>Novidea_HPC__Status__c</name>
+    <picklistValues>
+        <masterLabel>Active</masterLabel>
+        <translation>Activo</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Archived</masterLabel>
+        <translation><!-- Archived --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Closed</masterLabel>
+        <translation>Cerrado</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Due Diligence Rejected</masterLabel>
+        <translation><!-- Due Diligence Rejected --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lapsed</masterLabel>
+        <translation><!-- Lapsed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New</masterLabel>
+        <translation><!-- New --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Prohibited</masterLabel>
+        <translation><!-- Prohibited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Run off</masterLabel>
+        <translation><!-- Run off --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Temporary Lapsed</masterLabel>
+        <translation><!-- Temporary Lapsed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Temporary approval</masterLabel>
+        <translation><!-- Temporary approval --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

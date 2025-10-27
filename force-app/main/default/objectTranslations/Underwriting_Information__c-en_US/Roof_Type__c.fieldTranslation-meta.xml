@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Roof Type --></label>
+    <name>Roof_Type__c</name>
+    <picklistValues>
+        <masterLabel>Asphalt Shingles</masterLabel>
+        <translation><!-- Asphalt Shingles --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Metal</masterLabel>
+        <translation><!-- Metal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Slate</masterLabel>
+        <translation><!-- Slate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tile</masterLabel>
+        <translation><!-- Tile --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

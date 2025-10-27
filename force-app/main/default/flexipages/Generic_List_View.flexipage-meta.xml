@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FlexiPage xmlns="http://soap.sforce.com/2006/04/metadata">
+    <flexiPageRegions>
+        <itemInstances>
+            <componentInstance>
+                <componentName>NBU:businessQueryCreationModal</componentName>
+                <identifier>NBU_businessQueryCreationModal</identifier>
+            </componentInstance>
+        </itemInstances>
+        <itemInstances>
+            <componentInstance>
+                <componentInstanceProperties>
+                    <name>buttonsGroupFormTemplateId</name>
+                    <value>listViewButtonsGroup</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>filtersFormTemplateId</name>
+                    <value>listViewFiltersForm</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>groupCategory</name>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>listViewTableFormTemplateId</name>
+                    <value>listViewTable</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>objectName</name>
+                    <value>Account</value>
+                </componentInstanceProperties>
+                <componentName>NOVU:listViewGeneric</componentName>
+                <identifier>NOVU_listViewGeneric</identifier>
+            </componentInstance>
+        </itemInstances>
+        <name>main</name>
+        <type>Region</type>
+    </flexiPageRegions>
+    <masterLabel>Generic List View</masterLabel>
+    <template>
+        <name>flexipage:defaultAppHomeTemplate</name>
+    </template>
+    <type>AppPage</type>
+</FlexiPage>

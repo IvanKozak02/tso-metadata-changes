@@ -1,0 +1,192 @@
+<template>
+    <div class="slds-card">
+        <div class="slds-card__header slds-grid">
+            <header class="slds-media slds-media_center slds-has-flexi-truncate">
+                <div class="slds-media__figure">
+                    <lightning-icon icon-name={componentIcon} alternative-text={componentTitle} title={componentTitle}></lightning-icon>
+                </div>
+                <div class="slds-media__body">
+                    <h2 class="slds-card__header-title">
+                        <span>{componentTitle}</span>
+                    </h2>
+                </div>
+            </header>
+        </div>
+
+        <div class="slds-card__body slds-card__body_inner">
+            <template if:true={isLoading}>
+                <lightning-spinner alternative-text="Loading" size="medium"></lightning-spinner>
+            </template>
+
+            <template if:true={error}>
+                <div class="slds-notify slds-notify_toast slds-theme_error" role="alert">
+                    <span class="slds-assistive-text">Error</span>
+                    <div class="slds-notify__content">
+                        <h2 class="slds-text-heading_small">Error loading data: {error.body.message}</h2>
+                    </div>
+                </div>
+            </template>
+
+            <template if:true={hasValidationErrors}>
+                <div class="slds-notify slds-notify_alert slds-theme_warning" role="alert">
+                    <span class="slds-assistive-text">Warning</span>
+                    <div class="slds-notify__content">
+                        <h2 class="slds-text-heading_small">Please complete all required fields before saving.</h2>
+                    </div>
+                </div>
+            </template>
+
+            <!-- Main Accordion Container -->
+            <lightning-accordion allow-multiple-sections-open>
+                
+                <!-- Dynamic Sections -->
+                <template for:each={sectionsWithCounts} for:item="section">
+                    <lightning-accordion-section 
+                        key={section.name}
+                        name={section.name} 
+                        label={section.label}
+                        class="custom-accordion-section">
+                        
+                        <div class="slds-grid slds-wrap slds-gutters">
+                            <div class="slds-col slds-size_12-of-12">
+                                
+                                <!-- Add Button -->
+                                <template if:true={section.allowAdd}>
+                                    <div class="slds-m-bottom_small add-button-container">
+                                        <lightning-button 
+                                            variant="neutral" 
+                                            label={section.addLabel}
+                                            icon-name="utility:add"
+                                            onclick={handleAddItem}
+                                            data-section={section.name}
+                                            class="slds-m-bottom_small">
+                                        </lightning-button>
+                                    </div>
+                                </template>
+
+                                <!-- Items List -->
+                                <template if:true={data}>
+                                    <template for:each={section.items} for:item="item" for:index="itemIndex">
+                                        <div key={item.recordIdForValidation} class="slds-box slds-m-bottom_medium">
+                                            
+                                            <!-- Item Header -->
+                                            <div class="slds-grid slds-grid_align-spread slds-m-bottom_small">
+                                                <h3 class="slds-text-heading_small">{item.displayName}</h3>
+                                                <template if:true={section.allowDelete}>
+                                                    <lightning-button-icon 
+                                                        icon-name="utility:delete" 
+                                                        variant="bare" 
+                                                        alternative-text="Delete"
+                                                        title="Delete"
+                                                        onclick={handleDeleteItem}
+                                                        data-section={section.name}
+                                                        data-item-id={item.recordIdForValidation}
+                                                        class="delete-icon">
+                                                    </lightning-button-icon>
+                                                </template>
+                                            </div>
+
+                                            <!-- Dynamic Fields Container -->
+                                            <div class="dynamic-fields-container">
+                                                <!-- This will be populated by child components -->
+                                                <slot name="item-fields" 
+                                                      data-section={section.name}
+                                                      data-item={item}
+                                                      data-index={itemIndex}>
+                                                </slot>
+                                            </div>
+
+                                        <!-- Child Sections -->
+                                        <template if:true={item.childSections}>
+                                            <template for:each={item.childSections} for:item="childSection">
+                                                <div key={childSection.name} class="slds-m-top_medium">
+                                                    
+                                                    <!-- Child Section Header -->
+                                                    <div class="slds-grid slds-grid_align-spread slds-m-bottom_small">
+                                                        <h4 class="slds-text-heading_small">
+                                                            {childSection.label}
+                                                        </h4>
+                                                            <template if:true={childSection.allowAdd}>
+                                                                <lightning-button 
+                                                                    variant="neutral" 
+                                                                    label={childSection.addLabel}
+                                                                    icon-name="utility:add"
+                                                                    size="small"
+                                                                    onclick={handleAddItem}
+                                                                    data-section={childSection.name}
+                                                                    data-parent-id={item.recordIdForValidation}>
+                                                                </lightning-button>
+                                                            </template>
+                                                        </div>
+
+                                                    <!-- Child Items -->
+                                                    <template if:true={childSection.items}>
+                                                        <template for:each={childSection.items} for:item="childItem" for:index="childIndex">
+                                                                <div key={childItem.recordIdForValidation} class="slds-box slds-m-bottom_small child-item">
+                                                                    
+                                                                    <!-- Child Item Header -->
+                                                                    <div class="slds-grid slds-grid_align-spread slds-m-bottom_small">
+                                                                        <h5 class="slds-text-body_regular">{childItem.displayName}</h5>
+                                                                        <template if:true={childSection.allowDelete}>
+                                                                            <lightning-button-icon 
+                                                                                icon-name="utility:delete" 
+                                                                                variant="bare" 
+                                                                                alternative-text="Delete"
+                                                                                title="Delete"
+                                                                                size="small"
+                                                                                onclick={handleDeleteItem}
+                                                                                data-section={childSection.name}
+                                                                                data-item-id={childItem.recordIdForValidation}
+                                                                                data-parent-id={item.recordIdForValidation}
+                                                                                class="delete-icon">
+                                                                            </lightning-button-icon>
+                                                                        </template>
+                                                                    </div>
+
+                                                                    <!-- Dynamic Child Fields Container -->
+                                                                    <div class="dynamic-child-fields-container">
+                                                                        <slot name="child-item-fields" 
+                                                                              data-section={childSection.name}
+                                                                              data-item={childItem}
+                                                                              data-index={childIndex}
+                                                                              data-parent={item}>
+                                                                        </slot>
+                                                                    </div>
+                                                                </div>
+                                                            </template>
+                                                        </template>
+                                                    </div>
+                                                </template>
+                                            </template>
+                                        </div>
+                                    </template>
+                                </template>
+                            </div>
+                        </div>
+                    </lightning-accordion-section>
+                </template>
+            </lightning-accordion>
+        </div>
+        
+        <!-- Action Buttons at Bottom -->
+        <div class="slds-card__footer">
+            <div class="slds-align_absolute-center">
+                <lightning-button 
+                    variant="neutral" 
+                    label="Cancel" 
+                    title="Cancel Changes"
+                    onclick={handleCancel}
+                    class="slds-m-right_small"
+                    disabled={isLoading}>
+                </lightning-button>
+                <lightning-button 
+                    variant="brand" 
+                    label="Save All Changes" 
+                    title="Save All Changes"
+                    onclick={handleSave}
+                    disabled={isLoading}>
+                </lightning-button>
+            </div>
+        </div>
+    </div>
+</template>

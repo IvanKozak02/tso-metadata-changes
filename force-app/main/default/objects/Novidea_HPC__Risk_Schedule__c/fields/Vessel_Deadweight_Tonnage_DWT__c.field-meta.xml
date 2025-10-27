@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Vessel_Deadweight_Tonnage_DWT__c</fullName>
+    <description>The Deadweight tonnage of the insured vessel. Deadweight Tonnage is a measure of how much weight a ship can carry. It is the sum of the weights of cargo, fuel, fresh water, ballast water, provisions, passengers, and crew.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>The Deadweight tonnage of the insured vessel. Deadweight Tonnage is a measure of how much weight a ship can carry. It is the sum of the weights of cargo, fuel, fresh water, ballast water, provisions, passengers, and crew.</inlineHelpText>
+    <label>Vessel Deadweight Tonnage (DWT)</label>
+    <precision>16</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

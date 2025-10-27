@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Policies_to_Renew_to_Policy_Stage</fullName>
+    <booleanFilter>(1 OR 2) AND 3 AND 4 AND 5 AND 6</booleanFilter>
+    <columns>NAME</columns>
+    <columns>Novidea_HPC__Risk_Reference__c</columns>
+    <columns>Novidea_HPC__Expiration_Date__c</columns>
+    <columns>OWNER.ALIAS</columns>
+    <columns>Novidea_HPC__Renewal_Type__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Novidea_HPC__Type__c</field>
+        <operation>equals</operation>
+        <value>Multi Section</value>
+    </filters>
+    <filters>
+        <field>Novidea_HPC__Type__c</field>
+        <operation>equals</operation>
+        <value>Declaration Multi Section</value>
+    </filters>
+    <filters>
+        <field>Novidea_HPC__Policy_Status__c</field>
+        <operation>equals</operation>
+        <value>Signed-down</value>
+    </filters>
+    <filters>
+        <field>Novidea_HPC__Renewed__c</field>
+        <operation>equals</operation>
+        <value>0</value>
+    </filters>
+    <filters>
+        <field>Novidea_HPC__Renewal_Type__c</field>
+        <operation>equals</operation>
+        <value>Policy</value>
+    </filters>
+    <filters>
+        <field>Novidea_HPC__Expiration_Date__c</field>
+        <operation>lessOrEqual</operation>
+        <value>NEXT_90_DAYS</value>
+    </filters>
+    <label>Policies to Renew to Policy Stage</label>
+</ListView>

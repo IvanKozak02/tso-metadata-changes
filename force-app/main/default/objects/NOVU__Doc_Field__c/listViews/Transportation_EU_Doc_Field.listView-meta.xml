@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Transportation_EU_Doc_Field</fullName>
+    <filterScope>Queue</filterScope>
+    <label>Transportation (EU)</label>
+    <queue>Transportation_EU</queue>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

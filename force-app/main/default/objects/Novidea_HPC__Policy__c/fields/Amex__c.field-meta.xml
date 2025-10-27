@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Amex__c</fullName>
+    <label>Amex</label>
+    <summarizedField>Novidea_HPC__Collection__c.Amex__c</summarizedField>
+    <summaryForeignKey>Novidea_HPC__Collection__c.Novidea_HPC__Policy__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

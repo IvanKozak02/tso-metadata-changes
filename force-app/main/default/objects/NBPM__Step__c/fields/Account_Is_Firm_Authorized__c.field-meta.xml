@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account_Is_Firm_Authorized__c</fullName>
+    <description>HIBL-3820</description>
+    <inlineHelpText>Represents &apos;Is firm authorised to hold client money?&apos; on Account.</inlineHelpText>
+    <label>Account Is Firm Authorized?</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>Custom_Choice</valueSetName>
+    </valueSet>
+</CustomField>

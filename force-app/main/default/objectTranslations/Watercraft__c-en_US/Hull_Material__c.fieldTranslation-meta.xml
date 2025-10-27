@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Hull Material --></label>
+    <name>Hull_Material__c</name>
+    <picklistValues>
+        <masterLabel>Fiberglass</masterLabel>
+        <translation><!-- Fiberglass --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Metal</masterLabel>
+        <translation><!-- Metal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wood</masterLabel>
+        <translation><!-- Wood --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

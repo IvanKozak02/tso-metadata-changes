@@ -1,0 +1,855 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomLabels xmlns="http://soap.sforce.com/2006/04/metadata">
+    <labels>
+        <fullName>Account_Has_No_Active_Legal_Entities_Validation_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Account Has No Active Legal Entities Validation Error</shortDescription>
+        <value>Validation Failed: Account has no active Legal Entities. Please ensure at least one active Legal Entity is associated with this Account before proceeding</value>
+    </labels>
+    <labels>
+        <fullName>Bordereau_Report_Was_Finalised</fullName>
+        <categories>CRMA Tableau Bordeareaux</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Bordereau Report Was Finalised</shortDescription>
+        <value>The bordereau report was already finalised</value>
+    </labels>
+    <labels>
+        <fullName>Bordereau_Report_Was_Ran_Already</fullName>
+        <categories>CRMA Tableau Bordeareaux</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Bordereau Report Was Ran Already</shortDescription>
+        <value>Bordereau report is being finalised already</value>
+    </labels>
+    <labels>
+        <fullName>Brokerage_Only</fullName>
+        <categories>RuleCategory</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Brokerage_Only</shortDescription>
+        <value>a0sPv000001WceJIAS</value>
+    </labels>
+    <labels>
+        <fullName>CABulkAPIforSync</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CABulkAPIforSync</shortDescription>
+        <value>/api/compliance/v2/sanctions/bulk/certificate</value>
+    </labels>
+    <labels>
+        <fullName>CACertificateURL</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CACertificateURL</shortDescription>
+        <value>https://hibl--c.visualforce.com/apex/CACertificateLinkPage?sid=</value>
+    </labels>
+    <labels>
+        <fullName>CADisclaimerMessage</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CADisclaimerMessage</shortDescription>
+        <value>Please navigate to the Due Diligence tab to view the screening results and submit the account for approval or Enhanced screening if required.</value>
+    </labels>
+    <labels>
+        <fullName>CADisclaimerMessageforHighRisk</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CADisclaimerMessageforHighRisk</shortDescription>
+        <value>Please navigate to the Due Diligence tab to view the screening results.
+Please note this account is in a High Risk Territory and Enhanced screening is required.</value>
+    </labels>
+    <labels>
+        <fullName>CAErrorMessage</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CAErrorMessage</shortDescription>
+        <value>Screening unsuccessful. Please click on the &quot;ComplyAdvantage Check&quot; button for re-screening.</value>
+    </labels>
+    <labels>
+        <fullName>CAMessageforFailedRecords_Individual</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CAMessageforFailedRecords_Individual</shortDescription>
+        <value>Screening is unsuccessful for some of the records. Please click on ComplyAdvantage check button to initiate the rescreening for the failed records.</value>
+    </labels>
+    <labels>
+        <fullName>CAMessageonBrokerReview</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CAMessageonBrokerReview</shortDescription>
+        <value>Failed to save the record. Please check after sometime.</value>
+    </labels>
+    <labels>
+        <fullName>CAMessageonCombinedStatus_Individual</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CAMessageonCombinedStatus_Individual</shortDescription>
+        <value>There are records selected already in progress for screening, Please refresh after sometime for results.</value>
+    </labels>
+    <labels>
+        <fullName>CAMessageonEntitySize_Claims</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CAMessageonEntitySize_Claims</shortDescription>
+        <value>Please select at least one entity for Screening purpose.</value>
+    </labels>
+    <labels>
+        <fullName>CAMessageonExceptions</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CAMessageonExceptions</shortDescription>
+        <value>Screening process has failed, please screen the entity again.</value>
+    </labels>
+    <labels>
+        <fullName>CAMessageonFailedEntities</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CAMessageonFailedEntities</shortDescription>
+        <value>Rescreening process got failed.</value>
+    </labels>
+    <labels>
+        <fullName>CAMessageonFailedScreening_Individual</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CAMessageonFailedScreening_Individual</shortDescription>
+        <value>Screening process got failed.</value>
+    </labels>
+    <labels>
+        <fullName>CAMessageonFirstProcessing_Individual</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CAMessageonFirstProcessing_Individual</shortDescription>
+        <value>Screening is in progress, please refresh after sometime for results.</value>
+    </labels>
+    <labels>
+        <fullName>CAMessageonFirstTimeScreening_Individual</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CAMessageonFirstTimeScreening_Individual</shortDescription>
+        <value>Screening process completed successfully</value>
+    </labels>
+    <labels>
+        <fullName>CAMessageonProcessingStatus_Individual</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CAMessageonProcessingStatus_Individual</shortDescription>
+        <value>Screening is under processing, please refresh after sometime for results.</value>
+    </labels>
+    <labels>
+        <fullName>CAMessageonSuccessfulEntities</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CAMessageonSuccessfulEntities</shortDescription>
+        <value>Rescreening process completed successfully.</value>
+    </labels>
+    <labels>
+        <fullName>CANavigationURL</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CANavigationURL</shortDescription>
+        <value>https://app.eu.complyadvantage.com/app/case-management/search/</value>
+    </labels>
+    <labels>
+        <fullName>CAUploadFileErrorMessage</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CAUploadFileErrorMessage</shortDescription>
+        <value>File Upload Unsuccessful, please try again</value>
+    </labels>
+    <labels>
+        <fullName>CA_Application_Name</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CA Application Name</shortDescription>
+        <value>Broking Platform HIBL</value>
+    </labels>
+    <labels>
+        <fullName>CA_Bulk_Endpoint_for_Records</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CA Bulk Endpoint for Records</shortDescription>
+        <value>/api/compliance/v2/sanctions/async/bulk/processed/</value>
+    </labels>
+    <labels>
+        <fullName>CA_Endpoint_for_Bulk_Screening</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CA Endpoint for Bulk Screening</shortDescription>
+        <value>/api/compliance/v2/sanctions/async/bulk/certificate</value>
+    </labels>
+    <labels>
+        <fullName>CA_Endpoint_for_Certificate1</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CA Endpoint for Certificate1</shortDescription>
+        <value>/api/dms/v1/documents?</value>
+    </labels>
+    <labels>
+        <fullName>CA_Endpoint_for_Certificate2</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CA Endpoint for Certificate2</shortDescription>
+        <value>/api/compliance/v2/sanctions/certificate/</value>
+    </labels>
+    <labels>
+        <fullName>CA_Endpoint_for_Comments</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CA Endpoint for Comments</shortDescription>
+        <value>/api/compliance/v2/sanctions/comments/</value>
+    </labels>
+    <labels>
+        <fullName>CA_Endpoint_for_Company_Screening</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CA Endpoint for Company Screening</shortDescription>
+        <value>/api/compliance/v2/sanctions/company/certificate/</value>
+    </labels>
+    <labels>
+        <fullName>CRMA_Data_Connector_Id</fullName>
+        <categories>CRMA Tableau Bordeareaux</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CRMA Data Connector Id</shortDescription>
+        <value>0ItQH0000001Egr0AE</value>
+    </labels>
+    <labels>
+        <fullName>CRMA_Refresh_Button_Label</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CRMA_Refresh_Button_Label</shortDescription>
+        <value>Run CRMA Refresh Data</value>
+    </labels>
+    <labels>
+        <fullName>Cancel</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Cancel</shortDescription>
+        <value>Cancel</value>
+    </labels>
+    <labels>
+        <fullName>Client_Based_Posting_Policy_Insures</fullName>
+        <categories>RuleCategory</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Client Based Posting Policy Insures</shortDescription>
+        <value>RCCSPPI</value>
+    </labels>
+    <labels>
+        <fullName>Client_Based_Posting_Single_Insurer</fullName>
+        <categories>RuleCategory</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Client_Based_Posting_Single_Insurer</shortDescription>
+        <value>RCCSPSI</value>
+    </labels>
+    <labels>
+        <fullName>Client_Based_Postings_DTI</fullName>
+        <categories>RuleCategory</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Client Based Postings DTI</shortDescription>
+        <value>RCPBBDTIC</value>
+    </labels>
+    <labels>
+        <fullName>Client_Based_Postings_DTI_Brokerage</fullName>
+        <categories>RuleCategory</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Client Based Postings DTI Brokerage</shortDescription>
+        <value>RCPBB</value>
+    </labels>
+    <labels>
+        <fullName>Client_Based_Postings_DTI_Brokerage_Fee</fullName>
+        <categories>RuleCategory</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Client Based Postings DTI Brokerage Fee</shortDescription>
+        <value>RCPBB</value>
+    </labels>
+    <labels>
+        <fullName>Client_Based_Postings_DTI_Profit_Commission</fullName>
+        <categories>RuleCategory</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Client Based Postings DTI Profit Commission</shortDescription>
+        <value>a1h250000021wGWAAY</value>
+    </labels>
+    <labels>
+        <fullName>Client_Based_Postings_DTI_TP_Fee_Insurer</fullName>
+        <categories>RuleCategory</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Client Based Postings DTI TP Fee Insurer</shortDescription>
+        <value>a1h250000021wGWAAY</value>
+    </labels>
+    <labels>
+        <fullName>Client_Based_Postings_DTI_TP_Fee_Policy</fullName>
+        <categories>RuleCategory</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Client Based Postings DTI TP Fee Policy</shortDescription>
+        <value>RCPBB</value>
+    </labels>
+    <labels>
+        <fullName>Client_Based_Postings_Office</fullName>
+        <categories>RuleCategory</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Client Based Postings Office</shortDescription>
+        <value>RCPBBC</value>
+    </labels>
+    <labels>
+        <fullName>Client_Based_Postings_Office_Brokerage</fullName>
+        <categories>RuleCategory</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Client Based Postings Office Brokerage</shortDescription>
+        <value>RCBO</value>
+    </labels>
+    <labels>
+        <fullName>Client_Based_Postings_Office_Brokerage_Fee</fullName>
+        <categories>RuleCategory</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Client Based Postings Office Brokerage Fee</shortDescription>
+        <value>RCFO</value>
+    </labels>
+    <labels>
+        <fullName>Client_Based_Postings_Office_Insurer_Fee</fullName>
+        <categories>RuleCategory</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Client Based Postings Office Insurer Fee</shortDescription>
+        <value>RCPBB</value>
+    </labels>
+    <labels>
+        <fullName>Client_Based_Postings_Office_Profit_Commission</fullName>
+        <categories>RuleCategory</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Client Based Postings Office Profit Commission</shortDescription>
+        <value>RCPCC</value>
+    </labels>
+    <labels>
+        <fullName>Client_Based_Postings_Office_TP_Fee_Insurer</fullName>
+        <categories>RuleCategory</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Client Based Postings Office TP Fee Insurer</shortDescription>
+        <value>RCFTPFSI</value>
+    </labels>
+    <labels>
+        <fullName>Client_Based_Postings_Office_TP_Fee_Policy</fullName>
+        <categories>RuleCategory</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Client Based Postings Office TP Fee Policy</shortDescription>
+        <value>RCFTPFPI</value>
+    </labels>
+    <labels>
+        <fullName>Data_Connector_Running</fullName>
+        <categories>CRMA Tableau Bordeareaux</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Data Connector Running</shortDescription>
+        <value>Data connector refresh running</value>
+    </labels>
+    <labels>
+        <fullName>Deductions</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Deductions</shortDescription>
+        <value>Deprecated</value>
+    </labels>
+    <labels>
+        <fullName>Default_Subjectivity_Type_of_Required_to_Bind</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Default Subjectivity Type of Required to Bind</shortDescription>
+        <value>a3CPv000005EbG9MAK</value>
+    </labels>
+    <labels>
+        <fullName>Endorsement_Status_Bound</fullName>
+        <categories>Endorsement Status Update</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Endorsement Status Bound</shortDescription>
+        <value>Endorsement was successfully Bound</value>
+    </labels>
+    <labels>
+        <fullName>Endorsement_Status_Draft</fullName>
+        <categories>Endorsement Status Update</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Endorsement Status Draft</shortDescription>
+        <value>Endorsement Status was successfully updated to Draft</value>
+    </labels>
+    <labels>
+        <fullName>Endorsement_Status_Quote_Sent_to_Client</fullName>
+        <categories>Endorsement Status Update</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Endorsement Status Quote Sent to Client</shortDescription>
+        <value>Endorsement Status was successfully updated to Quote Sent to Client</value>
+    </labels>
+    <labels>
+        <fullName>Endorsement_Status_Response_Received</fullName>
+        <categories>Endorsement Status Update</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Endorsement Status Response Received</shortDescription>
+        <value>Endorsement Status was successfully updated to Response Received</value>
+    </labels>
+    <labels>
+        <fullName>Endorsement_Status_Undo_Bind</fullName>
+        <categories>Endorsement Status Update</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Endorsement Status Undo Bind</shortDescription>
+        <value>Endorsement was successfully Unbound</value>
+    </labels>
+    <labels>
+        <fullName>Endorsement_Status_With_Carrier</fullName>
+        <categories>Endorsement Status Update</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Endorsement Status With Carrier</shortDescription>
+        <value>Endorsement Status was successfully updated to With Carrier</value>
+    </labels>
+    <labels>
+        <fullName>Endorsement_Status_With_Client</fullName>
+        <categories>Endorsement Status Update</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Endorsement Status With Client</shortDescription>
+        <value>Endorsement Status was successfully updated to With Client</value>
+    </labels>
+    <labels>
+        <fullName>Enquiry_Status_Inactive</fullName>
+        <categories>Enquiry Status Update</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Enquiry Status Inactive</shortDescription>
+        <value>Enquiry Status was successfully updated to Inactive</value>
+    </labels>
+    <labels>
+        <fullName>Enquiry_Status_Open</fullName>
+        <categories>Enquiry Status Update</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Enquiry Status Open</shortDescription>
+        <value>Enquiry Status was successfully updated to Open</value>
+    </labels>
+    <labels>
+        <fullName>Error_Data_Connector_Id</fullName>
+        <categories>CRMA Tableau Bordeareaux</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Error Data Connector Id</shortDescription>
+        <value>Error Connector Id</value>
+    </labels>
+    <labels>
+        <fullName>Error_Message_Endorsement_Status_Bound</fullName>
+        <categories>Endorsement Status Update</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Error Message Endorsement Status Bound</shortDescription>
+        <value>When Endorsement Type is &quot;BOR Outgoing&quot;, the Broker Transferring To field must be populated.</value>
+    </labels>
+    <labels>
+        <fullName>Error_Message_Enquiry_Status_Closed</fullName>
+        <categories>Enquiry Status Update</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Error Message Enquiry Status Closed</shortDescription>
+        <value>Please fill in the following fields: Potential Revenue, Currency, Recurring Opportunity?, Expected Inception Date, Expected Expiration Date and Class of Business</value>
+    </labels>
+    <labels>
+        <fullName>Error_Retrieving_Bordereau_Data</fullName>
+        <categories>CRMA Tableau Bordeareaux</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Error Retrieving Bordereau Data</shortDescription>
+        <value>Error retrieving the bordereau data</value>
+    </labels>
+    <labels>
+        <fullName>Error_Running_Data_Connector</fullName>
+        <categories>CRMA Tableau Bordeareaux</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Error Running Data Connector</shortDescription>
+        <value>Error</value>
+    </labels>
+    <labels>
+        <fullName>Fee_Only</fullName>
+        <categories>RuleCategory</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Fee_Only</shortDescription>
+        <value>a0sPv000001WceIIAS</value>
+    </labels>
+    <labels>
+        <fullName>Filling_button_Text</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Filling_button_Text</shortDescription>
+        <value>File a document</value>
+    </labels>
+    <labels>
+        <fullName>Finalise_Bdx_Not_Available</fullName>
+        <categories>CRMA Tableau Bordeareaux</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Finalise Bdx Not Available</shortDescription>
+        <value>The finalize process is currently not available, since it is used by another person from your organization, please wait few minuets and try again.</value>
+    </labels>
+    <labels>
+        <fullName>Finalise_Premium_Bdx_Label</fullName>
+        <categories>CRMA Tableau Bordeareaux</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Log Finalise Premium Bdx</shortDescription>
+        <value>Finalise Premium Bdx</value>
+    </labels>
+    <labels>
+        <fullName>Finalise_Process_Running</fullName>
+        <categories>CRMA Tableau Bordeareaux</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Finalise Process Running</shortDescription>
+        <value>Finalise process running</value>
+    </labels>
+    <labels>
+        <fullName>Finalise_Risk_Bdx_Label</fullName>
+        <categories>CRMA Tableau Bordeareaux</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Log Finalise Risk Bdx</shortDescription>
+        <value>Finalise Risk Bdx</value>
+    </labels>
+    <labels>
+        <fullName>Finalize_Bordereaux_Button_Label</fullName>
+        <categories>CRMA Tableau Bordeareaux</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Finalize Bordereaux Button Label</shortDescription>
+        <value>Finalise Bordereau</value>
+    </labels>
+    <labels>
+        <fullName>Financial_Transaction_Postings</fullName>
+        <categories>RuleCategory</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Financial_Transaction_Postings</shortDescription>
+        <value>a0sPv000001XkoHIAS</value>
+    </labels>
+    <labels>
+        <fullName>Generate_Locally</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Generate_Locally</shortDescription>
+        <value>true</value>
+    </labels>
+    <labels>
+        <fullName>Image_File</fullName>
+        <categories>UploadPicture</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Image_File</shortDescription>
+        <value>Image File</value>
+    </labels>
+    <labels>
+        <fullName>Intermediary_Share</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Intermediary_Share</shortDescription>
+        <value>Deprecated</value>
+    </labels>
+    <labels>
+        <fullName>KYC_Validation_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>KYC Validation Error</shortDescription>
+        <value>Cannot progress: The selected Policy Version must have Compliance Policy Review Status = Compliance Approved</value>
+    </labels>
+    <labels>
+        <fullName>Local_Filing_Path</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Local_Filing_Path</shortDescription>
+        <value>c:</value>
+    </labels>
+    <labels>
+        <fullName>Local_Filing_URL</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Local_Filing_URL</shortDescription>
+        <value>https://localhost</value>
+    </labels>
+    <labels>
+        <fullName>MRC_Document_Id</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>MRC Document Id From docomotion</shortDescription>
+        <value>MRC</value>
+    </labels>
+    <labels>
+        <fullName>No_Data_Connector_Id_Defined</fullName>
+        <categories>CRMA Tableau Bordeareaux</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>No Data Connector Id Defined</shortDescription>
+        <value>No data connector id defined</value>
+    </labels>
+    <labels>
+        <fullName>No_File_Was_Choosen_Error</fullName>
+        <categories>UploadPicture</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>No_File_Was_Choosen_Error</shortDescription>
+        <value>No file was chosen</value>
+    </labels>
+    <labels>
+        <fullName>No_Instalments_Associated_With_Bordereau</fullName>
+        <categories>CRMA Tableau Bordeareaux</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>No Instalments Associated With Bordereau</shortDescription>
+        <value>This action cannot be performed because there are no installments associated with the Bordereaux.</value>
+    </labels>
+    <labels>
+        <fullName>No_Transactions_Associated_With_Bordereau</fullName>
+        <categories>CRMA Tableau Bordeareaux</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>No Transactions Associated With Bordereau</shortDescription>
+        <value>This action cannot be performed because there are no transactions associated with the Bordereaux.</value>
+    </labels>
+    <labels>
+        <fullName>Onboarding_Fully_Completed_Error_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Onboarding Fully Completed Error Message</shortDescription>
+        <value>Cannot progress to Binding process: All linked Accounts must be fully onboarded</value>
+    </labels>
+    <labels>
+        <fullName>Onboarding_Validation_Error_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Onboarding Validation Error Message</shortDescription>
+        <value>Cannot progress to Firm Order: All linked Accounts must have started Onboarding</value>
+    </labels>
+    <labels>
+        <fullName>Payment_Request_Alternative_Payee_Sanction_Validation_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Payment_Request_Alternative_Payee_Sanction_Validation_Error</shortDescription>
+        <value>Validation Error: Alternative Payee — {1} did not pass sanction validation</value>
+    </labels>
+    <labels>
+        <fullName>Payment_Request_Payee_Sanction_Validation_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Payment Request Payee Sanction Validation Error</shortDescription>
+        <value>Validation Error: Payee — {1} did not pass sanction validation.</value>
+    </labels>
+    <labels>
+        <fullName>Payment_Request_Payer_Sanction_Validation_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Payment_Request_Payer_Sanction_Validation_Error</shortDescription>
+        <value>Validation Error: Payer — {1} did not pass sanction validation</value>
+    </labels>
+    <labels>
+        <fullName>Posting_By_Broker</fullName>
+        <categories>RuleCategory</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Posting_By_Broker</shortDescription>
+        <value>a0sPv000001WceHIAS</value>
+    </labels>
+    <labels>
+        <fullName>Posting_By_Insurer</fullName>
+        <categories>RuleCategory</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Posting_By_Insurer</shortDescription>
+        <value>a0sPv000001WceKIAS</value>
+    </labels>
+    <labels>
+        <fullName>Postings_Claim_Transactions</fullName>
+        <categories>RuleCategory</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Postings_Claim_Transactions</shortDescription>
+        <value>a0sPv000001WcexIAC</value>
+    </labels>
+    <labels>
+        <fullName>Process_Is_Failed_Body</fullName>
+        <categories>CRMA process failed</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Finalise or Data Refresh Is Failed Message Body</shortDescription>
+        <value>The {0} process for bordereaux {1} has failed. Please contact the support team. You can try again once the issue is resolved.</value>
+    </labels>
+    <labels>
+        <fullName>Process_Is_Failed_Title</fullName>
+        <categories>CRMA process failed</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Finalize or Data Refresh Is Failed Message Title</shortDescription>
+        <value>{0} process has failed</value>
+    </labels>
+    <labels>
+        <fullName>Process_Not_Available</fullName>
+        <categories>CRMA Tableau Bordeareaux</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Finalise Bdx Not Available</shortDescription>
+        <value>The process is currently not available, since it is used by another person from your organization, please wait few minuets and try again.</value>
+    </labels>
+    <labels>
+        <fullName>Profit_Commission</fullName>
+        <categories>RuleCategory</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Profit_Commission</shortDescription>
+        <value>a0sPv000001WceMIAS</value>
+    </labels>
+    <labels>
+        <fullName>Sanction_Validation_Error_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sanction Validation Error Message</shortDescription>
+        <value>Validation Failed: Account must have Sanction Status = Green or Compliance Approved before progressing</value>
+    </labels>
+    <labels>
+        <fullName>Sub_Client_Postings_DTI</fullName>
+        <categories>RuleCategory</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sub Client Based Postings DTI</shortDescription>
+        <value>PSCPSCSUB</value>
+    </labels>
+    <labels>
+        <fullName>Success_Running_Data_Connector</fullName>
+        <categories>CRMA Tableau Bordeareaux</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Success Running Data Connector</shortDescription>
+        <value>Success</value>
+    </labels>
+    <labels>
+        <fullName>Successfully_Generated_the_MRC</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Successfully Generated the MRC</shortDescription>
+        <value>Successfully Generated the MRC</value>
+    </labels>
+    <labels>
+        <fullName>Tableau_Run_Data_Connector_Button_Label</fullName>
+        <categories>CRMA Tableau Bordeareaux</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Tableau Run Data Connector Button Label</shortDescription>
+        <value>Bordereau Data Refresh</value>
+    </labels>
+    <labels>
+        <fullName>UWR_Based_Postings_DTI</fullName>
+        <categories>RuleCategory</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>UWR Based Postings DTI</shortDescription>
+        <value>RCPBBDTIU</value>
+    </labels>
+    <labels>
+        <fullName>UWR_Based_Postings_DTI_Profit_Commission</fullName>
+        <categories>RuleCategory</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>UWR Based Postings DTI Profit Commission</shortDescription>
+        <value>a1h250000021wGWAAY</value>
+    </labels>
+    <labels>
+        <fullName>UWR_Based_Postings_Office</fullName>
+        <categories>RuleCategory</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>UWR Based Postings Office</shortDescription>
+        <value>RCPBB</value>
+    </labels>
+    <labels>
+        <fullName>UWR_Based_Postings_Office_Profit_Commission</fullName>
+        <categories>RuleCategory</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>UWR Based Postings Office Profit Commission</shortDescription>
+        <value>RCPC</value>
+    </labels>
+    <labels>
+        <fullName>UWR_Based_Postings_Office_TP_Fee_Insurer</fullName>
+        <categories>RuleCategory</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>UWR Based Postings Office TP Fee Insurer</shortDescription>
+        <value>RCFTPFSIU</value>
+    </labels>
+    <labels>
+        <fullName>UWR_Based_Postings_Office_TP_Fee_Policy</fullName>
+        <categories>RuleCategory</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>UWR Based Postings Office TP Fee Policy</shortDescription>
+        <value>RCPBB</value>
+    </labels>
+    <labels>
+        <fullName>Undo_Finalise_Premium_Bdx_Label</fullName>
+        <categories>CRMA Tableau Bordeareaux</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Log Undo Finalise Premium Bdx</shortDescription>
+        <value>Undo Finalise Premium Bdx</value>
+    </labels>
+    <labels>
+        <fullName>Undo_Finalise_Risk_Bdx_Label</fullName>
+        <categories>CRMA Tableau Bordeareaux</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Log Undo Finalise Risk Bdx</shortDescription>
+        <value>Undo Finalise Risk Bdx</value>
+    </labels>
+    <labels>
+        <fullName>Undo_Finalize_Bordereaux_Button_Label</fullName>
+        <categories>CRMA Tableau Bordeareaux</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Undo Finalize Bordereaux Button Label</shortDescription>
+        <value>Undo Finalise Bordereau</value>
+    </labels>
+    <labels>
+        <fullName>Unfinalise_Process_Running</fullName>
+        <categories>CRMA Tableau Bordeareaux</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Unfinalise Process Running</shortDescription>
+        <value>Unfinalise process running</value>
+    </labels>
+    <labels>
+        <fullName>Upload</fullName>
+        <categories>UploadPicture</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Upload</shortDescription>
+        <value>Upload</value>
+    </labels>
+    <labels>
+        <fullName>dummy</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>dummy</shortDescription>
+        <value>dummy</value>
+    </labels>
+</CustomLabels>

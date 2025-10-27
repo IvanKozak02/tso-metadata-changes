@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CA_Fuzziness_Mapping__c</fullName>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>CA Fuzziness Mapping</label>
+    <referenceTo>CA_Fuzziness_Mapping__mdt</referenceTo>
+    <relationshipLabel>Country Code Mappings</relationshipLabel>
+    <relationshipName>Country_Code_Mappings</relationshipName>
+    <required>false</required>
+    <type>MetadataRelationship</type>
+    <unique>false</unique>
+</CustomField>

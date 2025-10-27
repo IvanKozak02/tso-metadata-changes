@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Commercial - Large Risk</fullName>
+        <default>false</default>
+        <label>Commercial - Large Risk</label>
+    </customValue>
+    <customValue>
+        <fullName>Commercial - Micro-enterprise</fullName>
+        <default>false</default>
+        <label>Commercial - Micro-enterprise</label>
+    </customValue>
+    <customValue>
+        <fullName>Commercial - Other</fullName>
+        <default>false</default>
+        <label>Commercial - Other</label>
+    </customValue>
+    <customValue>
+        <fullName>Commercial - Small Business</fullName>
+        <default>false</default>
+        <label>Commercial - Small Business</label>
+    </customValue>
+    <customValue>
+        <fullName>Individual / Personal</fullName>
+        <default>false</default>
+        <label>Individual / Personal</label>
+    </customValue>
+    <customValue>
+        <fullName>Master Policy / Group Scheme</fullName>
+        <default>false</default>
+        <label>Master Policy / Group Scheme</label>
+    </customValue>
+    <customValue>
+        <fullName>Reinsurance</fullName>
+        <default>false</default>
+        <label>Reinsurance</label>
+    </customValue>
+    <description>f-PBI46085-HIBLADO-140-HIBL-161-HIBL-520-Create_new_fields_on_Account_object</description>
+    <masterLabel>Lloyd&apos;s Classification</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account_Risk_Warning_Quotation__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>f-PBI66716-HIBLADO-464-HIBL-833-S_T_Feedback__Warning_on_qualification_status_to_apply_for_all_account_types</description>
+    <label>Account Risk Warning</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

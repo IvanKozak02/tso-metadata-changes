@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Pending_Approval</fullName>
+    <columns>NAME</columns>
+    <columns>Novidea_HPC__Settlement_Currency__c</columns>
+    <columns>Novidea_HPC__Settlement_Payment__c</columns>
+    <columns>Novidea_HPC__Record_Group__c</columns>
+    <columns>Novidea_HPC__Status__c</columns>
+    <columns>CREATED_DATE</columns>
+    <columns>Novidea_HPC__Payer_Bank_Account__c</columns>
+    <columns>Novidea_HPC__Payee_Bank_Account__c</columns>
+    <columns>Novidea_HPC__Payer__c</columns>
+    <columns>Novidea_HPC__Payee__c</columns>
+    <columns>CREATEDBY_USER</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Novidea_HPC__Status__c</field>
+        <operation>equals</operation>
+        <value>Pending</value>
+    </filters>
+    <label>Pending Approval</label>
+</ListView>

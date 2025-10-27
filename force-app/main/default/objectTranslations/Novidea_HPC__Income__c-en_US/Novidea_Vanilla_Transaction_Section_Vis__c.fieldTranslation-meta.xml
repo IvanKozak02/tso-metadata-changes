@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Transaction Section Vis --></label>
+    <name>Novidea_Vanilla_Transaction_Section_Vis__c</name>
+</CustomFieldTranslation>

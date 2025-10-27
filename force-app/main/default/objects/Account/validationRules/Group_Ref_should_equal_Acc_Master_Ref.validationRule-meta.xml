@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Group_Ref_should_equal_Acc_Master_Ref</fullName>
+    <active>false</active>
+    <description>f-PBI66332-HIBLADO-633-HIBL-1283-Ability_to_add_Group_Reference_to_the_sub_accounts_of_a_Master_Account
+f-PBI73820-HIBLADO-722-HIBL-1616-SPLIT_Sprint_10_Group_reference_validation</description>
+    <errorConditionFormula>AND(
+$Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+OR(
+AND(
+Master_Account__c != True,
+Group_Reference__c !=  Parent_Master_Account_Reference__c,
+NOT(ISBLANK(Group_Reference__c))),
+AND(
+Master_Account__c = True,
+Group_Reference__c != Master_Account_Reference__c,
+NOT(ISBLANK(Group_Reference__c)))
+)
+)</errorConditionFormula>
+    <errorDisplayField>Group_Reference__c</errorDisplayField>
+    <errorMessage>Group Reference can’t be different than the Master Account reference.</errorMessage>
+</ValidationRule>

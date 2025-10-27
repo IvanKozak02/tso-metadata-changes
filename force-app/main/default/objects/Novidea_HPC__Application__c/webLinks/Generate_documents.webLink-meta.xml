@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Generate_documents</fullName>
+    <availability>online</availability>
+    <description>f-PBI85084-HIBLADO-864-HIBL-2246-DOCOMOTION_Button_to_initiate_docomotion_from_Quote</description>
+    <displayType>button</displayType>
+    <encodingKey>UTF-8</encodingKey>
+    <hasMenubar>false</hasMenubar>
+    <hasScrollbars>true</hasScrollbars>
+    <hasToolbar>false</hasToolbar>
+    <height>600</height>
+    <isResizable>true</isResizable>
+    <linkType>url</linkType>
+    <masterLabel>Generate documents</masterLabel>
+    <openType>newWindow</openType>
+    <position>none</position>
+    <protected>false</protected>
+    <showsLocation>false</showsLocation>
+    <showsStatus>false</showsStatus>
+    <url>/apex/NWNC__DocumentGenerator?recordId={!Novidea_HPC__Application__c.Id}&amp;formNumber=0000000&amp;fileName=Summary</url>
+</WebLink>

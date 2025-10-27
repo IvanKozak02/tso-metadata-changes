@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Invoiced_Entities_cant_hold_Client_Money</fullName>
+    <active>true</active>
+    <description>HIBL-2707</description>
+    <errorConditionFormula>AND(
+    $Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+    Novidea_HPC__Account__r.HPC_Collection__Record_Type_Developer_Name__c = &quot;Business&quot;,
+    ISPICKVAL(Novidea_HPC__Account__r.Client_Type__c ,&quot;Producing Intermediary&quot;),
+    Novidea_HPC__Account__r.Hold_Client_Money__c = FALSE
+    )</errorConditionFormula>
+    <errorDisplayField>Novidea_HPC__Account__c</errorDisplayField>
+    <errorMessage>Producing Intermediaries that cannot hold client money must not act as Invoiced Entities. Please select another Account record.</errorMessage>
+</ValidationRule>

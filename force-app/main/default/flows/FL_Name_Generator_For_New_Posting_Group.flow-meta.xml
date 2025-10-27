@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>59.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <description>&quot;R-025 The statement document should include the following: a. The creditor’s details b. Address to the finance contact c. Statement date – date produced d. Statement period for e.g. Jan 2023 e. The related transaction fields f. Total Amount &quot;
+TSO-1804</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>f_posting_group_name_generator</name>
+        <dataType>String</dataType>
+        <expression>IF(ISPICKVAL({!$Record.NIBA__Posting_Group_Type__c}, &quot;Account Statement&quot;), 
+LEFT({!$Record.NIBA__Account__r.Name}, 58)+&quot;/&quot;+TEXT({!$Record.NIBA__As_Of_Date__c})+&quot;/&quot;+TEXT(DATEVALUE({!$Flow.CurrentDateTime})), &quot;PG&quot;)</expression>
+    </formulas>
+    <interviewLabel>FL Name Generator For New Posting Group {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>FL Name Generator For New Posting Group</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>Update_Name</name>
+        <label>Update Name</label>
+        <locationX>176</locationX>
+        <locationY>287</locationY>
+        <inputAssignments>
+            <field>Name</field>
+            <value>
+                <elementReference>f_posting_group_name_generator</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Update_Name</targetReference>
+        </connector>
+        <object>NIBA__Posting_Group__c</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordBeforeSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

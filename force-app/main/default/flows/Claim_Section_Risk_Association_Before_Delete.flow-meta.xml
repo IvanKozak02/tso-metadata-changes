@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>51.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <name>Change_Validation_Control_Delete</name>
+        <label>Change Validation_Control_Delete</label>
+        <locationX>750</locationX>
+        <locationY>277</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.Validation_Control_Delete__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>f_INVERT</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Fire_Validation</targetReference>
+        </connector>
+    </assignments>
+    <decisions>
+        <description>UKP-4763</description>
+        <name>Delete_or_NoGo</name>
+        <label>Delete or NoGo</label>
+        <locationX>586</locationX>
+        <locationY>131</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Statistics_Exist_on_Claim</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.nclaim__Claim__r.nclaim__Statistics_Exists__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Change_Validation_Control_Delete</targetReference>
+            </connector>
+            <label>Statistics Exist on Claim</label>
+        </rules>
+    </decisions>
+    <description>UKP-3918</description>
+    <formulas>
+        <name>f_INVERT</name>
+        <dataType>Boolean</dataType>
+        <expression>IF ({!$Record.Validation_Control_Delete__c} = true, false, true)</expression>
+    </formulas>
+    <interviewLabel>Claim Movement Before Delete {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Claim Section Risk Association Before Delete</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>FREE_FORM_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>Fire_Validation</name>
+        <label>Fire Validation</label>
+        <locationX>474</locationX>
+        <locationY>490</locationY>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>50</locationX>
+        <locationY>50</locationY>
+        <connector>
+            <targetReference>Delete_or_NoGo</targetReference>
+        </connector>
+        <object>nclaim__Claim_Section_Risk_Association__c</object>
+        <recordTriggerType>Delete</recordTriggerType>
+        <triggerType>RecordBeforeDelete</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

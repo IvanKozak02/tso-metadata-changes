@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Broker_Transfer_Flag_Change</fullName>
+    <active>false</active>
+    <description>f-PBI41429-HIBLADO-1092-HIBL-2682-Mid_term_broker_transfers_Able_to_amend_the_system_generated_UMR_and_the_system_should_flag_if_that_UMR_already_exists</description>
+    <errorConditionFormula>AND(
+
+$Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+
+$User.Ability_to_transfer_Broker_of_Record__c = False,
+
+OR(
+AND(
+NOT(ISNEW()),
+ISCHANGED(Broker_Transfer__c)),
+AND(
+ISNEW(),
+Broker_Transfer__c = True))
+
+)</errorConditionFormula>
+    <errorMessage>Only users with the ability to transfer Broker of Record are allowed to amend the Broker Transfer flag</errorMessage>
+</ValidationRule>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>55.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <name>Set_Name_1</name>
+        <label>Set Name</label>
+        <locationX>176</locationX>
+        <locationY>335</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.Name</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>DefineName</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Set_Name</targetReference>
+        </connector>
+    </assignments>
+    <formulas>
+        <name>DefineName</name>
+        <dataType>String</dataType>
+        <expression>&quot;BSL/&quot; &amp; {!$Record.NIBA__Bank_Account__r.Name} &amp; &quot;/&quot; &amp; TEXT({!$Record.NIBA__Movement_Date__c})</expression>
+    </formulas>
+    <interviewLabel>Handling Bank Statement Event {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Handling Bank Statement Event</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>Set_Name</name>
+        <label>Set Name</label>
+        <locationX>176</locationX>
+        <locationY>455</locationY>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Set_Name_1</targetReference>
+        </connector>
+        <object>NIBA__Bank_Statement__c</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

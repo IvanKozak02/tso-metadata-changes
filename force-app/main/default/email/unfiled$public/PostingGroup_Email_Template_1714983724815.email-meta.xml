@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>account statement with attachment</description>
+    <encodingKey>UTF-8</encodingKey>
+    <name>PostingGroup Email Template</name>
+    <relatedEntityType>NIBA__Posting_Group__c</relatedEntityType>
+    <style>none</style>
+    <subject>Statement of Account</subject>
+    <textOnly>test</textOnly>
+    <type>custom</type>
+    <uiType>SFX</uiType>
+</EmailTemplate>

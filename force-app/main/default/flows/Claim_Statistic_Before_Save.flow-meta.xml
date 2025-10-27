@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>57.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <name>Postings_for_claim_Transactions</name>
+        <label>Postings for claim Transactions</label>
+        <locationX>667</locationX>
+        <locationY>615</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.nclaim__Posting_Rule_Categories__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Rule_Category_PostingsClaimTransactions.Id</elementReference>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <assignments>
+        <name>PostingsClaimTransactions</name>
+        <label>PostingsClaimTransactions</label>
+        <locationX>669</locationX>
+        <locationY>298</locationY>
+        <assignmentItems>
+            <assignToReference>ruleCategoryExtID</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>PostingsClaimTransactions</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Rule_Category_PostingsClaimTransactions</targetReference>
+        </connector>
+    </assignments>
+    <description>Object - nclaim__Claim_Statistic__c
+Single Category for Whole Order new UI</description>
+    <environments>Default</environments>
+    <interviewLabel>Claim Statistic Before Save {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Claim Statistic Before Save</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>FREE_FORM_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <name>Rule_Category_PostingsClaimTransactions</name>
+        <label>Rule Category PostingsClaimTransactions</label>
+        <locationX>667</locationX>
+        <locationY>439</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Postings_for_claim_Transactions</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>NORE__External_Id__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>ruleCategoryExtID</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>NORE__Rule_Category__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <start>
+        <locationX>542</locationX>
+        <locationY>48</locationY>
+        <connector>
+            <targetReference>PostingsClaimTransactions</targetReference>
+        </connector>
+        <object>nclaim__Claim_Statistics__c</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordBeforeSave</triggerType>
+    </start>
+    <status>Active</status>
+    <variables>
+        <name>ruleCategoryExtID</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+</Flow>

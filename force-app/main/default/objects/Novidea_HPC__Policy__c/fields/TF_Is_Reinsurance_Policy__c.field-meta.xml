@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>TF_Is_Reinsurance_Policy__c</fullName>
+    <description>TIG-504</description>
+    <externalId>false</externalId>
+    <formula>IF(OR(
+    ISPICKVAL(Novidea_HPC__Risk_Type__c,&apos;Facultative Excess of Loss&apos;),
+    ISPICKVAL(Novidea_HPC__Risk_Type__c,&apos;Facultative Quota Share&apos;),
+    ISPICKVAL(Novidea_HPC__Risk_Type__c,&apos;Facultative Stop Loss&apos;),
+    ISPICKVAL(Novidea_HPC__Risk_Type__c,&apos;Facultative Surplus&apos;),
+    ISPICKVAL(Novidea_HPC__Risk_Type__c,&apos;Facultative R/I Non-Proportional&apos;),
+    ISPICKVAL(Novidea_HPC__Risk_Type__c,&apos;Facultative R/I Proportional&apos;),
+    ISPICKVAL(Novidea_HPC__Risk_Type__c,&apos;Treaty Excess of Loss&apos;),
+    ISPICKVAL(Novidea_HPC__Risk_Type__c,&apos;Treaty Quota Share&apos;),
+    ISPICKVAL(Novidea_HPC__Risk_Type__c,&apos;Treaty Stop Loss&apos;),
+    ISPICKVAL(Novidea_HPC__Risk_Type__c,&apos;Treaty Surplus&apos;)),
+    &apos;Yes&apos;, &apos;No&apos;)</formula>
+    <label>TF Is Reinsurance Policy?</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

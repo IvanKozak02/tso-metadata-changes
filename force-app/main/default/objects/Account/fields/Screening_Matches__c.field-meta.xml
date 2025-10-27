@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Screening_Matches__c</fullName>
+    <description>HIBL-2623</description>
+    <label>Screening Matches</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>No Matches</fullName>
+                <default>false</default>
+                <label>No Matches</label>
+            </value>
+            <value>
+                <fullName>Positive general media match(es) only, but not material</fullName>
+                <default>false</default>
+                <label>Positive general media match(es) only, but not material</label>
+            </value>
+            <value>
+                <fullName>Positive match(es), but not material</fullName>
+                <default>false</default>
+                <label>Positive match(es), but not material</label>
+            </value>
+            <value>
+                <fullName>PEP / Positive material match(es)</fullName>
+                <default>false</default>
+                <label>PEP / Positive material match(es)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

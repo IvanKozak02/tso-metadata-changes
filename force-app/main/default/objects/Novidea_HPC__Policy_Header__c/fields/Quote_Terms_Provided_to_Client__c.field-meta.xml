@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Quote_Terms_Provided_to_Client__c</fullName>
+    <description>f-PBI76290-HIBLADO-816-HIBL-2097-Contract_Certainty_Achieved_Date_field_Contract_Certainty</description>
+    <formula>Novidea_HPC__Policy_Version__r.Quote_Terms_Provided_to_Client__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Quote Terms Provided to Client</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Date</type>
+</CustomField>

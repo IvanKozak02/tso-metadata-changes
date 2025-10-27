@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Construction Type --></label>
+    <name>Construction_Type__c</name>
+    <picklistValues>
+        <masterLabel>Fire Resistive</masterLabel>
+        <translation><!-- Fire Resistive --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Frame</masterLabel>
+        <translation><!-- Frame --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Joisted Masonry</masterLabel>
+        <translation><!-- Joisted Masonry --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Masonry Non-Combustible</masterLabel>
+        <translation><!-- Masonry Non-Combustible --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Modified Fire Resistive</masterLabel>
+        <translation><!-- Modified Fire Resistive --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Non-Combustible</masterLabel>
+        <translation><!-- Non-Combustible --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

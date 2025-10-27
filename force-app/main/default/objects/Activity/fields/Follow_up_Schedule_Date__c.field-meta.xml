@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Follow_up_Schedule_Date__c</fullName>
+    <description>f-PBI76145-HIBLADO-1223-HIBL-3077-Reminder_Create_Tracking_Reminders_fields_and_initial_set_up</description>
+    <label>Follow up Schedule Date</label>
+    <required>false</required>
+    <type>Date</type>
+</CustomField>

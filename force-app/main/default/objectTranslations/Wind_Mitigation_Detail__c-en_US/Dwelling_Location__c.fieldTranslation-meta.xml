@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Dwelling Location --></label>
+    <name>Dwelling_Location__c</name>
+    <picklistValues>
+        <masterLabel>In City Limits</masterLabel>
+        <translation><!-- In City Limits --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>In Fire District</masterLabel>
+        <translation><!-- In Fire District --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>In Prot Suburb</masterLabel>
+        <translation><!-- In Prot Suburb --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

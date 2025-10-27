@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>HigherLevelAssociationIsActive</fullName>
+    <active>true</active>
+    <description>HIBL-3838</description>
+    <errorConditionFormula>AND (
+    $Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+    Higher_Privilege_Validation__c
+)</errorConditionFormula>
+    <errorDisplayField>NBU__Account__c</errorDisplayField>
+    <errorMessage>There&apos;s already an active association to a higher level legal entity.</errorMessage>
+</ValidationRule>

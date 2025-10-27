@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Is_Display_Premium__c</fullName>
+    <formula>IF(
+OR(
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;AAP&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;ARP&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;BAP&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;BRP&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;EAP&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;ERP&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;GAP&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;GPM&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;GRP&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;IAP&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;IPM&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;IRP&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;NAP&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;NPM&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;NRP&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;NTC&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;NTD&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;RAP&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;RAU&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;RAV&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;RPU&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;RPV&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;RRP&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;RRU&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;RRV&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;SAP&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;SRP&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;UHC&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;UHD&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;UPD&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;UPV&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;UPX&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;URV&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;URX&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;URC&apos;),
+ISPICKVAL(Novidea_HPC__Entry_Type__c, &apos;URD&apos;)
+),
+TRUE,
+FALSE
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Is Display Premium</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

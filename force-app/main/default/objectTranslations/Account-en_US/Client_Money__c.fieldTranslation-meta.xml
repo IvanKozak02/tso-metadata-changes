@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Client Money --></label>
+    <name>Client_Money__c</name>
+    <picklistValues>
+        <masterLabel>Non Risk Transfer</masterLabel>
+        <translation><!-- Non Risk Transfer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Risk Transfer</masterLabel>
+        <translation><!-- Risk Transfer --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

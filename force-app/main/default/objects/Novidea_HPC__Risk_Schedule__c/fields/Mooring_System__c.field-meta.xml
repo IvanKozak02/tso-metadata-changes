@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Mooring_System__c</fullName>
+    <label>Mooring System</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Single Point Mooring (SPM)</fullName>
+                <default>false</default>
+                <label>Single Point Mooring (SPM)</label>
+            </value>
+            <value>
+                <fullName>Multi-Buoy Mooring (MBM)</fullName>
+                <default>false</default>
+                <label>Multi-Buoy Mooring (MBM)</label>
+            </value>
+            <value>
+                <fullName>Spread Mooring</fullName>
+                <default>false</default>
+                <label>Spread Mooring</label>
+            </value>
+            <value>
+                <fullName>Turret Mooring</fullName>
+                <default>false</default>
+                <label>Turret Mooring</label>
+            </value>
+            <value>
+                <fullName>Dynamic Positioning (DP)</fullName>
+                <default>false</default>
+                <label>Dynamic Positioning (DP)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

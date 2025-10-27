@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Involved_Party_isnt_TP_Brokerage_Client</fullName>
+    <active>false</active>
+    <description>f-PBI95639-HIBLADO-1199-HIBL-3005-Changes_to_the_Intermediary_set_up_object</description>
+    <errorConditionFormula>AND(
+$Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+NOT(OR(
+HPC_Collection__Involved_Party__r.RecordType.DeveloperName = &apos;Third_Party&apos;,
+AND(
+HPC_Collection__Involved_Party__r.RecordType.DeveloperName = &apos;Business&apos;,
+HPC_Collection__Involved_Party__r.Hold_Client_Money__c = False),
+HPC_Collection__Involved_Party__r.RecordType.DeveloperName = &apos;Accounting&apos;
+))
+)</errorConditionFormula>
+    <errorDisplayField>HPC_Collection__Involved_Party__c</errorDisplayField>
+    <errorMessage>Involved Party must be an Account record whose Account Type is either Third Party, Brokerage or Client. In the case of the latter, that Client cannot hold client money</errorMessage>
+</ValidationRule>

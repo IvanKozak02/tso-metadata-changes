@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Reminder_Task_was_created__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>f-PBI58425-HIBLADO-1045-HIBL-2569-Ability_to_generate_tasks_and_associated_notification_alert_to_technicians_with_regards_to_Adjustable_Premium_calculations</description>
+    <label>Reminder Task was created</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

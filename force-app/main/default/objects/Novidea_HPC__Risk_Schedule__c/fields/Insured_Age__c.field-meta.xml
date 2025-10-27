@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Insured_Age__c</fullName>
+    <description>Dummy field for proof of concept for Schedule Import per Product Definition (Personal Accident and Health)</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Dummy field for proof of concept for Schedule Import per Product Definition (Personal Accident and Health)
+Critical demographic risk factor</inlineHelpText>
+    <label>Insured Age</label>
+    <precision>3</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

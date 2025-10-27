@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Insurance_or_Reinsurance__c</fullName>
+    <label>Insurance or Reinsurance</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Insurance</fullName>
+                <default>true</default>
+                <label>Insurance</label>
+            </value>
+            <value>
+                <fullName>Reinsurance</fullName>
+                <default>false</default>
+                <label>Reinsurance</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

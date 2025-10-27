@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Has the user met the timelines needed from certainty dates? --></help>
+    <label><!-- Contract Certainty Met? --></label>
+    <name>Contract_Certainty_Met__c</name>
+</CustomFieldTranslation>

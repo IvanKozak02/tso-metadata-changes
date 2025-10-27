@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Accident_and_Health_Claim_Statistics1</fullName>
+    <filterScope>Queue</filterScope>
+    <label>Accident and Health</label>
+    <queue>Accident_and_Health</queue>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

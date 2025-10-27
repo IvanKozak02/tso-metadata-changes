@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Primary Endorsement Reason --></label>
+    <name>Primary_Reason_Type_Based__c</name>
+    <picklistValues>
+        <masterLabel>Adding an Insured</masterLabel>
+        <translation><!-- Adding an Insured --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Administrative Correction (internally raised)</masterLabel>
+        <translation><!-- Administrative Correction (internally raised) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Amendment of Cover</masterLabel>
+        <translation><!-- Amendment of Cover --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BIPAR</masterLabel>
+        <translation><!-- BIPAR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Carrier Reinstated</masterLabel>
+        <translation><!-- Carrier Reinstated --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Clause Change</masterLabel>
+        <translation><!-- Clause Change --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Client Name / Address Change</masterLabel>
+        <translation><!-- Client Name / Address Change --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Client Reinstated</masterLabel>
+        <translation><!-- Client Reinstated --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Declarations on Adjustable Policy</masterLabel>
+        <translation><!-- Declarations on Adjustable Policy --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Extensions to Period</masterLabel>
+        <translation><!-- Extensions to Period --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fee</masterLabel>
+        <translation><!-- Fee --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Insurer Specific Endorsement</masterLabel>
+        <translation><!-- Insurer Specific Endorsement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Long Term Agreement Re-Signing</masterLabel>
+        <translation><!-- Long Term Agreement Re-Signing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mid-Term Market Change</masterLabel>
+        <translation><!-- Mid-Term Market Change --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Policy Cancelled in Error</masterLabel>
+        <translation><!-- Policy Cancelled in Error --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Policy Correction (externally raised)</masterLabel>
+        <translation><!-- Policy Correction (externally raised) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Premium Correction</masterLabel>
+        <translation><!-- Premium Correction --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Profit Commission</masterLabel>
+        <translation><!-- Profit Commission --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Schedule Update</masterLabel>
+        <translation><!-- Schedule Update --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tax Schedules</masterLabel>
+        <translation><!-- Tax Schedules --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Third Party Binder BDX Declaration</masterLabel>
+        <translation><!-- Third Party Binder BDX Declaration --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tidy Up (multiple immediate additions at inception)</masterLabel>
+        <translation><!-- Tidy Up (multiple immediate additions at inception) --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

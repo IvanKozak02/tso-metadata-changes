@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <description>HIBL-2769. Send a custom notification.</description>
+        <name>Send_custom_notification_Error</name>
+        <label>Send custom notification - Error</label>
+        <locationX>528</locationX>
+        <locationY>1092</locationY>
+        <actionName>customNotificationAction</actionName>
+        <actionType>customNotificationAction</actionType>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>customNotifTypeId</name>
+            <value>
+                <elementReference>var_record_custom_notification_type_error.Id</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>recipientIds</name>
+            <value>
+                <elementReference>var_col_text_error_recipients</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>title</name>
+            <value>
+                <stringValue>Auto status update failed</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>body</name>
+            <value>
+                <elementReference>tt_custom_notification_error</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>targetId</name>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>customNotificationAction</nameSegment>
+        <offset>0</offset>
+    </actionCalls>
+    <apiVersion>59.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <description>HIBL-2769. Assign Id&apos;s of the error recipients.</description>
+        <name>as_Error_recipients</name>
+        <label>Error recipients</label>
+        <locationX>616</locationX>
+        <locationY>900</locationY>
+        <assignmentItems>
+            <assignToReference>var_col_text_error_recipients</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <elementReference>Loop_Users.Id</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Loop_Users</targetReference>
+        </connector>
+    </assignments>
+    <decisions>
+        <description>HIBL-2769. Check if we can send a custom notification.</description>
+        <name>ch_Send_custom_notification</name>
+        <label>Send custom notification</label>
+        <locationX>660</locationX>
+        <locationY>468</locationY>
+        <defaultConnectorLabel>No</defaultConnectorLabel>
+        <rules>
+            <name>yes_send_custom_notification</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>var_record_custom_notification_type_error</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Get_Admin_Profile</targetReference>
+            </connector>
+            <label>Yes</label>
+        </rules>
+    </decisions>
+    <description>Daily scheduled updates on Quotation Status to NTU if conditions are met.</description>
+    <environments>Default</environments>
+    <interviewLabel>FL - {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>FL - Quotation - Daily update NTU Records</label>
+    <loops>
+        <name>Loop_Users</name>
+        <label>Loop Users</label>
+        <locationX>528</locationX>
+        <locationY>792</locationY>
+        <collectionReference>Get_Admin_Users</collectionReference>
+        <iterationOrder>Asc</iterationOrder>
+        <nextValueConnector>
+            <targetReference>as_Error_recipients</targetReference>
+        </nextValueConnector>
+        <noMoreValuesConnector>
+            <targetReference>Send_custom_notification_Error</targetReference>
+        </noMoreValuesConnector>
+    </loops>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <name>Get_Admin_Profile</name>
+        <label>Get Admin Profile</label>
+        <locationX>528</locationX>
+        <locationY>576</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Get_Admin_Users</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Name</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>System Administrator</stringValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>Profile</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <name>Get_Admin_Users</name>
+        <label>Get Admin Users</label>
+        <locationX>528</locationX>
+        <locationY>684</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Loop_Users</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>ProfileId</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>Get_Admin_Profile.Id</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>false</getFirstRecordOnly>
+        <object>User</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <description>HIBL-2769. Gets error custom notification type id.</description>
+        <name>get_Custom_Notification</name>
+        <label>Custom Notification</label>
+        <locationX>660</locationX>
+        <locationY>360</locationY>
+        <assignNullValuesIfNoRecordsFound>true</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>ch_Send_custom_notification</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>DeveloperName</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Error_Handling</stringValue>
+            </value>
+        </filters>
+        <object>CustomNotificationType</object>
+        <outputReference>var_record_custom_notification_type_error</outputReference>
+        <queriedFields>Id</queriedFields>
+    </recordLookups>
+    <recordUpdates>
+        <description>HIBL-2769. Update the triggering record.</description>
+        <name>ud_Triggering_Record</name>
+        <label>Triggering Record</label>
+        <locationX>176</locationX>
+        <locationY>252</locationY>
+        <faultConnector>
+            <targetReference>get_Custom_Notification</targetReference>
+        </faultConnector>
+        <inputAssignments>
+            <field>Novidea_HPC__Status__c</field>
+            <value>
+                <stringValue>Rejected</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Status_Reason__c</field>
+            <value>
+                <stringValue>No reason given</stringValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>ud_Triggering_Record</targetReference>
+        </connector>
+        <filterLogic>1 AND (2 OR 3)</filterLogic>
+        <filters>
+            <field>ntu_threshold_passed__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Novidea_HPC__Status__c</field>
+            <operator>NotEqualTo</operator>
+            <value>
+                <stringValue>Rejected</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Status_Reason__c</field>
+            <operator>NotEqualTo</operator>
+            <value>
+                <stringValue>No reason given</stringValue>
+            </value>
+        </filters>
+        <object>Novidea_HPC__Application__c</object>
+        <schedule>
+            <frequency>Daily</frequency>
+            <startDate>2023-12-10</startDate>
+            <startTime>00:15:00.000Z</startTime>
+        </schedule>
+        <triggerType>Scheduled</triggerType>
+    </start>
+    <status>Draft</status>
+    <textTemplates>
+        <description>HIBL-2769. A template for the custom notification message.</description>
+        <name>tt_custom_notification_error</name>
+        <isViewedAsPlainText>true</isViewedAsPlainText>
+        <text>Could not update the following record to NTU status:
+Record Id: {!$Record.Id}
+Record Name: {!$Record.Name}</text>
+    </textTemplates>
+    <variables>
+        <description>HIBL-2769. List of error notifications recipients.</description>
+        <name>var_col_text_error_recipients</name>
+        <dataType>String</dataType>
+        <isCollection>true</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <description>HIBL-2769. Stores the error custom notification type record.</description>
+        <name>var_record_custom_notification_type_error</name>
+        <dataType>SObject</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <objectType>CustomNotificationType</objectType>
+    </variables>
+</Flow>

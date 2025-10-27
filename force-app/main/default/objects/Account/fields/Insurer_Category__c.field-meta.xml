@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Insurer_Category__c</fullName>
+    <description>f-PBI46876-HIBLADO-69-HIBL-135-Insurer_type_picklist_filter</description>
+    <label>Insurer Category</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>Insurer_Category</valueSetName>
+    </valueSet>
+</CustomField>

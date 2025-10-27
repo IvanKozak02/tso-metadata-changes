@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Product_Definition__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <label>Product Definition</label>
+    <referenceTo>Novidea_HPC__Product_Def__c</referenceTo>
+    <relationshipLabel>Import processes</relationshipLabel>
+    <relationshipName>Import_processes</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

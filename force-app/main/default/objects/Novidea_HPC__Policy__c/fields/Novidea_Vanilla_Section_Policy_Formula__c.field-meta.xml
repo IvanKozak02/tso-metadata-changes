@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Novidea_Vanilla_Section_Policy_Formula__c</fullName>
+    <description>UKP-2194</description>
+    <externalId>false</externalId>
+    <formula>IF( Novidea_Vanilla_Count_Sections__c  &gt; 11, &quot;s01s02s03s04s05s06s07s08s09s10s11s12&quot;,
+CASE(Novidea_Vanilla_Count_Sections__c  ,
+1,&quot;s01&quot;,
+2,&quot;s01s02&quot;,
+3,&quot;s01s02s03&quot;,
+4,&quot;s01s02s03s04&quot;,
+5,&quot;s01s02s03s04s05&quot;,
+6,&quot;s01s02s03s04s05s06&quot;,
+7,&quot;s01s02s03s04s05s06s07&quot;,
+8,&quot;s01s02s03s04s05s06s07s08&quot;,
+9,&quot;s01s02s03s04s05s06s07s08s09&quot;,
+10,&quot;s01s02s03s04s05s06s07s08s09s10&quot;,
+11,&quot;s01s02s03s04s05s06s07s08s09s10s11s&quot;,
+&quot;NOVIDEA_SECTION_MARKED_FOR_DELETION&quot;)
+)</formula>
+    <label>Section Policy Formula</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

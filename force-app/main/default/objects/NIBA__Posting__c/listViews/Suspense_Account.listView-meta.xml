@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Suspense_Account</fullName>
+    <columns>NIBA__Legal_Entity__c</columns>
+    <columns>NAME</columns>
+    <columns>NIBA__Account__c</columns>
+    <columns>NIBA__Account_Type__c</columns>
+    <columns>CREATED_DATE</columns>
+    <columns>NIBA__Posting_Type_Acronym__c</columns>
+    <columns>NIBA__Original_Currency_Amount__c</columns>
+    <columns>NIBA__Settlement_Currency_Amount__c</columns>
+    <columns>NIBA__EOM__c</columns>
+    <columns>NIBA__EOY__c</columns>
+    <columns>NIBA__Allocation_Ref__c</columns>
+    <columns>NIBA__Ledger_Entry__c</columns>
+    <columns>NIBA__Paid_Amount_Proportion__c</columns>
+    <columns>LAST_UPDATE</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>NIBA__Account_Type__c</field>
+        <operation>equals</operation>
+        <value>Suspense</value>
+    </filters>
+    <label>Suspense Account</label>
+</ListView>

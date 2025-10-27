@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Transferred_Unique_Market_Reference__c</fullName>
+    <description>f-PBI17528-HIBLADO-916-HIBL-2339-Overriding_the_automated_UMR_reference_generated_for_the_renewal_binder_Lineslip_record</description>
+    <externalId>false</externalId>
+    <label>Transferred Unique Market Reference</label>
+    <length>255</length>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

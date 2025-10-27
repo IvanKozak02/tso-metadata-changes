@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- The duration of the earning pattern --></help>
+    <label><!-- Earning Period in Months --></label>
+    <name>Earning_Period_in_Months__c</name>
+</CustomFieldTranslation>

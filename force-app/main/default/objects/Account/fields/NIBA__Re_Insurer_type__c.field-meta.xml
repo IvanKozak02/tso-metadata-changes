@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NIBA__Re_Insurer_type__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The sub types of &apos;(Re)Insurer&apos; Account Type</description>
+    <label>Deprecated - (Re)Insurer type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>NIBA__Re_Insurer_type</valueSetName>
+    </valueSet>
+</CustomField>

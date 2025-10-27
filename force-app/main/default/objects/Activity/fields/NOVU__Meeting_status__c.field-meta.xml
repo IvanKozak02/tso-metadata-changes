@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NOVU__Meeting_status__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Meeting status</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>התקיימה</fullName>
+                <default>false</default>
+                <label>התקיימה</label>
+            </value>
+            <value>
+                <fullName>לקוח לא הגיע לפגישה-יש לתאם מחדש</fullName>
+                <default>false</default>
+                <label>לקוח לא הגיע לפגישה-יש לתאם מחדש</label>
+            </value>
+            <value>
+                <fullName>בקשה לביטול- יש לתאם מחדש</fullName>
+                <default>false</default>
+                <label>בקשה לביטול- יש לתאם מחדש</label>
+            </value>
+            <value>
+                <fullName>הלקוח לא מעוניין בפגישה</fullName>
+                <default>false</default>
+                <label>הלקוח לא מעוניין בפגישה</label>
+            </value>
+            <value>
+                <fullName>פגישה תואמה מחדש</fullName>
+                <default>false</default>
+                <label>פגישה תואמה מחדש</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

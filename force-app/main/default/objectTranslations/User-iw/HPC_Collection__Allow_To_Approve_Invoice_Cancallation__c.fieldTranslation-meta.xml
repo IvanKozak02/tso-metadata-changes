@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Used to allow users to approve invoice cancallation on status different than &apos;created&apos; --></help>
+    <label><!-- Allow To Approve Invoice Cancallation --></label>
+    <name>HPC_Collection__Allow_To_Approve_Invoice_Cancallation__c</name>
+</CustomFieldTranslation>

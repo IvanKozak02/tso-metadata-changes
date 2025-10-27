@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Novidea_Vanilla_Policy_Reference__c</fullName>
+    <description>UKP-3018</description>
+    <externalId>false</externalId>
+    <formula>IF ( NOT(ISBLANK(NIHC__Receipt__c)) ,
+(IF ( OR(ISPICKVAL(NIHC__Receipt__r.HPC_Collection__Income__r.Novidea_HPC__Transaction_Type__c, &apos;Broker Fee&apos;), ISPICKVAL(NIHC__Receipt__r.HPC_Collection__Income__r.Novidea_HPC__Transaction_Type__c, &apos;BKG&apos;)), NIHC__Receipt__r.HPC_Collection__Policy__r.Novidea_HPC__Risk_Reference__c, NIHC__Receipt__r.HPC_Collection__Policy__r.Novidea_HPC__Main_Policy__r.Novidea_HPC__Risk_Reference__c)),
+(IF( NOT(ISBLANK(NIHC__Instalment_Deduction__c)), NIHC__Instalment_Deduction__r.HPC_Collection__Receipt__r.HPC_Collection__Policy__r.Novidea_HPC__Main_Policy__r.Novidea_HPC__Risk_Reference__c, NULL)))</formula>
+    <label>Policy Reference</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LimitStatusUpdateRunOff</fullName>
+    <active>false</active>
+    <description>HIBL-2575. Limit Status updates by current Status.</description>
+    <errorConditionFormula>AND (
+	$Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+	ISCHANGED(Novidea_HPC__Status__c),
+	ISPICKVAL(PRIORVALUE(Novidea_HPC__Status__c),&apos;Run off&apos;),
+	NOT(
+		OR(
+			ISPICKVAL(Novidea_HPC__Status__c,&apos;Closed&apos;),
+			ISPICKVAL(Novidea_HPC__Status__c,&apos;Temporary Qualified&apos;)
+		)
+	)
+)</errorConditionFormula>
+    <errorMessage>A ‘Run off’ status only allows you to updated to the following statuses: ‘Closed’, ‘Temporary Qualified’</errorMessage>
+</ValidationRule>

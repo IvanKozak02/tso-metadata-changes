@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Premium Bordereau Report</label>
+    <protected>false</protected>
+    <values>
+        <field>NOVU__General_Editable__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>NOVU__General_Subscriber_Controlled__c</field>
+        <value xsi:type="xsd:string">{
+&quot;subClasses&quot;:[
+{
+&quot;affected_sub_classes&quot;: [&quot;US Property B4&quot;,&quot;Terrorism&quot;,&quot;ELOAO&quot;,&quot;either_product_def_developer_name2_or_id2&quot;, &quot;productDefSection1&quot;,&quot;Test&quot;],
+&quot;config&quot;: {
+&quot;Novidea_HPC__Income__c&quot;: [
+
+&quot;Novidea_HPC__Seller_Broker_Commission_Amount__c&quot;,
+&quot;Novidea_HPC__Other_Commission__c&quot;
+],
+&quot;Novidea_HPC__Product__c&quot;: [
+&quot;Novidea_HPC__DOB_of_Youngest_Driver__c&quot;,
+&quot;Novidea_HPC__Vehicle_Manufacturer__c&quot;
+],
+&quot;Novidea_HPC__Risk_Limit__c&quot;: [
+&quot;Name&quot;
+],
+&quot;Account&quot;: [
+&quot;NumberOfEmployees&quot;,
+&quot;Name&quot;
+],
+&quot;Novidea_HPC__Policy__c&quot;: [
+&quot;Novidea_HPC__Collection_Manager__c&quot;
+]
+}
+}
+]}</value>
+    </values>
+    <values>
+        <field>NOVU__General__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>NOVU__Is_Active__c</field>
+        <value xsi:type="xsd:boolean">true</value>
+    </values>
+    <values>
+        <field>NOVU__Namespace__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>NOVU__New_Is_Active__c</field>
+        <value xsi:type="xsd:boolean">false</value>
+    </values>
+    <values>
+        <field>NOVU__New_Namespace__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>NOVU__New_SObject__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>NOVU__SObject__c</field>
+        <value xsi:nil="true"/>
+    </values>
+</CustomMetadata>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Declaration_Policies</fullName>
+    <columns>NAME</columns>
+    <columns>Novidea_HPC__Unique_Market_Reference__c</columns>
+    <columns>Novidea_HPC__Effective_Date__c</columns>
+    <columns>Novidea_HPC__Expiration_Date__c</columns>
+    <columns>Novidea_HPC__Policy_Status__c</columns>
+    <columns>OWNER.ALIAS</columns>
+    <columns>CREATED_DATE</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Ghost_Policy_Header__c</field>
+        <operation>equals</operation>
+        <value>0</value>
+    </filters>
+    <filters>
+        <field>Novidea_HPC__Type__c</field>
+        <operation>equals</operation>
+        <value>Declaration Multi Section</value>
+    </filters>
+    <label>Declaration Policies</label>
+</ListView>

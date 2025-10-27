@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Valuation_Type__c</fullName>
+    <label>Valuation Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Actual Cash</fullName>
+                <default>false</default>
+                <label>Actual Cash</label>
+            </value>
+            <value>
+                <fullName>Value (ACV)</fullName>
+                <default>false</default>
+                <label>Value (ACV)</label>
+            </value>
+            <value>
+                <fullName>Replacement Cost</fullName>
+                <default>false</default>
+                <label>Replacement Cost</label>
+            </value>
+            <value>
+                <fullName>Agreed Value</fullName>
+                <default>false</default>
+                <label>Agreed Value</label>
+            </value>
+            <value>
+                <fullName>Stated Amount</fullName>
+                <default>false</default>
+                <label>Stated Amount</label>
+            </value>
+            <value>
+                <fullName>Market Value</fullName>
+                <default>false</default>
+                <label>Market Value</label>
+            </value>
+            <value>
+                <fullName>Book Value</fullName>
+                <default>false</default>
+                <label>Book Value</label>
+            </value>
+            <value>
+                <fullName>Declared Value</fullName>
+                <default>false</default>
+                <label>Declared Value</label>
+            </value>
+            <value>
+                <fullName>Insured Value</fullName>
+                <default>false</default>
+                <label>Insured Value</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

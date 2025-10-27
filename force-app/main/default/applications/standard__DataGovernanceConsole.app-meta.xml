@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <formFactors>Large</formFactors>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
+    <label>Policy Center</label>
+    <navType>Standard</navType>
+    <tabs>standard-home</tabs>
+    <tabs>standard-DataMgmtPolicy</tabs>
+    <tabs>Novidea_HPC__Income_Quota_Rate__c</tabs>
+    <tabs>Novidea_HPC__Bordereau_Monitor__c</tabs>
+    <tabs>Novidea_HPC__Endorsement__c</tabs>
+    <tabs>NBU__Records_Group__c</tabs>
+    <tabs>Sanction_Check_History__c</tabs>
+    <tabs>NPlacement__Submission__c</tabs>
+    <tabs>NPlacement__Submission_Group__c</tabs>
+    <uiType>Lightning</uiType>
+</CustomApplication>

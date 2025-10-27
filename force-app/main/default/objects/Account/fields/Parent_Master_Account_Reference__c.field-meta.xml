@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Parent_Master_Account_Reference__c</fullName>
+    <description>#HIBL-1283</description>
+    <externalId>false</externalId>
+    <formula>IF(NOT(ISBLANK(Parent.Parent.Parent.Parent.Parent.Parent.Parent.Parent.Parent.Parent.ParentId)), Parent.Parent.Parent.Parent.Parent.Parent.Parent.Parent.Parent.Parent.Parent.Master_Account_Reference__c,
+   IF(NOT(ISBLANK(Parent.Parent.Parent.Parent.Parent.Parent.Parent.Parent.Parent.ParentId)), Parent.Parent.Parent.Parent.Parent.Parent.Parent.Parent.Parent.Parent.Master_Account_Reference__c,
+      IF(NOT(ISBLANK(Parent.Parent.Parent.Parent.Parent.Parent.Parent.Parent.ParentId)), Parent.Parent.Parent.Parent.Parent.Parent.Parent.Parent.Parent.Master_Account_Reference__c,
+         IF(NOT(ISBLANK(Parent.Parent.Parent.Parent.Parent.Parent.Parent.ParentId)), Parent.Parent.Parent.Parent.Parent.Parent.Parent.Parent.Master_Account_Reference__c,
+            IF(NOT(ISBLANK(Parent.Parent.Parent.Parent.Parent.Parent.ParentId)), Parent.Parent.Parent.Parent.Parent.Parent.Parent.Master_Account_Reference__c,
+                   IF(NOT(ISBLANK(Parent.Parent.Parent.Parent.Parent.ParentId)), Parent.Parent.Parent.Parent.Parent.Parent.Master_Account_Reference__c,
+                      IF(NOT(ISBLANK(Parent.Parent.Parent.Parent.ParentId)), Parent.Parent.Parent.Parent.Parent.Master_Account_Reference__c,
+                         IF(NOT(ISBLANK(Parent.Parent.Parent.ParentId)), Parent.Parent.Parent.Parent.Master_Account_Reference__c,
+                            IF(NOT(ISBLANK(Parent.Parent.ParentId)), Parent.Parent.Parent.Master_Account_Reference__c,
+                                   IF(NOT(ISBLANK(Parent.ParentId)), Parent.Parent.Master_Account_Reference__c,
+                                      IF(NOT(ISBLANK(ParentId)), Parent.Master_Account_Reference__c,
+NULL)))))))))))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Parent Master Account Reference</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

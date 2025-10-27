@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Limit</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Limits</value>
+    </caseValues>
+    <nameFieldLabel>Limit Name</nameFieldLabel>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- The field&apos;s value should be between 50% and 100%, and higher than Early Notification&apos;s value. --></errorMessage>
+        <name>Binder_Limit_Alert_Range</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- The field&apos;s value should be higher than 40% and less than Binder Limit Notification&apos;s value. --></errorMessage>
+        <name>Early_Notification_Range_Validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- The Transaction cannot be approved - at least one Limit record has exceeded its GPI limit. --></errorMessage>
+        <name>ValidationToCheckGWPILimitExceeded</name>
+    </validationRules>
+</CustomObjectTranslation>

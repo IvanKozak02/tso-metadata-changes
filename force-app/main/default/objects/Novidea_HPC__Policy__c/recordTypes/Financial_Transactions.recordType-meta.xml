@@ -1,0 +1,571 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Financial_Transactions</fullName>
+    <active>true</active>
+    <compactLayoutAssignment>Financial_Transactions_Compact_Layout</compactLayoutAssignment>
+    <label>Financial Transactions</label>
+    <picklistValues>
+        <picklist>Backloaded_Reason__c</picklist>
+        <values>
+            <fullName>Acquisition</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BOR Incoming</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Claims Backload</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commission Only Policy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Policy Data Migration</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Third Party Binder Declaration Policy</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Compliance_Policy_Review_Status__c</picklist>
+        <values>
+            <fullName>Compliance Approved</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Started</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rejected</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Review Requested</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Expiry_timezone__c</picklist>
+        <values>
+            <fullName>Alaska Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Atlantic Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Australian Eastern Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Australian Western Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Baghdad and Russian Zone</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Central Australian Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Central Daylight Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Central European Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Central Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>China Coast Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dutch Mean Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Eastern European Time and Russia Zone</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Eastern Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Greenwich Mean Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Guam Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hawaiian Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Indian Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Japan Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Local Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Middle European Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mountain Daylight Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mountain Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Zealand Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pacific Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Singapore Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Swedish Winter Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Universal Coordinated Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>West African Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Western European Time</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Expiry_timezone_qualifier__c</picklist>
+        <values>
+            <fullName>As the Original Policy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>At Cover Holder Address</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>At Situation Address</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>At the Address of the Insured</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>At the Address of the Original Insured</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>At the Location the Loss Occured</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>At the Location the Property is Insured</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mailing Address of the Insured</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Inception_timezone__c</picklist>
+        <values>
+            <fullName>Alaska Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Atlantic Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Australian Eastern Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Australian Western Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Baghdad and Russian Zone</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Central Australian Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Central Daylight Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Central European Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Central Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>China Coast Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dutch Mean Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Eastern European Time and Russia Zone</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Eastern Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Greenwich Mean Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Guam Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hawaiian Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Indian Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Japan Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Local Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Middle European Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mountain Daylight Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mountain Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Zealand Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pacific Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Singapore Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Swedish Winter Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Universal Coordinated Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>West African Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Western European Time</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Inception_timezone_qualifier__c</picklist>
+        <values>
+            <fullName>As the Original Policy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>At Cover Holder Address</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>At Situation Address</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>At the Address of the Insured</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>At the Address of the Original Insured</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>At the Location the Loss Occurred</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>At the Location the Property is Insured</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mailing Address of the Insured</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Large_Risk__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Legacy_System_Backloaded_From__c</picklist>
+        <values>
+            <fullName>Acturis</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GXB</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OpenTwins</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Legacy_System_Renewed_From__c</picklist>
+        <values>
+            <fullName>Acturis</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GXB</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OpenTwins</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Open_Market_Certificate__c</picklist>
+        <values>
+            <fullName>Dec</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Open Market</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Status_Reason__c</picklist>
+        <values>
+            <fullName>Agency with producer cancelled</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Alternative product purchased</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Business lost by producer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Client ceased trading%2Ftaken over</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Client relationship influenced decision</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cover insufficient</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cover no longer required</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cover not necessary</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cover overlapped with pre-existing cover</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Excess%2FDeductible too large</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Market unacceptable to client</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Misrepresentation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No reason given</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No response received</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not known</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other %28administrative reason%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Policy cancelled by insurer prior to inception</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Poor service</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Poor service%2Fcomplaint</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Producer matched our terms</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Producer relationship influenced decision</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Product cancelled by underwriter</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Product cancelled within cooling off period</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Product too expensive</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Quote Too High</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Risk improvement too onerous</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Security requirements</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Self Insurance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Set up in error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Subjectivities not met</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Terms not acceptable</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wholesale producer acquired</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Test_MP__c</picklist>
+        <values>
+            <fullName>test 1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>test 2</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

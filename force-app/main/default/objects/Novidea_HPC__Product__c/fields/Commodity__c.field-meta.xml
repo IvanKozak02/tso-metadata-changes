@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Commodity__c</fullName>
+    <description>f-PBI52319-HIBLADO-309-HIBL-1245-Product_definition_baseline_v1</description>
+    <label>Commodity</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Aircraft &amp; Spares</fullName>
+                <default>false</default>
+                <label>Aircraft &amp; Spares</label>
+            </value>
+            <value>
+                <fullName>Arms, Ammunitions &amp; Military Equipment</fullName>
+                <default>false</default>
+                <label>Arms, Ammunitions &amp; Military Equipment</label>
+            </value>
+            <value>
+                <fullName>Building Materials &amp; DIY Goods</fullName>
+                <default>false</default>
+                <label>Building Materials &amp; DIY Goods</label>
+            </value>
+            <value>
+                <fullName>Carpets And Rugs</fullName>
+                <default>false</default>
+                <label>Carpets And Rugs</label>
+            </value>
+            <value>
+                <fullName>Chemicals</fullName>
+                <default>false</default>
+                <label>Chemicals</label>
+            </value>
+            <value>
+                <fullName>Chilled &amp; Frozen Food</fullName>
+                <default>false</default>
+                <label>Chilled &amp; Frozen Food</label>
+            </value>
+            <value>
+                <fullName>Clothing, Cloth &amp; Textiles</fullName>
+                <default>false</default>
+                <label>Clothing, Cloth &amp; Textiles</label>
+            </value>
+            <value>
+                <fullName>Coal, Rock &amp; Sand</fullName>
+                <default>false</default>
+                <label>Coal, Rock &amp; Sand</label>
+            </value>
+            <value>
+                <fullName>Contractors Equipment (Working)</fullName>
+                <default>false</default>
+                <label>Contractors Equipment (Working)</label>
+            </value>
+            <value>
+                <fullName>Cosmetics &amp; Perfumes</fullName>
+                <default>false</default>
+                <label>Cosmetics &amp; Perfumes</label>
+            </value>
+            <value>
+                <fullName>Cotton &amp; Wool</fullName>
+                <default>false</default>
+                <label>Cotton &amp; Wool</label>
+            </value>
+            <value>
+                <fullName>Dairy Produce</fullName>
+                <default>false</default>
+                <label>Dairy Produce</label>
+            </value>
+            <value>
+                <fullName>Electrical &amp; Medical (Hi-Tech)</fullName>
+                <default>false</default>
+                <label>Electrical &amp; Medical (Hi-Tech)</label>
+            </value>
+            <value>
+                <fullName>Electrical Goods (Not Hi-Tech Or Medical)</fullName>
+                <default>false</default>
+                <label>Electrical Goods (Not Hi-Tech Or Medical)</label>
+            </value>
+            <value>
+                <fullName>Fertilizer</fullName>
+                <default>false</default>
+                <label>Fertilizer</label>
+            </value>
+            <value>
+                <fullName>Fruit &amp; Vegetable Juice</fullName>
+                <default>false</default>
+                <label>Fruit &amp; Vegetable Juice</label>
+            </value>
+            <value>
+                <fullName>Fruit &amp; Vegetables - Fresh</fullName>
+                <default>false</default>
+                <label>Fruit &amp; Vegetables - Fresh</label>
+            </value>
+            <value>
+                <fullName>Fruit &amp; Vegetables - Frozen</fullName>
+                <default>false</default>
+                <label>Fruit &amp; Vegetables - Frozen</label>
+            </value>
+            <value>
+                <fullName>Gas - Liquid Natural</fullName>
+                <default>false</default>
+                <label>Gas - Liquid Natural</label>
+            </value>
+            <value>
+                <fullName>Gas - Liquid Petroleum</fullName>
+                <default>false</default>
+                <label>Gas - Liquid Petroleum</label>
+            </value>
+            <value>
+                <fullName>General Cargo &amp; Commodities</fullName>
+                <default>false</default>
+                <label>General Cargo &amp; Commodities</label>
+            </value>
+            <value>
+                <fullName>Grain &amp; Flour</fullName>
+                <default>false</default>
+                <label>Grain &amp; Flour</label>
+            </value>
+            <value>
+                <fullName>Home Wares, Furnishings &amp; Furniture</fullName>
+                <default>false</default>
+                <label>Home Wares, Furnishings &amp; Furniture</label>
+            </value>
+            <value>
+                <fullName>Logs, Lumber, Timber &amp; Wood</fullName>
+                <default>false</default>
+                <label>Logs, Lumber, Timber &amp; Wood</label>
+            </value>
+            <value>
+                <fullName>Machinery &amp; Plant</fullName>
+                <default>false</default>
+                <label>Machinery &amp; Plant</label>
+            </value>
+            <value>
+                <fullName>Manufactured Goods</fullName>
+                <default>false</default>
+                <label>Manufactured Goods</label>
+            </value>
+            <value>
+                <fullName>Metal &amp; Metal Goods</fullName>
+                <default>false</default>
+                <label>Metal &amp; Metal Goods</label>
+            </value>
+            <value>
+                <fullName>Motor Vehicles &amp; Parts</fullName>
+                <default>false</default>
+                <label>Motor Vehicles &amp; Parts</label>
+            </value>
+            <value>
+                <fullName>Nuts, Pulses, Rice &amp; Soya - Bulk</fullName>
+                <default>false</default>
+                <label>Nuts, Pulses, Rice &amp; Soya - Bulk</label>
+            </value>
+            <value>
+                <fullName>Nuts, Pulses, Rice &amp; Soya - Containerized</fullName>
+                <default>false</default>
+                <label>Nuts, Pulses, Rice &amp; Soya - Containerized</label>
+            </value>
+            <value>
+                <fullName>Oils &amp; Petro Products - Crude BOC</fullName>
+                <default>false</default>
+                <label>Oils &amp; Petro Products - Crude BOC</label>
+            </value>
+            <value>
+                <fullName>Oils &amp; Petro Products - Crude GOT</fullName>
+                <default>false</default>
+                <label>Oils &amp; Petro Products - Crude GOT</label>
+            </value>
+            <value>
+                <fullName>Oils &amp; Petro Products - Refined/Products</fullName>
+                <default>false</default>
+                <label>Oils &amp; Petro Products - Refined/Products</label>
+            </value>
+            <value>
+                <fullName>Ores &amp; Concentrates</fullName>
+                <default>false</default>
+                <label>Ores &amp; Concentrates</label>
+            </value>
+            <value>
+                <fullName>Paper &amp; Pulp</fullName>
+                <default>false</default>
+                <label>Paper &amp; Pulp</label>
+            </value>
+            <value>
+                <fullName>Pharmaceuticals (Non Temperature Sensitive)</fullName>
+                <default>false</default>
+                <label>Pharmaceuticals (Non Temperature Sensitive)</label>
+            </value>
+            <value>
+                <fullName>Pharmaceuticals (Temperature Sensitive)</fullName>
+                <default>false</default>
+                <label>Pharmaceuticals (Temperature Sensitive)</label>
+            </value>
+            <value>
+                <fullName>Plastics</fullName>
+                <default>false</default>
+                <label>Plastics</label>
+            </value>
+            <value>
+                <fullName>Produce &amp; Super Market Goods</fullName>
+                <default>false</default>
+                <label>Produce &amp; Super Market Goods</label>
+            </value>
+            <value>
+                <fullName>Railway Equipment</fullName>
+                <default>false</default>
+                <label>Railway Equipment</label>
+            </value>
+            <value>
+                <fullName>Satellites In Transit</fullName>
+                <default>false</default>
+                <label>Satellites In Transit</label>
+            </value>
+            <value>
+                <fullName>Sporting Clothing, Goods &amp; Equipment</fullName>
+                <default>false</default>
+                <label>Sporting Clothing, Goods &amp; Equipment</label>
+            </value>
+            <value>
+                <fullName>Sugar</fullName>
+                <default>false</default>
+                <label>Sugar</label>
+            </value>
+            <value>
+                <fullName>Tires &amp; Rubber</fullName>
+                <default>false</default>
+                <label>Tires &amp; Rubber</label>
+            </value>
+            <value>
+                <fullName>Tobacco &amp; Products</fullName>
+                <default>false</default>
+                <label>Tobacco &amp; Products</label>
+            </value>
+            <value>
+                <fullName>Vegetable Oils &amp; Animal Fats</fullName>
+                <default>false</default>
+                <label>Vegetable Oils &amp; Animal Fats</label>
+            </value>
+            <value>
+                <fullName>Wines, Spirits &amp; Beer</fullName>
+                <default>false</default>
+                <label>Wines, Spirits &amp; Beer</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

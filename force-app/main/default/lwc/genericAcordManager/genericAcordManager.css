@@ -1,0 +1,187 @@
+/* Base styling matching homeownersProperty */
+.slds-box {
+    border: 1px solid #d8dde6;
+    border-radius: 0.25rem;
+    padding: 1rem;
+    background-color: #ffffff;
+}
+
+.slds-m-bottom_small {
+    margin-bottom: 0.75rem;
+}
+
+.slds-m-bottom_medium {
+    margin-bottom: 1rem;
+}
+
+.slds-m-top_medium {
+    margin-top: 1rem;
+}
+
+.slds-p-horizontal_medium {
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+/* Delete icon styling */
+.delete-icon {
+    background-color: white !important;
+    border-color: #dddbda !important;
+    color: #0070d2 !important;
+    --slds-c-button-color-background: white !important;
+    --slds-c-button-color-border: #dddbda !important;
+}
+
+.delete-icon:hover,
+.delete-icon:focus {
+    background-color: white !important;
+    border-color: #dddbda !important;
+    color: #0070d2 !important;
+    --slds-c-button-color-background: white !important;
+    --slds-c-button-color-border: #dddbda !important;
+}
+
+.delete-icon:focus {
+    box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px #0070d2 !important;
+}
+
+/* Force dark blue icon on white background */
+.delete-icon lightning-primitive-icon svg,
+.delete-icon lightning-icon svg,
+.delete-icon .slds-button__icon svg {
+    fill: #0070d2 !important;
+    color: #0070d2 !important;
+}
+
+/* Add button container */
+.add-button-container {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+/* Toggle styling */
+.toggle-with-label {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 100px;
+    width: 100%;
+}
+
+.toggle-label-above {
+    font-size: 0.75rem;
+    font-weight: 400;
+    color: #3e3e3c;
+    margin-bottom: 0.25rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Section styling */
+.slds-section {
+    border: 1px solid #d8dde6;
+    border-radius: 0.25rem;
+    margin-bottom: 1rem;
+    background-color: #ffffff;
+}
+
+.slds-section__title {
+    background-color: #f3f2f2;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #d8dde6;
+    font-weight: bold;
+    font-size: 0.875rem;
+    color: #080707;
+}
+
+.slds-section__content {
+    padding: 1rem;
+    background-color: #ffffff;
+}
+
+/* Accordion styling */
+.slds-accordion__content {
+    background-color: #ffffff;
+    padding: 1rem;
+}
+
+lightning-accordion {
+    border: 1px solid #d8dde6;
+    border-radius: 0.25rem;
+    background-color: #ffffff;
+}
+
+/* Form row styling */
+.form-row {
+    background-color: #ffffff;
+    padding: 0.5rem;
+    margin-bottom: 0.5rem;
+    border-radius: 0.25rem;
+}
+
+/* Child item styling */
+.child-item {
+    background-color: #f8f9fa;
+    border-left: 3px solid #0070d2;
+}
+
+/* Custom accordion section */
+.custom-accordion-section {
+    background-color: #ffffff;
+}
+
+/* Dynamic fields container */
+.dynamic-fields-container {
+    width: 100%;
+}
+
+.dynamic-child-fields-container {
+    width: 100%;
+}
+
+/* Validation error styling */
+.field-error {
+    border-color: #c23934 !important;
+    box-shadow: 0 0 0 1px #c23934 inset !important;
+}
+
+.error-message {
+    color: #c23934;
+    font-size: 0.75rem;
+    margin-top: 0.25rem;
+}
+
+/* Responsive grid adjustments */
+@media (max-width: 768px) {
+    .slds-col {
+        flex-basis: 100% !important;
+        max-width: 100% !important;
+    }
+}
+
+/* Loading state */
+.loading-overlay {
+    position: relative;
+}
+
+.loading-overlay lightning-spinner {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1000;
+}
+
+/* Card footer styling */
+.slds-card__footer {
+    background-color: #f8f9fa;
+    border-top: 1px solid #d8dde6;
+    padding: 1rem;
+}
+
+/* Button spacing */
+.slds-m-right_small {
+    margin-right: 0.75rem;
+}

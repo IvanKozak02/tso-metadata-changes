@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <aggregates>
+        <calculatedFormula>(NIBA__Posting__c.NIBA__Debit_Amount_In_Settlement_CCY__c:SUM) - (NIBA__Posting__c.NIBA__Credit_Amount_In_Settlement_CCY__c:SUM)</calculatedFormula>
+        <datatype>number</datatype>
+        <developerName>FORMULA1</developerName>
+        <isActive>true</isActive>
+        <isCrossBlock>false</isCrossBlock>
+        <masterLabel>Beginning Balance</masterLabel>
+        <reportType>Accounting_Period_Trial_Balance_Report_Type__c</reportType>
+        <scale>3</scale>
+    </aggregates>
+    <aggregates>
+        <calculatedFormula>(NIBA__Posting__c.NIBA__Debit_Amount_In_Settlement_CCY__c:SUM) - 
+(NIBA__Posting__c.NIBA__Credit_Amount_In_Settlement_CCY__c:SUM)</calculatedFormula>
+        <datatype>number</datatype>
+        <developerName>FORMULA2</developerName>
+        <isActive>true</isActive>
+        <isCrossBlock>false</isCrossBlock>
+        <masterLabel>Balance Movement (Current Period)</masterLabel>
+        <reportType>Accounting_Period_Trial_Balance_Report_Type__c</reportType>
+        <scale>3</scale>
+    </aggregates>
+    <aggregates>
+        <calculatedFormula>IF(ABS((B0#NIBA__Posting__c.NIBA__Debit_Amount_In_Settlement_CCY__c:SUM) - (B0#NIBA__Posting__c.NIBA__Credit_Amount_In_Settlement_CCY__c:SUM)) &gt; 0, 
+IF(ABS((B1#NIBA__Posting__c.NIBA__Debit_Amount_In_Settlement_CCY__c:SUM) - (B1#NIBA__Posting__c.NIBA__Credit_Amount_In_Settlement_CCY__c:SUM)) &gt; 0, ((B0#NIBA__Posting__c.NIBA__Debit_Amount_In_Settlement_CCY__c:SUM) - (B0#NIBA__Posting__c.NIBA__Credit_Amount_In_Settlement_CCY__c:SUM)) + 
+((B1#NIBA__Posting__c.NIBA__Debit_Amount_In_Settlement_CCY__c:SUM) - (B1#NIBA__Posting__c.NIBA__Credit_Amount_In_Settlement_CCY__c:SUM)), 0 + ((B0#NIBA__Posting__c.NIBA__Debit_Amount_In_Settlement_CCY__c:SUM) - (B0#NIBA__Posting__c.NIBA__Credit_Amount_In_Settlement_CCY__c:SUM))), 
+0 + ((B1#NIBA__Posting__c.NIBA__Debit_Amount_In_Settlement_CCY__c:SUM) - (B1#NIBA__Posting__c.NIBA__Credit_Amount_In_Settlement_CCY__c:SUM)))</calculatedFormula>
+        <datatype>number</datatype>
+        <developerName>FORMULA3</developerName>
+        <isActive>true</isActive>
+        <isCrossBlock>true</isCrossBlock>
+        <masterLabel>Ending Balance</masterLabel>
+        <scale>3</scale>
+    </aggregates>
+    <block>
+        <blockInfo>
+            <aggregateReferences>
+                <aggregate>FORMULA1</aggregate>
+            </aggregateReferences>
+            <blockId>B0</blockId>
+            <joinTable>Account</joinTable>
+        </blockInfo>
+        <columns>
+            <field>Account$NIBA__Accounting_Code__c</field>
+        </columns>
+        <currency>GBP</currency>
+        <filter>
+            <criteriaItems>
+                <column>Account.NIBA__Accounting_Periods__r$NIBA__Accounting_Period_Month__c</column>
+                <columnToColumn>false</columnToColumn>
+                <isUnlocked>true</isUnlocked>
+                <operator>lessOrEqual</operator>
+                <value></value>
+            </criteriaItems>
+            <criteriaItems>
+                <column>Account.NIBA__Accounting_Periods__r$NIBA__Accounting_Period_Year__c</column>
+                <columnToColumn>false</columnToColumn>
+                <isUnlocked>true</isUnlocked>
+                <operator>equals</operator>
+                <value>2025</value>
+            </criteriaItems>
+        </filter>
+        <format>Summary</format>
+        <name>Beginning Balance</name>
+        <params>
+            <name>co</name>
+            <value>0</value>
+        </params>
+        <reportType>Accounting_Period_Trial_Balance_Report_Type__c</reportType>
+        <scope>user</scope>
+        <showGrandTotal>true</showGrandTotal>
+        <showSubTotals>true</showSubTotals>
+        <timeFrameFilter>
+            <dateColumn>Account.NIBA__Accounting_Periods__r.NIBA__Postings__r$CreatedDate</dateColumn>
+            <interval>INTERVAL_CUSTOM</interval>
+        </timeFrameFilter>
+    </block>
+    <block>
+        <blockInfo>
+            <aggregateReferences>
+                <aggregate>FORMULA2</aggregate>
+            </aggregateReferences>
+            <blockId>B1</blockId>
+            <joinTable>Account</joinTable>
+        </blockInfo>
+        <columns>
+            <aggregateTypes>Sum</aggregateTypes>
+            <field>Account.NIBA__Accounting_Periods__r.NIBA__Postings__r$NIBA__Credit_Amount_In_Settlement_CCY__c</field>
+        </columns>
+        <columns>
+            <aggregateTypes>Sum</aggregateTypes>
+            <field>Account.NIBA__Accounting_Periods__r.NIBA__Postings__r$NIBA__Debit_Amount_In_Settlement_CCY__c</field>
+        </columns>
+        <currency>GBP</currency>
+        <filter>
+            <criteriaItems>
+                <column>Account.NIBA__Accounting_Periods__r$NIBA__Accounting_Period_Month__c</column>
+                <columnToColumn>false</columnToColumn>
+                <isUnlocked>true</isUnlocked>
+                <operator>equals</operator>
+                <value></value>
+            </criteriaItems>
+            <criteriaItems>
+                <column>Account.NIBA__Accounting_Periods__r$NIBA__Accounting_Period_Year__c</column>
+                <columnToColumn>false</columnToColumn>
+                <isUnlocked>true</isUnlocked>
+                <operator>equals</operator>
+                <value>2025</value>
+            </criteriaItems>
+        </filter>
+        <format>Summary</format>
+        <name>Movement (Current Period)</name>
+        <params>
+            <name>co</name>
+            <value>0</value>
+        </params>
+        <reportType>Accounting_Period_Trial_Balance_Report_Type__c</reportType>
+        <scope>user</scope>
+        <showGrandTotal>true</showGrandTotal>
+        <showSubTotals>true</showSubTotals>
+        <timeFrameFilter>
+            <dateColumn>Account.NIBA__Accounting_Periods__r.NIBA__Postings__r$CreatedDate</dateColumn>
+            <interval>INTERVAL_CUSTOM</interval>
+        </timeFrameFilter>
+    </block>
+    <block>
+        <blockInfo>
+            <aggregateReferences>
+                <aggregate>FORMULA3</aggregate>
+            </aggregateReferences>
+            <blockId>B2</blockId>
+            <joinTable>Account</joinTable>
+        </blockInfo>
+        <columns>
+            <field>Account$Name</field>
+        </columns>
+        <currency>GBP</currency>
+        <format>Summary</format>
+        <name>Ending Balance</name>
+        <params>
+            <name>co</name>
+            <value>0</value>
+        </params>
+        <reportType>Accounting_Period_Trial_Balance_Report_Type__c</reportType>
+        <scope>user</scope>
+        <showGrandTotal>true</showGrandTotal>
+        <showSubTotals>true</showSubTotals>
+        <timeFrameFilter>
+            <dateColumn>Account.NIBA__Accounting_Periods__r.NIBA__Postings__r$CreatedDate</dateColumn>
+            <interval>INTERVAL_CUSTOM</interval>
+        </timeFrameFilter>
+    </block>
+    <blockInfo>
+        <blockId xsi:nil="true"/>
+        <joinTable>Account</joinTable>
+    </blockInfo>
+    <description>Trial Balance Accounting Period Joined Report based on Accounting_Period_Trial_Balance_Report_Type</description>
+    <format>MultiBlock</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>Account.NIBA__Accounting_Periods__r.NIBA__Postings__r$NIBA__Legal_Entity__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>Account.NIBA__Accounting_Periods__r.NIBA__Postings__r$NIBA__Settlement_Currency__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>Account.NIBA__Accounting_Periods__r.NIBA__Postings__r$NIBA__Account_Type__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>GL Extract report - HWK</name>
+    <params>
+        <name>lsk</name>
+        <value>1</value>
+    </params>
+    <reportType>Accounting_Period_Trial_Balance_Report_Type__c</reportType>
+    <showDetails>false</showDetails>
+</Report>

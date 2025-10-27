@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Adverse Media Financial Crime</fullName>
+        <default>false</default>
+        <label>Adverse Media Financial Crime</label>
+    </customValue>
+    <customValue>
+        <fullName>Adverse Media General</fullName>
+        <default>false</default>
+        <label>Adverse Media General</label>
+    </customValue>
+    <customValue>
+        <fullName>Adverse Media Fraud</fullName>
+        <default>false</default>
+        <label>Adverse Media Fraud</label>
+    </customValue>
+    <customValue>
+        <fullName>Adverse Media Narcotics</fullName>
+        <default>false</default>
+        <label>Adverse Media Narcotics</label>
+    </customValue>
+    <customValue>
+        <fullName>Adverse Media Sexual Crime</fullName>
+        <default>false</default>
+        <label>Adverse Media Sexual Crime</label>
+    </customValue>
+    <customValue>
+        <fullName>Adverse Media Terrorism</fullName>
+        <default>false</default>
+        <label>Adverse Media Terrorism</label>
+    </customValue>
+    <customValue>
+        <fullName>Adverse Media Violent Crime</fullName>
+        <default>false</default>
+        <label>Adverse Media Violent Crime</label>
+    </customValue>
+    <customValue>
+        <fullName>PEP</fullName>
+        <default>false</default>
+        <label>PEP</label>
+    </customValue>
+    <customValue>
+        <fullName>Other Crime</fullName>
+        <default>false</default>
+        <label>Other Crime</label>
+    </customValue>
+    <description>f-PBI46085-HIBLADO-140-HIBL-161-HIBL-520-Create_new_fields_on_Account_object</description>
+    <masterLabel>Adverse Media Categories</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

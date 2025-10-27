@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Coverage_Code__c</fullName>
+    <label>Coverage Code</label>
+    <required>true</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Building</fullName>
+                <default>false</default>
+                <label>Building</label>
+            </value>
+            <value>
+                <fullName>Business Personal Property</fullName>
+                <default>false</default>
+                <label>Business Personal Property</label>
+            </value>
+            <value>
+                <fullName>Business Income</fullName>
+                <default>false</default>
+                <label>Business Income</label>
+            </value>
+            <value>
+                <fullName>Business Income 12 Mos ALS</fullName>
+                <default>false</default>
+                <label>Business Income 12 Mos ALS</label>
+            </value>
+            <value>
+                <fullName>Business Income w/ EE 12 Mos ALS</fullName>
+                <default>false</default>
+                <label>Business Income w/ EE 12 Mos ALS</label>
+            </value>
+            <value>
+                <fullName>Business Income w/ Extra Expense</fullName>
+                <default>false</default>
+                <label>Business Income w/ Extra Expense</label>
+            </value>
+            <value>
+                <fullName>Business Income w/ Extra Expense ALS</fullName>
+                <default>false</default>
+                <label>Business Income w/ Extra Expense ALS</label>
+            </value>
+            <value>
+                <fullName>Extra Expense</fullName>
+                <default>false</default>
+                <label>Extra Expense</label>
+            </value>
+            <value>
+                <fullName>Outdoor Property</fullName>
+                <default>false</default>
+                <label>Outdoor Property</label>
+            </value>
+            <value>
+                <fullName>Swimming Pool</fullName>
+                <default>false</default>
+                <label>Swimming Pool</label>
+            </value>
+            <value>
+                <fullName>Fence</fullName>
+                <default>false</default>
+                <label>Fence</label>
+            </value>
+            <value>
+                <fullName>Lights</fullName>
+                <default>false</default>
+                <label>Lights</label>
+            </value>
+            <value>
+                <fullName>Electronic Data Processing</fullName>
+                <default>false</default>
+                <label>Electronic Data Processing</label>
+            </value>
+            <value>
+                <fullName>Flood</fullName>
+                <default>false</default>
+                <label>Flood</label>
+            </value>
+            <value>
+                <fullName>Earthquake</fullName>
+                <default>false</default>
+                <label>Earthquake</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

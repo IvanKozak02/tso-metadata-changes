@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Message</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Messages</value>
+    </caseValues>
+    <nameFieldLabel>Message</nameFieldLabel>
+    <startsWith>Consonant</startsWith>
+    <webLinks>
+        <label><!-- Check_A_S_Status --></label>
+        <name>Check_A_S_Status</name>
+    </webLinks>
+</CustomObjectTranslation>

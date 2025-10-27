@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Deprecated - Bureau Type --></label>
+    <name>NIBA__Bureau_Type__c</name>
+    <picklistValues>
+        <masterLabel>ILU</masterLabel>
+        <translation><!-- ILU --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LIRMA</masterLabel>
+        <translation><!-- LIRMA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lloyd’s</masterLabel>
+        <translation><!-- Lloyd’s --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

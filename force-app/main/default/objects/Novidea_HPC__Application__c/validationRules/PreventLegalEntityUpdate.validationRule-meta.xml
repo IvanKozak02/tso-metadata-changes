@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PreventLegalEntityUpdate</fullName>
+    <active>true</active>
+    <description>HIBL-2899. Prevent the update of the Legal Entity once set.</description>
+    <errorConditionFormula>AND (
+$Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+PRIORVALUE(Novidea_HPC__Legal_Entity__c) != null,
+ISCHANGED(Novidea_HPC__Legal_Entity__c)
+)</errorConditionFormula>
+    <errorMessage>Once a Legal Entity has been set to this Quotation, it cannot be changed.</errorMessage>
+</ValidationRule>

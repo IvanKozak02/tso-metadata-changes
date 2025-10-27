@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ConnectedApp xmlns="http://soap.sforce.com/2006/04/metadata">
+    <contactEmail>devops@novidea.com</contactEmail>
+    <label>Novidea Devops CircleCI</label>
+    <oauthConfig>
+        <callbackUrl>http://localhost:1717/OauthRedirect</callbackUrl>
+        <certificate>MIIDmzCCAoMCFC7nPxinbtvMzSSe/+daj5pWyAF7MA0GCSqGSIb3DQEBCwUAMIGJMQswCQYDVQQGEwJJTDERMA8GA1UECAwISGFzaGFyb24xEDAOBgNVBAcMB05ldGFueWExEDAOBgNVBAoMB05vdmlkZWExDzANBgNVBAsMBkRldk9wczEPMA0GA1UEAwwGZm9yIFNGMSEwHwYJKoZIhvcNAQkBFhJkZXZvcHNAbm92aWRlYS5jb20wHhcNMjMwMTA4MTQzOTQwWhcNMjUwMTA3MTQzOTQwWjCBiTELMAkGA1UEBhMCSUwxETAPBgNVBAgMCEhhc2hhcm9uMRAwDgYDVQQHDAdOZXRhbnlhMRAwDgYDVQQKDAdOb3ZpZGVhMQ8wDQYDVQQLDAZEZXZPcHMxDzANBgNVBAMMBmZvciBTRjEhMB8GCSqGSIb3DQEJARYSZGV2b3BzQG5vdmlkZWEuY29tMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxMEid/IzRdJsm3rWkKPyQig0qb33CDhvkSdi9bDW7Kecp8A9icGBKqwXldwuA6VFEwUKMY+WJAqO4sh3t83xuzwOxwTrfpOttBBh8QZ5Fah1qs5J7oHGe5vOPwyNzJ9o1yvOeAYvAn+lXYSWz5Hp0DIrIJr9GvjXhPas2LUWLZ4IrgIPPq36F/F0ZWk3TNl9yQqpJ3JA+aWUxW6kOOAvj3FMxLyt9qeF4FHOZKek0QTwyQ1kTpeK9lbjOUKeo1MFAwN6Utyn3Sam0n9tnhsqEHVIlw4EXhJ2iO1qe+tc6ZfGSDBOh2U2tDDQg979KTBxEaIPjH0daIeaEhFTxib9+QIDAQABMA0GCSqGSIb3DQEBCwUAA4IBAQAxLQI0es72ZB69GQlRBpayFNf7ccuQD02Q2x9lULGIbN4b9a06vc/oD6+JP501NouUrk2o0TjYSg1D7ZK/VGeGmEA+SIGLeEPXsAooTI+ozT0aTjqh5L7Q7v1gmpW25I1jFWVmIiHvs0MDtVTaK96ngDZ6VYR1v3Mtwa7h/7IAirfhghZUHZATJKbxFJQamAeJ1iOaxGiIwO8/D7SIOaOgJ6EX9VNhedCQJSy8YvFm8BAn9RL+H3OoJSDRCm5otxQfCWfxCq6UolN5fSIOf0sHZnHVJAuEVAPuEfb9lxIhdxaPMPz1wKTIHGWD0PUScOQZpOylzjDb3r7/JPwJ9Kec</certificate>
+        <consumerKey>3MVG9xj60O9CjKHrE7FhA5I7_u5tfyKNHY2Lr5zACaLPtjBQATsVoh70HnXGBSXMj5JwFwrWzs1K87_ctWJ2u</consumerKey>
+        <isAdminApproved>true</isAdminApproved>
+        <isClientCredentialEnabled>false</isClientCredentialEnabled>
+        <isCodeCredentialEnabled>false</isCodeCredentialEnabled>
+        <isCodeCredentialPostOnly>false</isCodeCredentialPostOnly>
+        <isConsumerSecretOptional>false</isConsumerSecretOptional>
+        <isIntrospectAllTokens>false</isIntrospectAllTokens>
+        <isNamedUserJwtEnabled>false</isNamedUserJwtEnabled>
+        <isPkceRequired>false</isPkceRequired>
+        <isRefreshTokenRotationEnabled>false</isRefreshTokenRotationEnabled>
+        <isSecretRequiredForRefreshToken>false</isSecretRequiredForRefreshToken>
+        <isSecretRequiredForTokenExchange>false</isSecretRequiredForTokenExchange>
+        <isTokenExchangeEnabled>false</isTokenExchangeEnabled>
+        <scopes>Api</scopes>
+        <scopes>Full</scopes>
+        <scopes>RefreshToken</scopes>
+    </oauthConfig>
+    <oauthPolicy>
+        <ipRelaxation>ENFORCE</ipRelaxation>
+        <isTokenExchangeFlowEnabled>false</isTokenExchangeFlowEnabled>
+        <refreshTokenPolicy>infinite</refreshTokenPolicy>
+    </oauthPolicy>
+    <profileName>System Administrator</profileName>
+</ConnectedApp>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Processing_Type__c</fullName>
+    <description>f-PBI97980-HIBLADO-1197-HIBL-3001-Create_Claim_Update</description>
+    <label>Processing Type</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Advice only</fullName>
+                <default>false</default>
+                <label>Advice only</label>
+            </value>
+            <value>
+                <fullName>Settlement Advice</fullName>
+                <default>false</default>
+                <label>Settlement Advice</label>
+            </value>
+            <value>
+                <fullName>Direct settlements</fullName>
+                <default>false</default>
+                <label>Direct settlements</label>
+            </value>
+            <value>
+                <fullName>Fees only</fullName>
+                <default>false</default>
+                <label>Fees only</label>
+            </value>
+            <value>
+                <fullName>Non-Financial</fullName>
+                <default>false</default>
+                <label>Non-Financial</label>
+            </value>
+            <value>
+                <fullName>Fast Claims Payment</fullName>
+                <default>false</default>
+                <label>Fast Claims Payment</label>
+            </value>
+            <value>
+                <fullName>Rate of Exchange difference</fullName>
+                <default>false</default>
+                <label>Rate of Exchange difference</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

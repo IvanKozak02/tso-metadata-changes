@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Direct Commercial</fullName>
+        <default>false</default>
+        <label>Direct Commercial</label>
+    </customValue>
+    <customValue>
+        <fullName>Direct Consumer</fullName>
+        <default>false</default>
+        <label>Direct Consumer</label>
+    </customValue>
+    <customValue>
+        <fullName>Direct Reinsured</fullName>
+        <default>false</default>
+        <label>Direct Reinsured</label>
+    </customValue>
+    <customValue>
+        <fullName>Indirect Policyholder</fullName>
+        <default>false</default>
+        <label>Indirect Policyholder</label>
+    </customValue>
+    <customValue>
+        <fullName>Original Insured</fullName>
+        <default>false</default>
+        <label>Original Insured</label>
+    </customValue>
+    <customValue>
+        <fullName>Policy holder via Producing Intermediary</fullName>
+        <default>false</default>
+        <label>Policy holder via Producing Intermediary</label>
+    </customValue>
+    <customValue>
+        <fullName>Premium Invoice Party</fullName>
+        <default>false</default>
+        <label>Premium Invoice Party</label>
+    </customValue>
+    <customValue>
+        <fullName>Producing Intermediary</fullName>
+        <default>false</default>
+        <label>Producing Intermediary</label>
+    </customValue>
+    <customValue>
+        <fullName>TP Coverholder</fullName>
+        <default>false</default>
+        <label>TP Coverholder</label>
+    </customValue>
+    <customValue>
+        <fullName>First Party Coverholder</fullName>
+        <default>false</default>
+        <label>First Party Coverholder</label>
+    </customValue>
+    <customValue>
+        <fullName>Other</fullName>
+        <default>false</default>
+        <label>Other</label>
+    </customValue>
+    <description>f-PBI46085-HIBLADO-140-HIBL-161-HIBL-520-Create_new_fields_on_Account_object</description>
+    <masterLabel>Client Type</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

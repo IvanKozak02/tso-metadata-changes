@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>UpdatingClosedStep</fullName>
+    <active>true</active>
+    <description>HIBL-3032.</description>
+    <errorConditionFormula>AND (
+    $Setup.Novidea_HPC__Trigger__c.Novidea_HPC__Stop_Validation_Rule__c != True,
+    NBPM__IsClosed__c = false,
+    PRIORVALUE(NBPM__IsClosed__c) = true,
+    NOT (
+        OR (
+            $Profile.Name = &quot;System Administrator&quot;,
+            $Profile.Name = &quot;Custom Admin&quot;,
+            $Profile.Name = &quot;System Admin&quot;,
+            AND(
+                NBPM__Step_Order__r.SCP_Approved__c,
+                $Profile.Name = &quot;Governance - SCP&quot;
+            )
+        )
+    ) 
+)</errorConditionFormula>
+    <errorMessage>You can&apos;t update a closed Step.</errorMessage>
+</ValidationRule>

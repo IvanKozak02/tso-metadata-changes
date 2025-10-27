@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Primary_Reason_InitiatedBy_Type_Based__c</fullName>
+    <description>Scenario B:Dependency on Initiated By This logic applies when Endorsement Type is &apos;BOR Outgoing&apos; or &apos;Policy Cancellation&apos;.
+TSO - 2858</description>
+    <label>Primary Endorsement Reason</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Initiated_By__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Claims Service</fullName>
+                <default>false</default>
+                <label>Claims Service</label>
+            </value>
+            <value>
+                <fullName>Poor Service / Complaint</fullName>
+                <default>false</default>
+                <label>Poor Service / Complaint</label>
+            </value>
+            <value>
+                <fullName>Client Acquired / Merged</fullName>
+                <default>false</default>
+                <label>Client Acquired / Merged</label>
+            </value>
+            <value>
+                <fullName>Ceased Trading</fullName>
+                <default>false</default>
+                <label>Ceased Trading</label>
+            </value>
+            <value>
+                <fullName>Better Terms Elsewhere</fullName>
+                <default>false</default>
+                <label>Better Terms Elsewhere</label>
+            </value>
+            <value>
+                <fullName>Cover No Longer Required</fullName>
+                <default>false</default>
+                <label>Cover No Longer Required</label>
+            </value>
+            <value>
+                <fullName>Product Unsuitable / Misunderstood</fullName>
+                <default>false</default>
+                <label>Product Unsuitable / Misunderstood</label>
+            </value>
+            <value>
+                <fullName>Carrier Unsuitable</fullName>
+                <default>false</default>
+                <label>Carrier Unsuitable</label>
+            </value>
+            <value>
+                <fullName>Product Cancelled Within Cooling Off Period</fullName>
+                <default>false</default>
+                <label>Product Cancelled Within Cooling Off Period</label>
+            </value>
+            <value>
+                <fullName>Outside of Our Appetite</fullName>
+                <default>false</default>
+                <label>Outside of Our Appetite</label>
+            </value>
+            <value>
+                <fullName>Non-Payment</fullName>
+                <default>false</default>
+                <label>Non-Payment</label>
+            </value>
+            <value>
+                <fullName>Subjectivities / Warranties</fullName>
+                <default>false</default>
+                <label>Subjectivities / Warranties</label>
+            </value>
+            <value>
+                <fullName>Change of Appetite</fullName>
+                <default>false</default>
+                <label>Change of Appetite</label>
+            </value>
+            <value>
+                <fullName>Run Out of Capacity</fullName>
+                <default>false</default>
+                <label>Run Out of Capacity</label>
+            </value>
+            <value>
+                <fullName>Outside of LTA Provisions</fullName>
+                <default>false</default>
+                <label>Outside of LTA Provisions</label>
+            </value>
+            <value>
+                <fullName>Lack of Reinsurance Capacity</fullName>
+                <default>false</default>
+                <label>Lack of Reinsurance Capacity</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Client Initiated</controllingFieldValue>
+            <valueName>Claims Service</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Client Initiated</controllingFieldValue>
+            <valueName>Poor Service / Complaint</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Client Initiated</controllingFieldValue>
+            <valueName>Client Acquired / Merged</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Client Initiated</controllingFieldValue>
+            <valueName>Ceased Trading</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Client Initiated</controllingFieldValue>
+            <valueName>Better Terms Elsewhere</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Client Initiated</controllingFieldValue>
+            <valueName>Cover No Longer Required</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Client Initiated</controllingFieldValue>
+            <valueName>Product Unsuitable / Misunderstood</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Client Initiated</controllingFieldValue>
+            <valueName>Carrier Unsuitable</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Client Initiated</controllingFieldValue>
+            <valueName>Product Cancelled Within Cooling Off Period</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Client Initiated</controllingFieldValue>
+            <valueName>Outside of Our Appetite</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Carrier Initiated</controllingFieldValue>
+            <valueName>Non-Payment</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Carrier Initiated</controllingFieldValue>
+            <valueName>Subjectivities / Warranties</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Carrier Initiated</controllingFieldValue>
+            <valueName>Change of Appetite</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Carrier Initiated</controllingFieldValue>
+            <valueName>Run Out of Capacity</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Carrier Initiated</controllingFieldValue>
+            <valueName>Outside of LTA Provisions</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Carrier Initiated</controllingFieldValue>
+            <valueName>Lack of Reinsurance Capacity</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

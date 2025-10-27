@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Unmatched</fullName>
+    <columns>NAME</columns>
+    <columns>NIBA__Bank_Statement_Name__c</columns>
+    <columns>NIBA__Bank_Statement_Date__c</columns>
+    <columns>NIBA__Bank_Account__c</columns>
+    <columns>NIBA__Bank_Reference__c</columns>
+    <columns>NIBA__Debit_Amount__c</columns>
+    <columns>NIBA__Credit_Amount__c</columns>
+    <columns>NIBA__Currency__c</columns>
+    <columns>NIBA__Details__c</columns>
+    <columns>NIBA__Status__c</columns>
+    <columns>CREATED_DATE</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>NIBA__Status__c</field>
+        <operation>equals</operation>
+        <value>Unmatched</value>
+    </filters>
+    <label>Unmatched</label>
+</ListView>

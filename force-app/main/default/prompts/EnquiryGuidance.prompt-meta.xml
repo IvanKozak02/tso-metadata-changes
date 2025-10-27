@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Prompt xmlns="http://soap.sforce.com/2006/04/metadata">
+    <masterLabel>Enquiry Guidance</masterLabel>
+    <promptVersions>
+        <body>&lt;p&gt;&lt;em style=&quot;color: rgb(0, 0, 0);&quot;&gt;enquiry is the first stage of client engagement &lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em style=&quot;color: rgb(0, 0, 0);&quot;&gt;and represents initial information capture about a risk &lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Press the new button to create a new enquiry&lt;/li&gt;&lt;li&gt;Populate the mandatory fields&lt;/li&gt;&lt;li&gt;Press save&lt;/li&gt;&lt;/ul&gt;</body>
+        <customApplication>Novidea</customApplication>
+        <delayDays>1</delayDays>
+        <displayType>DockedComposer</displayType>
+        <experience>Lightning</experience>
+        <header>Enquiry Menu</header>
+        <isPublished>true</isPublished>
+        <masterLabel>Enquiry Guidance</masterLabel>
+        <publishedDate>2024-09-08</publishedDate>
+        <shouldDisplayActionButton>false</shouldDisplayActionButton>
+        <shouldIgnoreGlobalDelay>true</shouldIgnoreGlobalDelay>
+        <startDate>2024-06-18</startDate>
+        <targetPageKey1>Novidea_HPC__Lead__c</targetPageKey1>
+        <targetPageKey2>list</targetPageKey2>
+        <targetPageType>standard__objectPage</targetPageType>
+        <timesToDisplay>1</timesToDisplay>
+        <title>Steps</title>
+        <userAccess>Everyone</userAccess>
+        <userProfileAccess>Everyone</userProfileAccess>
+        <versionNumber>1</versionNumber>
+    </promptVersions>
+</Prompt>

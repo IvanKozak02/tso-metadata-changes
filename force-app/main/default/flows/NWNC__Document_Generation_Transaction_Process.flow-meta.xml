@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <description>to send error message in email</description>
+        <name>Error_Message_Email</name>
+        <label>Error Message Email</label>
+        <locationX>376</locationX>
+        <locationY>291</locationY>
+        <actionName>emailSimple</actionName>
+        <actionType>emailSimple</actionType>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>emailBody</name>
+            <value>
+                <elementReference>ErrorMessage</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailAddresses</name>
+            <value>
+                <elementReference>$Setup.NOVU__Settings__c.NOVU__Support_Email__c</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailSubject</name>
+            <value>
+                <stringValue>An error has occured from Document Generation Transaction Process</stringValue>
+            </value>
+        </inputParameters>
+        <nameSegment>emailSimple</nameSegment>
+    </actionCalls>
+    <actionCalls>
+        <description>Sends an email to task owner</description>
+        <name>Send_Document_Generation_Task_Email</name>
+        <label>Send Document Generation Task Email</label>
+        <locationX>233</locationX>
+        <locationY>440</locationY>
+        <actionName>Task.NWNC__Document_Generation_Task_Alert</actionName>
+        <actionType>emailAlert</actionType>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>SObjectRowId</name>
+            <value>
+                <elementReference>TaskRecord.Id</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>Task.NWNC__Document_Generation_Task_Alert</nameSegment>
+    </actionCalls>
+    <apiVersion>50.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <description>Set values on content document link record</description>
+        <name>Prepare_Document_Record</name>
+        <label>Prepare Document Record</label>
+        <locationX>1022</locationX>
+        <locationY>453</locationY>
+        <assignmentItems>
+            <assignToReference>DocumentLink.ShareType</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>V</stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>DocumentLink.LinkedEntityId</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>TaskRecord.Id</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>DocumentLink.ContentDocumentId</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Fetch_Document_Id.ContentDocumentId</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Create_Document_Link</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <description>Set values in a task record</description>
+        <name>Prepare_Task_Record</name>
+        <label>Prepare Task Record</label>
+        <locationX>474</locationX>
+        <locationY>90</locationY>
+        <assignmentItems>
+            <assignToReference>TaskRecord.OwnerId</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Record.OwnerId</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>TaskRecord.WhatId</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>RelatedRecordId</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>TaskRecord.Status</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>In Progress</stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>TaskRecord.ActivityDate</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Flow.CurrentDate</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>TaskRecord.Description</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>DescriptionMessage</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>TaskRecord.Subject</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Document Generation Task Assigned</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Create_Task</targetReference>
+        </connector>
+    </assignments>
+    <decisions>
+        <name>Check_Document_Transaction_Status</name>
+        <label>Check Document Transaction Status</label>
+        <locationX>857</locationX>
+        <locationY>116</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>If_Status_is_Success</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.NWNC__Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Success</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Fetch_Document_Id</targetReference>
+            </connector>
+            <doesRequireRecordChangedToMeetCriteria>true</doesRequireRecordChangedToMeetCriteria>
+            <label>If Status is Success</label>
+        </rules>
+        <rules>
+            <name>If_Status_is_Failure</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.NWNC__Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Failed</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Get_Assigned_User</targetReference>
+            </connector>
+            <label>If Status is Failure</label>
+        </rules>
+    </decisions>
+    <description>Document Generation Transaction process
+*Creates Task for Success or Failure Status
+*Creates Content Document Link
+*Sends email notification to task owner</description>
+    <formulas>
+        <description>Success or Failure message</description>
+        <name>DescriptionMessage</name>
+        <dataType>String</dataType>
+        <expression>&apos;Document successfully created.&apos;</expression>
+    </formulas>
+    <formulas>
+        <name>FileLink</name>
+        <dataType>String</dataType>
+        <expression>&apos;/servlet/servlet.FileDownload?file=&apos;+{!$Record.NWNC__FileId__c}</expression>
+    </formulas>
+    <formulas>
+        <description>Provides Id of related record</description>
+        <name>RelatedRecordId</name>
+        <dataType>String</dataType>
+        <expression>{!$Record.NWNC__SourceObjectId__c}</expression>
+    </formulas>
+    <interviewLabel>Document Generation Transaction {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Document Generation Transaction Process</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>FREE_FORM_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordCreates>
+        <description>Create a new content documnet link for task</description>
+        <name>Create_Document_Link</name>
+        <label>Create Document Link</label>
+        <locationX>770</locationX>
+        <locationY>522</locationY>
+        <connector>
+            <targetReference>Get_Assigned_User</targetReference>
+        </connector>
+        <faultConnector>
+            <targetReference>Error_Message_Email</targetReference>
+        </faultConnector>
+        <inputReference>DocumentLink</inputReference>
+    </recordCreates>
+    <recordCreates>
+        <description>Create a new task record on Document Generation Transaction Success or Failure.</description>
+        <name>Create_Task</name>
+        <label>Create Task</label>
+        <locationX>642</locationX>
+        <locationY>35</locationY>
+        <connector>
+            <targetReference>Check_Document_Transaction_Status</targetReference>
+        </connector>
+        <faultConnector>
+            <targetReference>Error_Message_Email</targetReference>
+        </faultConnector>
+        <inputReference>TaskRecord</inputReference>
+    </recordCreates>
+    <recordLookups>
+        <description>fetch content document id</description>
+        <name>Fetch_Document_Id</name>
+        <label>Fetch Document Id</label>
+        <locationX>1110</locationX>
+        <locationY>263</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Prepare_Document_Record</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.NWNC__FileId__c</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>ContentVersion</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <name>Get_Assigned_User</name>
+        <label>Get Assigned User</label>
+        <locationX>494</locationX>
+        <locationY>430</locationY>
+        <assignNullValuesIfNoRecordsFound>true</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Send_Document_Generation_Task_Email</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>TaskRecord.OwnerId</elementReference>
+            </value>
+        </filters>
+        <object>User</object>
+        <outputReference>AssignedUser</outputReference>
+        <queriedFields>Id</queriedFields>
+        <queriedFields>Name</queriedFields>
+        <queriedFields>Email</queriedFields>
+    </recordLookups>
+    <start>
+        <locationX>50</locationX>
+        <locationY>50</locationY>
+        <connector>
+            <targetReference>Prepare_Task_Record</targetReference>
+        </connector>
+        <doesRequireRecordChangedToMeetCriteria>true</doesRequireRecordChangedToMeetCriteria>
+        <filterLogic>or</filterLogic>
+        <filters>
+            <field>NWNC__Status__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Success</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>NWNC__Status__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Failed</stringValue>
+            </value>
+        </filters>
+        <object>NWNC__Document_Gen_Transaction__c</object>
+        <recordTriggerType>Update</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+    <textTemplates>
+        <name>ErrorMessage</name>
+        <isViewedAsPlainText>true</isViewedAsPlainText>
+        <text>Error occured in Document Generation Transaction Process flow : {!$Flow.FaultMessage}
+
+Thanks,</text>
+    </textTemplates>
+    <variables>
+        <name>AssignedUser</name>
+        <dataType>SObject</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>true</isOutput>
+        <objectType>User</objectType>
+    </variables>
+    <variables>
+        <description>Content Document Link</description>
+        <name>DocumentLink</name>
+        <dataType>SObject</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>true</isOutput>
+        <objectType>ContentDocumentLink</objectType>
+    </variables>
+    <variables>
+        <description>Task record to be created</description>
+        <name>TaskRecord</name>
+        <dataType>SObject</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>true</isOutput>
+        <objectType>Task</objectType>
+    </variables>
+</Flow>

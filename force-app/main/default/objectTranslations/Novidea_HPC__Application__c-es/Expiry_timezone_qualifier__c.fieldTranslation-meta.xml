@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Expiry timezone qualifier --></label>
+    <name>Expiry_timezone_qualifier__c</name>
+    <picklistValues>
+        <masterLabel>As the Original Policy</masterLabel>
+        <translation><!-- As the Original Policy --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>At Cover Holder Address</masterLabel>
+        <translation><!-- At Cover Holder Address --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>At Situation Address</masterLabel>
+        <translation><!-- At Situation Address --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>At the Address of the Insured</masterLabel>
+        <translation><!-- At the Address of the Insured --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>At the Address of the Original Insured</masterLabel>
+        <translation><!-- At the Address of the Original Insured --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>At the Location the Loss Occured</masterLabel>
+        <translation><!-- At the Location the Loss Occured --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>At the Location the Property is Insured</masterLabel>
+        <translation><!-- At the Location the Property is Insured --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mailing Address of the Insured</masterLabel>
+        <translation><!-- Mailing Address of the Insured --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

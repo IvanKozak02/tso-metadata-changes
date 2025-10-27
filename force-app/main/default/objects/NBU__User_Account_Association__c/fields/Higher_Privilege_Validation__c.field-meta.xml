@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Higher_Privilege_Validation__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>HIBL-3838. Hidden field. Used to trigger validation rule that prevents activating when there is a higher level association already active.</description>
+    <label>Higher Privilege Validation</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

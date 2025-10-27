@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>User_Legal_Entity_Association</fullName>
+    <fields>Name</fields>
+    <fields>NBU__Account__c</fields>
+    <fields>Legal_Entity_Type__c</fields>
+    <fields>NBU__User__c</fields>
+    <fields>NBU__Active__c</fields>
+    <label>User Legal Entity Association</label>
+</CompactLayout>

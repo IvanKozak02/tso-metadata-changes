@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Sum Insured or Limit Basis DEPRECATED --></label>
+    <name>Sum_Insured_or_Limit_Basis_DEPRECATED__c</name>
+    <picklistValues>
+        <masterLabel>Agg with 2 round clock reinst</masterLabel>
+        <translation><!-- Agg with 2 round clock reinst --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Aggregate over whole policy</masterLabel>
+        <translation><!-- Aggregate over whole policy --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any 1 loss any 1 conveyance</masterLabel>
+        <translation><!-- Any 1 loss any 1 conveyance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any 1 person and pas and pat any 1 acc</masterLabel>
+        <translation><!-- Any 1 person and pas and pat any 1 acc --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any 1 person passenger patient</masterLabel>
+        <translation><!-- Any 1 person passenger patient --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one accident or occurrence</masterLabel>
+        <translation><!-- Any one accident or occurrence --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one aircraft</masterLabel>
+        <translation><!-- Any one aircraft --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one animal</masterLabel>
+        <translation><!-- Any one animal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one assured</masterLabel>
+        <translation><!-- Any one assured --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one barge</masterLabel>
+        <translation><!-- Any one barge --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one building</masterLabel>
+        <translation><!-- Any one building --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one catastrophe</masterLabel>
+        <translation><!-- Any one catastrophe --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one claim</masterLabel>
+        <translation><!-- Any one claim --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one claim and in all</masterLabel>
+        <translation><!-- Any one claim and in all --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one contract</masterLabel>
+        <translation><!-- Any one contract --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one conveyance</masterLabel>
+        <translation><!-- Any one conveyance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one country</masterLabel>
+        <translation><!-- Any one country --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one crew member</masterLabel>
+        <translation><!-- Any one crew member --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one declaration</masterLabel>
+        <translation><!-- Any one declaration --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one event</masterLabel>
+        <translation><!-- Any one event --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one grounding</masterLabel>
+        <translation><!-- Any one grounding --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one hull</masterLabel>
+        <translation><!-- Any one hull --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one interest</masterLabel>
+        <translation><!-- Any one interest --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one item</masterLabel>
+        <translation><!-- Any one item --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one known accumulation</masterLabel>
+        <translation><!-- Any one known accumulation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one life</masterLabel>
+        <translation><!-- Any one life --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one loc any one assured</masterLabel>
+        <translation><!-- Any one loc any one assured --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one location</masterLabel>
+        <translation><!-- Any one location --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one loss</masterLabel>
+        <translation><!-- Any one loss --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one loss any one location</masterLabel>
+        <translation><!-- Any one loss any one location --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one loss or series of losses</masterLabel>
+        <translation><!-- Any one loss or series of losses --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one member</masterLabel>
+        <translation><!-- Any one member --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one occurrence</masterLabel>
+        <translation><!-- Any one occurrence --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one platform</masterLabel>
+        <translation><!-- Any one platform --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one policy</masterLabel>
+        <translation><!-- Any one policy --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one property</masterLabel>
+        <translation><!-- Any one property --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one risk</masterLabel>
+        <translation><!-- Any one risk --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one satellite</masterLabel>
+        <translation><!-- Any one satellite --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one satellite launch</masterLabel>
+        <translation><!-- Any one satellite launch --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one schedule</masterLabel>
+        <translation><!-- Any one schedule --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one sending</masterLabel>
+        <translation><!-- Any one sending --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one shipment</masterLabel>
+        <translation><!-- Any one shipment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one show</masterLabel>
+        <translation><!-- Any one show --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one steamer</masterLabel>
+        <translation><!-- Any one steamer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one time</masterLabel>
+        <translation><!-- Any one time --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one truck</masterLabel>
+        <translation><!-- Any one truck --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one unit</masterLabel>
+        <translation><!-- Any one unit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one vehicle</masterLabel>
+        <translation><!-- Any one vehicle --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Any one vessel</masterLabel>
+        <translation><!-- Any one vessel --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>As original</masterLabel>
+        <translation><!-- As original --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Combined single limit</masterLabel>
+        <translation><!-- Combined single limit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Combined single lmt any 1 loss</masterLabel>
+        <translation><!-- Combined single lmt any 1 loss --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Contractual limit of indemnity</masterLabel>
+        <translation><!-- Contractual limit of indemnity --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Each and every acceptance</masterLabel>
+        <translation><!-- Each and every acceptance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Each and every accident</masterLabel>
+        <translation><!-- Each and every accident --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Each and every aircraft</masterLabel>
+        <translation><!-- Each and every aircraft --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Each and every claim</masterLabel>
+        <translation><!-- Each and every claim --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Each and every event</masterLabel>
+        <translation><!-- Each and every event --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Each and every interest</masterLabel>
+        <translation><!-- Each and every interest --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Each and every loss</masterLabel>
+        <translation><!-- Each and every loss --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Each and every loss and each loc</masterLabel>
+        <translation><!-- Each and every loss and each loc --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Each and every occurrence</masterLabel>
+        <translation><!-- Each and every occurrence --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Each and every risk</masterLabel>
+        <translation><!-- Each and every risk --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Each claim</masterLabel>
+        <translation><!-- Each claim --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Each incident</masterLabel>
+        <translation><!-- Each incident --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Each occurrence</masterLabel>
+        <translation><!-- Each occurrence --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Each or every loss or series or event</masterLabel>
+        <translation><!-- Each or every loss or series or event --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Each or every loss xcept c clause</masterLabel>
+        <translation><!-- Each or every loss xcept c clause --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Each single voyage each vessel</masterLabel>
+        <translation><!-- Each single voyage each vessel --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Each unit each interest</masterLabel>
+        <translation><!-- Each unit each interest --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Highest sum insured</masterLabel>
+        <translation><!-- Highest sum insured --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>In agg followed by each or every</masterLabel>
+        <translation><!-- In agg followed by each or every --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>In agg with unlimited reinst</masterLabel>
+        <translation><!-- In agg with unlimited reinst --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>In aggregate</masterLabel>
+        <translation><!-- In aggregate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>In all</masterLabel>
+        <translation><!-- In all --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Limit of loss</masterLabel>
+        <translation><!-- Limit of loss --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Maximum</masterLabel>
+        <translation><!-- Maximum --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Maximum any one person</masterLabel>
+        <translation><!-- Maximum any one person --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not applicable</masterLabel>
+        <translation><!-- Not applicable --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Per covered person</masterLabel>
+        <translation><!-- Per covered person --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Per insured event</masterLabel>
+        <translation><!-- Per insured event --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Per person</masterLabel>
+        <translation><!-- Per person --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Per week</masterLabel>
+        <translation><!-- Per week --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sum insured or reinsured</masterLabel>
+        <translation><!-- Sum insured or reinsured --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Total loss only</masterLabel>
+        <translation><!-- Total loss only --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Unlimited</masterLabel>
+        <translation><!-- Unlimited --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

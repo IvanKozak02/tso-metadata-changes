@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Exterior Wall Construction Code --></label>
+    <name>Exterior_Wall_Construction_Code__c</name>
+</CustomFieldTranslation>

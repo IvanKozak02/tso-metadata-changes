@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Event__c</fullName>
+    <description>f-PBI97973-HIBLADO-1196-HIBL-3000-Claim_Create_FNOL</description>
+    <label>Event</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Natural &amp; Climate Change</fullName>
+                <default>false</default>
+                <label>Natural &amp; Climate Change</label>
+            </value>
+            <value>
+                <fullName>Man-Made &amp; Technological</fullName>
+                <default>false</default>
+                <label>Man-Made &amp; Technological</label>
+            </value>
+            <value>
+                <fullName>Health-Related</fullName>
+                <default>false</default>
+                <label>Health-Related</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
